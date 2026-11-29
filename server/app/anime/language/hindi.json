@@ -1,5 +1,22 @@
 [
  {
+  "name": "Onimusha",
+  "image": "https://ctgmovies.com/imgcache/04/040510f29a0e54194361ab2e4ec5a65821360e03.webp",
+  "category": "ANIMATION",
+  "country": "",
+  "language": "hindi",
+  "episodes": {
+    "S1EP1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Onimusha/Onimusha%20S01%20Hindi%20English%20Japanese%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Onimusha%20S01%20E01%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20%5BDDN%5D.mkv",
+    "S1EP2": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Onimusha/Onimusha%20S01%20Hindi%20English%20Japanese%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Onimusha%20S01%20E02%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20%5BDDN%5D.mkv",
+    "S1EP3": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Onimusha/Onimusha%20S01%20Hindi%20English%20Japanese%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Onimusha%20S01%20E03%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20%5BDDN%5D.mkv",
+    "S1EP4": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Onimusha/Onimusha%20S01%20Hindi%20English%20Japanese%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Onimusha%20S01%20E04%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20%5BDDN%5D.mkv",
+    "S1EP5": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Onimusha/Onimusha%20S01%20Hindi%20English%20Japanese%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Onimusha%20S01%20E05%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20%5BDDN%5D.mkv",
+    "S1EP6": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Onimusha/Onimusha%20S01%20Hindi%20English%20Japanese%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Onimusha%20S01%20E06%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20%5BDDN%5D.mkv",
+    "S1EP7": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Onimusha/Onimusha%20S01%20Hindi%20English%20Japanese%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Onimusha%20S01%20E07%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20%5BDDN%5D.mkv",
+    "S1EP8": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Onimusha/Onimusha%20S01%20Hindi%20English%20Japanese%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Onimusha%20S01%20E08%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20%5BDDN%5D.mkv"
+  }
+},
+ {
   "name": "Akuma Kun",
   "image": "https://ctgmovies.com/imgcache/c1/c143677fd3c9591abbb4186b9ee4ed4dffd3da19.webp",
   "category": "ANIMATION",
