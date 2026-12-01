@@ -1649,6 +1649,7 @@
             });
         }
 
+        // TV Series player without server option (and without auto-next)
         function setupSeriesPlayer(item, sidebar) {
             let rawLangs = [];
             if (item.languagesMap) {
@@ -1679,6 +1680,16 @@
             const seasonSelect = document.getElementById('seasonSelect');
             const epGrid = document.getElementById('episodesGrid');
 
+            function getPrimaryEpisodeUrl(epValue) {
+                if (Array.isArray(epValue)) {
+                    return epValue.find(u => typeof u === 'string' && u.trim() !== '') || '';
+                }
+                if (epValue && typeof epValue === 'object') {
+                    return Object.values(epValue).find(u => typeof u === 'string' && u.trim() !== '') || '';
+                }
+                return typeof epValue === 'string' ? epValue.trim() : '';
+            }
+
             function loadSeriesContent(selectedLang) {
                 let activeItem = item;
                 if (item.languagesMap) {
@@ -1691,14 +1702,15 @@
                 const seasonsMap = {};
 
                 Object.keys(episodes).forEach(key => {
+                    const epUrl = getPrimaryEpisodeUrl(episodes[key]);
                     const match = key.match(/(S\d+)(EP\d+)/i);
                     if (match) {
                         const season = match[1].toUpperCase(), ep = match[2].toUpperCase();
                         if (!seasonsMap[season]) seasonsMap[season] = [];
-                        seasonsMap[season].push({ epName: ep, url: episodes[key] });
+                        seasonsMap[season].push({ epName: ep, url: epUrl });
                     } else {
                         if (!seasonsMap['S1']) seasonsMap['S1'] = [];
-                        seasonsMap['S1'].push({ epName: key, url: episodes[key] });
+                        seasonsMap['S1'].push({ epName: key, url: epUrl });
                     }
                 });
 
@@ -1718,7 +1730,7 @@
                                 if (idx === currentEpisodeIndex) b.classList.add('active');
                                 else b.classList.remove('active');
                             });
-                            loadVideo(epData.url, `${activeItem.title || activeItem.name} - ${selectedSeason} ${epData.epName} (${selectedLang})`, handleAutoPlayNext, true);
+                            loadVideo(epData.url, `${activeItem.title || activeItem.name} - ${selectedSeason} ${epData.epName} (${selectedLang})`, null, false);
                         };
                         epGrid.appendChild(btn);
                         if (index === 0) btn.click();
@@ -1751,7 +1763,6 @@
                     if (ch.group) groups.add(ch.group);
                     const chNameKey = (ch.name || '').trim().toLowerCase();
 
-                    // Collect all server URLs from url-server1, url-server2, url-server3, etc.
                     const serverUrls = [];
                     Object.keys(ch).forEach(key => {
                         if (key.startsWith('url-server') && ch[key] && ch[key].trim() !== "") {
