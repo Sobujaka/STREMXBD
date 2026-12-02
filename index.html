@@ -497,6 +497,7 @@
             display: inline-flex;
             gap: 8px;
             vertical-align: middle;
+            flex-wrap: wrap;
         }
 
         .server-btn {
@@ -1162,14 +1163,16 @@
                     const urlList = source.urls ? source.urls : (source.url ? [source.url] : []);
 
                     urlList.forEach(singleUrl => {
+                        if (!singleUrl || !singleUrl.trim()) return;
                         fetchPromises.push(
-                            fetch(singleUrl)
+                            fetch(singleUrl.trim())
                                 .then(res => res.text())
                                 .then(textData => {
                                     let parsed = repairAndParseJSON(textData);
                                     if (Array.isArray(parsed)) {
                                         parsed = parsed.map(item => ({
                                             ...item,
+                                            sourceCategory: category,
                                             ...(source.language && { language: source.language }),
                                             ...(source.country && { country: source.country })
                                         }));
@@ -1404,7 +1407,17 @@
                 if (!map.has(key)) {
                     map.set(key, { ...item, title: title, languagesMap: { [item.language || 'Default']: item } });
                 } else {
-                    map.get(key).languagesMap[item.language || 'Default'] = item;
+                    const existing = map.get(key);
+                    const langKey = item.language || 'Default';
+                    // Merge episodes if duplicate language entry exists (e.g. Baki Hanma S1 & S2)
+                    if (existing.languagesMap[langKey] && existing.languagesMap[langKey].episodes && item.episodes) {
+                        existing.languagesMap[langKey].episodes = {
+                            ...existing.languagesMap[langKey].episodes,
+                            ...item.episodes
+                        };
+                    } else {
+                        existing.languagesMap[langKey] = item;
+                    }
                 }
             });
             return Array.from(map.values());
@@ -1615,6 +1628,7 @@
                 }
                 
                 const movieUrl = currentItem["Movie link"] || currentItem["movie_link"] || currentItem.link || currentItem.url || '';
+                document.getElementById('videoTitle').innerHTML = ''; // reset server buttons if any
                 loadVideo(movieUrl, `${currentItem.title || currentItem.name} (${lang})`, null, false);
             }
             
@@ -1643,6 +1657,7 @@
                         if (idx === currentEpisodeIndex) b.classList.add('active');
                         else b.classList.remove('active');
                     });
+                    document.getElementById('videoTitle').innerHTML = '';
                     loadVideo(songs[songName], `${item.name || item.title} - ${songName.trim()}`, handleAutoPlayNext, true);
                 };
                 epGrid.appendChild(btn);
@@ -1650,7 +1665,7 @@
             });
         }
 
-        // TV Series player without server option (and without auto-next)
+        // Anime & TV Series player with Dynamic Multi-Server Support + 15s Auto Fallback
         function setupSeriesPlayer(item, sidebar) {
             let rawLangs = [];
             if (item.languagesMap) {
@@ -1681,14 +1696,28 @@
             const seasonSelect = document.getElementById('seasonSelect');
             const epGrid = document.getElementById('episodesGrid');
 
-            function getPrimaryEpisodeUrl(epValue) {
+            // Extract all valid server URLs dynamically from JSON (e.g., server1, server2, server3, etc.)
+            function getEpisodeServers(epValue) {
+                const servers = [];
                 if (Array.isArray(epValue)) {
-                    return epValue.find(u => typeof u === 'string' && u.trim() !== '') || '';
+                    epValue.forEach((u, idx) => {
+                        if (typeof u === 'string' && u.trim() !== '') {
+                            servers.push({ label: `Server ${idx + 1}`, url: u.trim() });
+                        }
+                    });
+                } else if (epValue && typeof epValue === 'object') {
+                    Object.keys(epValue).forEach((key, idx) => {
+                        const u = epValue[key];
+                        if (typeof u === 'string' && u.trim() !== '') {
+                            const numMatch = key.match(/\d+/);
+                            const label = numMatch ? `Server ${numMatch[0]}` : `Server ${idx + 1}`;
+                            servers.push({ label: label, url: u.trim() });
+                        }
+                    });
+                } else if (typeof epValue === 'string' && epValue.trim() !== '') {
+                    servers.push({ label: 'Server 1', url: epValue.trim() });
                 }
-                if (epValue && typeof epValue === 'object') {
-                    return Object.values(epValue).find(u => typeof u === 'string' && u.trim() !== '') || '';
-                }
-                return typeof epValue === 'string' ? epValue.trim() : '';
+                return servers;
             }
 
             function loadSeriesContent(selectedLang) {
@@ -1703,15 +1732,15 @@
                 const seasonsMap = {};
 
                 Object.keys(episodes).forEach(key => {
-                    const epUrl = getPrimaryEpisodeUrl(episodes[key]);
+                    const serverList = getEpisodeServers(episodes[key]);
                     const match = key.match(/(S\d+)(EP\d+)/i);
                     if (match) {
                         const season = match[1].toUpperCase(), ep = match[2].toUpperCase();
                         if (!seasonsMap[season]) seasonsMap[season] = [];
-                        seasonsMap[season].push({ epName: ep, url: epUrl });
+                        seasonsMap[season].push({ epName: ep, servers: serverList });
                     } else {
                         if (!seasonsMap['S1']) seasonsMap['S1'] = [];
-                        seasonsMap['S1'].push({ epName: key, url: epUrl });
+                        seasonsMap['S1'].push({ epName: key, servers: serverList });
                     }
                 });
 
@@ -1731,7 +1760,8 @@
                                 if (idx === currentEpisodeIndex) b.classList.add('active');
                                 else b.classList.remove('active');
                             });
-                            loadVideo(epData.url, `${activeItem.title || activeItem.name} - ${selectedSeason} ${epData.epName} (${selectedLang})`, null, false);
+                            const baseTitle = `${activeItem.title || activeItem.name} - ${selectedSeason} ${epData.epName} (${selectedLang})`;
+                            playWithServers(epData.servers, baseTitle, 0);
                         };
                         epGrid.appendChild(btn);
                         if (index === 0) btn.click();
@@ -1754,7 +1784,7 @@
             }
         }
 
-        // Updated function to handle Array-based "CN" structure
+        // Live TV player setup
         function setupLiveTVPlayer(item, sidebar) {
             const groups = new Set();
             const uniqueChannels = {};
@@ -1764,14 +1794,16 @@
                     if (ch.group) groups.add(ch.group);
                     const chNameKey = (ch.name || '').trim().toLowerCase();
 
-                    const serverUrls = [];
+                    const serverList = [];
                     Object.keys(ch).forEach(key => {
                         if (key.startsWith('url-server') && ch[key] && ch[key].trim() !== "") {
-                            serverUrls.push(ch[key].trim());
+                            const numMatch = key.match(/\d+/);
+                            const label = numMatch ? `Server ${numMatch[0]}` : `Server ${serverList.length + 1}`;
+                            serverList.push({ label: label, url: ch[key].trim() });
                         }
                     });
-                    if (ch.url && ch.url.trim() !== "" && !serverUrls.includes(ch.url.trim())) {
-                        serverUrls.push(ch.url.trim());
+                    if (ch.url && ch.url.trim() !== "" && !serverList.some(s => s.url === ch.url.trim())) {
+                        serverList.push({ label: `Server ${serverList.length + 1}`, url: ch.url.trim() });
                     }
 
                     if (!uniqueChannels[chNameKey]) {
@@ -1779,12 +1811,15 @@
                             name: ch.name,
                             tvglogo: ch.tvglogo,
                             group: ch.group,
-                            links: serverUrls
+                            servers: serverList
                         };
                     } else {
-                        serverUrls.forEach(u => {
-                            if (!uniqueChannels[chNameKey].links.includes(u)) {
-                                uniqueChannels[chNameKey].links.push(u);
+                        serverList.forEach(s => {
+                            if (!uniqueChannels[chNameKey].servers.some(existing => existing.url === s.url)) {
+                                uniqueChannels[chNameKey].servers.push({
+                                    label: `Server ${uniqueChannels[chNameKey].servers.length + 1}`,
+                                    url: s.url
+                                });
                             }
                         });
                     }
@@ -1818,7 +1853,7 @@
                     div.onclick = () => {
                         document.querySelectorAll('.channel-item').forEach(c => c.classList.remove('active'));
                         div.classList.add('active');
-                        playChannelWithButtons(ch.links, ch.name, 0);
+                        playWithServers(ch.servers, ch.name, 0);
                     };
                     div.innerHTML = `<img src="${ch.tvglogo}" alt="${ch.name}" loading="lazy"><span>${ch.name}</span>`;
                     container.appendChild(div);
@@ -1827,17 +1862,26 @@
             });
         }
 
-        function playChannelWithButtons(urls, title, activeIndex = 0) {
-            if (!urls || urls.length === 0) return;
-
+        // Shared Server Player & 15-Second Auto Fallback Handler for Both Live TV & Anime
+        function playWithServers(servers, title, activeIndex = 0) {
             const titleContainer = document.getElementById('videoTitle');
-            
+
+            if (!servers || servers.length === 0) {
+                titleContainer.innerHTML = `
+                    <span>${title} (No Link Available)</span>
+                    <button id="playerFavBtn" class="player-fav-btn" onclick="togglePlayerFavorite()"></button>
+                `;
+                updatePlayerFavIcon();
+                destroyPlayers();
+                return;
+            }
+
             let buttonsHTML = '';
-            if (urls.length > 1) {
+            if (servers.length > 0) {
                 buttonsHTML = '<div class="server-buttons">';
-                urls.forEach((_, idx) => {
+                servers.forEach((srv, idx) => {
                     const activeClass = idx === activeIndex ? 'active' : '';
-                    buttonsHTML += `<button class="server-btn ${activeClass}" onclick="switchServer(${idx})">Server ${idx + 1}</button>`;
+                    buttonsHTML += `<button class="server-btn ${activeClass}" onclick="switchServer(${idx})">${srv.label}</button>`;
                 });
                 buttonsHTML += '</div>';
             }
@@ -1850,12 +1894,22 @@
             updatePlayerFavIcon();
 
             window.switchServer = (index) => {
-                playChannelWithButtons(urls, title, index);
+                playWithServers(servers, title, index);
             };
 
-            loadVideo(urls[activeIndex], `${title} (Server ${activeIndex + 1})`, () => {
-                console.log(`Server ${activeIndex + 1} failed.`);
-            }, false);
+            const currentServer = servers[activeIndex];
+
+            // Callback triggered if video fails to play within 15 seconds or encounters an error
+            const onServerFail = () => {
+                if (activeIndex + 1 < servers.length) {
+                    console.log(`${currentServer.label} failed or timed out after 15s. Auto-switching to ${servers[activeIndex + 1].label}...`);
+                    playWithServers(servers, title, activeIndex + 1);
+                } else {
+                    console.log(`All available servers failed for ${title}.`);
+                }
+            };
+
+            loadVideo(currentServer.url, `${title} (${currentServer.label})`, onServerFail, false, 15000);
         }
 
         function togglePlayerFavorite() {
@@ -1890,7 +1944,7 @@
             return url;
         }
 
-        function loadVideo(url, title, onErrorCallback = null, enableAutoNext = false) {
+        function loadVideo(url, title, onErrorCallback = null, enableAutoNext = false, timeoutDuration = 15000) {
             const iframe = document.getElementById('iframePlayer');
             const artContainer = document.getElementById('artPlayerContainer');
             
@@ -1921,7 +1975,7 @@
             }
 
             const isProxyStream = lowerUrl.includes('workers.dev') || lowerUrl.includes('/stream') || lowerUrl.includes('.m3u8');
-            const isDirectVideo = lowerUrl.includes('.mp4') || lowerUrl.includes('.mkv');
+            const isDirectVideo = lowerUrl.includes('.mp4') || lowerUrl.includes('.mkv') || lowerUrl.includes('.webm');
 
             if (isProxyStream || isDirectVideo) {
                 iframe.style.display = 'none';
@@ -1929,17 +1983,28 @@
                 artContainer.style.display = 'block';
 
                 let hasTriggeredError = false;
+                let hasStartedPlaying = false;
+
+                const clearStreamTimer = () => {
+                    if (streamTimeout) {
+                        clearTimeout(streamTimeout);
+                        streamTimeout = null;
+                    }
+                };
+
                 const handleError = () => {
-                    if (!hasTriggeredError) {
+                    if (!hasTriggeredError && !hasStartedPlaying) {
                         hasTriggeredError = true;
+                        clearStreamTimer();
                         destroyPlayers();
                         if (onErrorCallback) onErrorCallback();
                     }
                 };
 
+                // 15-second timeout: if video doesn't start playing within 15s, switch to next server
                 streamTimeout = setTimeout(() => {
                     handleError();
-                }, 8000);
+                }, timeoutDuration);
 
                 artInstance = new Artplayer({
                     container: '#artPlayerContainer',
@@ -1960,13 +2025,6 @@
                                 });
                                 hlsInstance.loadSource(videoUrl);
                                 hlsInstance.attachMedia(video);
-                                
-                                hlsInstance.on(Hls.Events.MANIFEST_PARSED, function () {
-                                    if (streamTimeout) {
-                                        clearTimeout(streamTimeout);
-                                        streamTimeout = null;
-                                    }
-                                });
 
                                 hlsInstance.on(Hls.Events.ERROR, function (event, data) {
                                     if (data.fatal) {
@@ -1975,12 +2033,6 @@
                                 });
                             } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
                                 video.src = videoUrl;
-                                video.addEventListener('loadedmetadata', () => {
-                                    if (streamTimeout) {
-                                        clearTimeout(streamTimeout);
-                                        streamTimeout = null;
-                                    }
-                                });
                                 video.addEventListener('error', handleError);
                             }
                         },
@@ -1993,10 +2045,16 @@
                     theme: '#3b82f6',
                 });
 
+                // Mark as playing only when video actually starts rendering frames/playing
                 artInstance.on('video:playing', () => {
-                    if (streamTimeout) {
-                        clearTimeout(streamTimeout);
-                        streamTimeout = null;
+                    hasStartedPlaying = true;
+                    clearStreamTimer();
+                });
+
+                artInstance.on('video:timeupdate', () => {
+                    if (artInstance && artInstance.currentTime > 0.2) {
+                        hasStartedPlaying = true;
+                        clearStreamTimer();
                     }
                 });
 
