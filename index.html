@@ -1126,7 +1126,7 @@
             ]
         };
 
-        let loadedData = {}, currentTab = 'All', artInstance = null, hlsInstance = null, streamTimeout = null;
+        let loadedData = {}, currentTab = 'All', artInstance = null, hlsInstance = null;
         let previousScrollPosition = 0;
         let allFlatItems = [];
 
@@ -1409,7 +1409,6 @@
                 } else {
                     const existing = map.get(key);
                     const langKey = item.language || 'Default';
-                    // Merge episodes if duplicate language entry exists (e.g. Baki Hanma S1 & S2)
                     if (existing.languagesMap[langKey] && existing.languagesMap[langKey].episodes && item.episodes) {
                         existing.languagesMap[langKey].episodes = {
                             ...existing.languagesMap[langKey].episodes,
@@ -1628,8 +1627,8 @@
                 }
                 
                 const movieUrl = currentItem["Movie link"] || currentItem["movie_link"] || currentItem.link || currentItem.url || '';
-                document.getElementById('videoTitle').innerHTML = ''; // reset server buttons if any
-                loadVideo(movieUrl, `${currentItem.title || currentItem.name} (${lang})`, null, false);
+                document.getElementById('videoTitle').innerHTML = '';
+                loadVideo(movieUrl, `${currentItem.title || currentItem.name} (${lang})`);
             }
             
             langSelect.onchange = (e) => playSelectedLanguage(e.target.value);
@@ -1658,14 +1657,14 @@
                         else b.classList.remove('active');
                     });
                     document.getElementById('videoTitle').innerHTML = '';
-                    loadVideo(songs[songName], `${item.name || item.title} - ${songName.trim()}`, handleAutoPlayNext, true);
+                    loadVideo(songs[songName], `${item.name || item.title} - ${songName.trim()}`);
                 };
                 epGrid.appendChild(btn);
                 if (index === 0) btn.click();
             });
         }
 
-        // Anime & TV Series player with Dynamic Multi-Server Support + 15s Auto Fallback
+        // Anime & TV Series player with Dynamic Multi-Server Buttons (Manual Switch Only)
         function setupSeriesPlayer(item, sidebar) {
             let rawLangs = [];
             if (item.languagesMap) {
@@ -1696,7 +1695,6 @@
             const seasonSelect = document.getElementById('seasonSelect');
             const epGrid = document.getElementById('episodesGrid');
 
-            // Extract all valid server URLs dynamically from JSON (e.g., server1, server2, server3, etc.)
             function getEpisodeServers(epValue) {
                 const servers = [];
                 if (Array.isArray(epValue)) {
@@ -1772,16 +1770,6 @@
             }
             langSelect.onchange = (e) => loadSeriesContent(e.target.value);
             if (langKeys.length > 0) loadSeriesContent(langKeys[0]);
-        }
-
-        function handleAutoPlayNext() {
-            if (currentPlaylistEpisodes && currentEpisodeIndex < currentPlaylistEpisodes.length - 1) {
-                currentEpisodeIndex++;
-                const buttons = document.querySelectorAll('.ep-btn, .music-ep-btn');
-                if (buttons[currentEpisodeIndex]) {
-                    buttons[currentEpisodeIndex].click();
-                }
-            }
         }
 
         // Live TV player setup
@@ -1862,7 +1850,7 @@
             });
         }
 
-        // Shared Server Player & 15-Second Auto Fallback Handler for Both Live TV & Anime
+        // Manual Server Selection Only (No Auto Switch)
         function playWithServers(servers, title, activeIndex = 0) {
             const titleContainer = document.getElementById('videoTitle');
 
@@ -1898,18 +1886,7 @@
             };
 
             const currentServer = servers[activeIndex];
-
-            // Callback triggered if video fails to play within 15 seconds or encounters an error
-            const onServerFail = () => {
-                if (activeIndex + 1 < servers.length) {
-                    console.log(`${currentServer.label} failed or timed out after 15s. Auto-switching to ${servers[activeIndex + 1].label}...`);
-                    playWithServers(servers, title, activeIndex + 1);
-                } else {
-                    console.log(`All available servers failed for ${title}.`);
-                }
-            };
-
-            loadVideo(currentServer.url, `${title} (${currentServer.label})`, onServerFail, false, 15000);
+            loadVideo(currentServer.url, `${title} (${currentServer.label})`);
         }
 
         function togglePlayerFavorite() {
@@ -1921,10 +1898,6 @@
         }
 
         function destroyPlayers() {
-            if (streamTimeout) {
-                clearTimeout(streamTimeout);
-                streamTimeout = null;
-            }
             if (hlsInstance) {
                 hlsInstance.destroy();
                 hlsInstance = null;
@@ -1944,7 +1917,7 @@
             return url;
         }
 
-        function loadVideo(url, title, onErrorCallback = null, enableAutoNext = false, timeoutDuration = 15000) {
+        function loadVideo(url, title) {
             const iframe = document.getElementById('iframePlayer');
             const artContainer = document.getElementById('artPlayerContainer');
             
@@ -1959,10 +1932,7 @@
 
             destroyPlayers();
 
-            if (!url) {
-                if (onErrorCallback) onErrorCallback();
-                return;
-            }
+            if (!url) return;
 
             const cleanUrl = url.trim();
             const lowerUrl = cleanUrl.toLowerCase();
@@ -1981,30 +1951,6 @@
                 iframe.style.display = 'none';
                 iframe.src = '';
                 artContainer.style.display = 'block';
-
-                let hasTriggeredError = false;
-                let hasStartedPlaying = false;
-
-                const clearStreamTimer = () => {
-                    if (streamTimeout) {
-                        clearTimeout(streamTimeout);
-                        streamTimeout = null;
-                    }
-                };
-
-                const handleError = () => {
-                    if (!hasTriggeredError && !hasStartedPlaying) {
-                        hasTriggeredError = true;
-                        clearStreamTimer();
-                        destroyPlayers();
-                        if (onErrorCallback) onErrorCallback();
-                    }
-                };
-
-                // 15-second timeout: if video doesn't start playing within 15s, switch to next server
-                streamTimeout = setTimeout(() => {
-                    handleError();
-                }, timeoutDuration);
 
                 artInstance = new Artplayer({
                     container: '#artPlayerContainer',
@@ -2025,15 +1971,8 @@
                                 });
                                 hlsInstance.loadSource(videoUrl);
                                 hlsInstance.attachMedia(video);
-
-                                hlsInstance.on(Hls.Events.ERROR, function (event, data) {
-                                    if (data.fatal) {
-                                        handleError();
-                                    }
-                                });
                             } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
                                 video.src = videoUrl;
-                                video.addEventListener('error', handleError);
                             }
                         },
                     },
@@ -2044,27 +1983,6 @@
                     fullscreenWeb: true,
                     theme: '#3b82f6',
                 });
-
-                // Mark as playing only when video actually starts rendering frames/playing
-                artInstance.on('video:playing', () => {
-                    hasStartedPlaying = true;
-                    clearStreamTimer();
-                });
-
-                artInstance.on('video:timeupdate', () => {
-                    if (artInstance && artInstance.currentTime > 0.2) {
-                        hasStartedPlaying = true;
-                        clearStreamTimer();
-                    }
-                });
-
-                if (enableAutoNext) {
-                    artInstance.on('video:ended', () => {
-                        if (onErrorCallback) onErrorCallback();
-                    });
-                }
-
-                artInstance.on('error', handleError);
 
             } else {
                 artContainer.style.display = 'none';
