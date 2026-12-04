@@ -1664,7 +1664,7 @@
             });
         }
 
-        // Anime & TV Series player with Dynamic Multi-Server Buttons (Manual Switch Only)
+        // Anime & TV Series player with Season 1 first & remaining seasons ordered ascending
         function setupSeriesPlayer(item, sidebar) {
             let rawLangs = [];
             if (item.languagesMap) {
@@ -1718,6 +1718,12 @@
                 return servers;
             }
 
+            function extractSeasonNumber(seasonCode) {
+                if (!seasonCode) return 999999;
+                const match = String(seasonCode).match(/\d+/);
+                return match ? parseInt(match[0], 10) : 999999;
+            }
+
             function loadSeriesContent(selectedLang) {
                 let activeItem = item;
                 if (item.languagesMap) {
@@ -1742,7 +1748,17 @@
                     }
                 });
 
-                seasonSelect.innerHTML = Object.keys(seasonsMap).map(s => `<option value="${s}">Season ${s.replace('S', '')}</option>`).join('');
+                // Sort seasons so Season 1 (S1) always comes first, followed by S2, S3, etc.
+                const sortedSeasonKeys = Object.keys(seasonsMap).sort((a, b) => {
+                    const numA = extractSeasonNumber(a);
+                    const numB = extractSeasonNumber(b);
+                    if (numA === 1 && numB !== 1) return -1;
+                    if (numB === 1 && numA !== 1) return 1;
+                    if (numA !== numB) return numA - numB;
+                    return a.localeCompare(b);
+                });
+
+                seasonSelect.innerHTML = sortedSeasonKeys.map(s => `<option value="${s}">Season ${s.replace('S', '')}</option>`).join('');
 
                 function renderEpisodes(selectedSeason) {
                     epGrid.innerHTML = '';
@@ -1766,7 +1782,9 @@
                     });
                 }
                 seasonSelect.onchange = (e) => renderEpisodes(e.target.value);
-                renderEpisodes(Object.keys(seasonsMap)[0] || 'S1');
+                const defaultSeason = sortedSeasonKeys.includes('S1') ? 'S1' : (sortedSeasonKeys[0] || 'S1');
+                seasonSelect.value = defaultSeason;
+                renderEpisodes(defaultSeason);
             }
             langSelect.onchange = (e) => loadSeriesContent(e.target.value);
             if (langKeys.length > 0) loadSeriesContent(langKeys[0]);
