@@ -1,4 +1,58 @@
 [
+    {
+    "name": "Ranma ½",
+    "image": "https://tse4.mm.bing.net/th/id/OIP.utlM3dOutDOWzXCQEzaLFgHaKe?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S3EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma.1-2.S03E01.720p.HIN-ENG-JAP.x265.ESub-PikaHD.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma.1-2.S03E02.720p.10bit.HIN-ENG-JAP.ESub-PikaHD.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma-1-2-S03E03-720p-10bit-HIN-ENG-JAP-ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma-1-2-S03E04-720p-10bit-HIN-ENG-JAP-ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma-1-2-S03E05-720p-10bit-HIN-ENG-JAP-ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma-1-2-S03E06-720p-10bit-HIN-ENG-JAP-ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma.1-2.S03E07.720p.HIN-ENG-JAP.x265.ESub-PikaHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma.1-2.S03E08.720p.HIN-ENG-JAP.x265.ESub-PikaHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP9": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma.1-2.S03E09.1080p.10bit.HIN-ENG-JAP.ESub-PikaHD.mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
    {
     "name": "The Elusive Samurai",
     "image": "https://tse1.mm.bing.net/th/id/OIP.jt84XfHibJO8z3PfIXYTuAHaLH?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
