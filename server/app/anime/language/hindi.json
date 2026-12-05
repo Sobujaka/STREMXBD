@@ -7,6 +7,55 @@
     "language": "hindi",
     "episodes": {
       "S1EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue.Box.S02E01-720p-HEVC-5BHIN-ENG-JAP5D.ESub-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue.Box.S02E02-720p-HEVC-5BHIN-ENG-JAP5D.ESub-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue-Box-S02E03-720p-HEVC-HIN-ENG-JAP-ESub-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue-Box-S02E04-720p-HEVC-HIN-ENG-JAP-ESub-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue-Box-S02E05-720p-HEVC-HIN-ENG-JAP-ESub-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue-Box-S02E06-720p-HEVC-HIN-ENG-JAP-ESub-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue.Box.S02E07-720p-x264-HIN-ENG-JAP-ESub-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue.Box.S02E08-720p-HEVC-HIN-ENG-JAP.5.1.ESub-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+    {
+    "name": "Blue Box",
+    "image": "https://i1.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1789799616-9577-145349.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
         "server1": "https://storage.hindiflix.cc/all_videos/Blue-Box-S01/Blue.Box.S01E01-720p-HIN-ENG-JAP-x264-HindiFlix.mp4",
         "server2": "",
         "server3": ""
