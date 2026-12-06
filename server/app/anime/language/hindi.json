@@ -1,5 +1,64 @@
 [
    {
+    "name": "Bleach Thousand Year Blood War",
+    "image": "https://i1.wp.com/hindiflix.cc/wp-content/uploads/2026/08/1788120353-5349-158595.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S4EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Bleach.Thousand.Year.Blood.War-S04/Bleach.Thousand-Year.Blood.War.S04E01.720p.HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Bleach.Thousand.Year.Blood.War-S04/Bleach.Thousand-Year.Blood.War.S04E02.720p.HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Bleach.Thousand.Year.Blood.War-S04/Bleach.Thousand-Year.Blood.War.S04E03.720p.HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Bleach.Thousand.Year.Blood.War-S04/Bleach.Thousand-Year.Blood.War.S04E04.720p.HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Bleach.Thousand.Year.Blood.War-S04/Bleach.Thousand.Year.Blood.War-S04E05-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Bleach.Thousand.Year.Blood.War-S04/Bleach.Thousand.Year.Blood.War-S04E06-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Bleach.Thousand.Year.Blood.War-S04/Bleach.Thousand.Year.Blood.War-S04E07-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Bleach.Thousand.Year.Blood.War-S04/Bleach-Thousand-Year-Blood-War-S04E08-1080p-HEVC-JAP-ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP9": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Bleach.Thousand.Year.Blood.War-S04/Bleach-Thousand-Year-Blood-War-S04E09-1080p-10bit-JAP-ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP10": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Bleach.Thousand.Year.Blood.War-S04/Bleach-Thousand-Year-Blood-War-S04E10-1080p-10bit-JAP-ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+   {
     "name": "Classroom of the Elite",
     "image": "https://static1.cbrimages.com/wordpress/wp-content/uploads/sharedimages/2024/09/classroom-of-the-elite.jpg",
     "category": "ANIMATION",
