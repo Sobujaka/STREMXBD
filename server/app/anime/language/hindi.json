@@ -6,6 +6,50 @@
     "country": "japan",
     "language": "hindi",
     "episodes": {
+      "S3EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The-Apothecary-Diaries-S03E01-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The-Apothecary-Diaries-S03E02-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The-Apothecary-Diaries-S03E03-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The.Apothecary.Diaries.S03E04-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The.Apothecary.Diaries.S03E05-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The.Apothecary.Diaries.S03E06-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The-Apothecary-Diaries-S03E07-720p-HEVC-5BHIN-ENG-JAP5D-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+     {
+    "name": "The Apothecary Diaries",
+    "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1788759881-5856-138033.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
       "S2EP1": {
         "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E01-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
         "server2": "",
