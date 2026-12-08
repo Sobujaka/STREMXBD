@@ -1,5 +1,44 @@
 [
      {
+    "name": "Devils Crest",
+    "image": "https://i1.wp.com/hindiflix.cc/wp-content/uploads/2026/11/158889.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Devils-Crest-S01/Devils-Crest-S01E01-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Devils-Crest-S01/Devils-Crest-S01E02-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Devils-Crest-S01/Devils-Crest-S01E03-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Devils-Crest-S01/Devils.Crest.S01E04-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Devils-Crest-S01/Devils.Crest.S01E05-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Devils-Crest-S01/Devils-Crest-S01E06-720p-HEVC-5BHIN-ENG-JAP5D-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+   {
     "name": "Firefly Wedding ",
     "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/11/159893.jpg",
     "category": "ANIMATION",
