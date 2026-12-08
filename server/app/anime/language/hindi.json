@@ -1,5 +1,94 @@
 [
    {
+    "name": "Re Zero",
+    "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/11/155824.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S4EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E02-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E03-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E04-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E05-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E06-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E07-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E08-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E09-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP9": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E10-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP10": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E11-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP11": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E12-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP12": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E13-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP13": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E14-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP14": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E15-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP15": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E16-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP16": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Re-Zero-S04/Re-Zero-S04E17-1080p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+   {
     "name": "Love Unseen Beneath The Clear Night Sky",
     "image": "https://i2.wp.com/hindiflix.cc/wp-content/uploads/2026/12/1796135574-7733-158339.jpg",
     "category": "ANIMATION",
