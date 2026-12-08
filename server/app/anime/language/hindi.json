@@ -1,54 +1,5 @@
 [
-     {
-    "name": "A Wild Last Boss Appeared!",
-    "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1789798793-4337-160089.jpg",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
-      "S2EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A-Wild-Last-Boss-Appeared-S02E01-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A-Wild-Last-Boss-Appeared-S02E02-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A-Wild-Last-Boss-Appeared-S02E03-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A-Wild-Last-Boss-Appeared-S02E04-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A-Wild-Last-Boss-Appeared-S02E05-1080p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP6": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A_Wild_Last_Boss_Appeared-S02E06-720p-HEVC-HIN-JAP-PIKAHD.CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP7": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A_Wild_Last_Boss_Appeared-S02E07-720p-HEVC-HIN-JAP-PIKAHD.CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP8": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A_Wild_Last_Boss_Appeared21-S02E08-720p-HEVC-5BHIN-JAP5D-HindiFlix.CO.mp4",
-        "server2": "",
-        "server3": ""
-      }
-    }
-  },
-     {
+  {
     "name": "A Wild Last Boss Appeared!",
     "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1789798793-4337-160089.jpg",
     "category": "ANIMATION",
@@ -114,10 +65,50 @@
         "server1": "https://storage.hindiflix.cc/all_videos/A-Wild-Last-Boss-Appeared-S01/A.Wild.Last.Boss.Appeared-S01E12-720p-HEVC-HIN-JAP-HindiFlix.mp4",
         "server2": "",
         "server3": ""
+      },
+      "S2EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A-Wild-Last-Boss-Appeared-S02E01-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A-Wild-Last-Boss-Appeared-S02E02-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A-Wild-Last-Boss-Appeared-S02E03-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A-Wild-Last-Boss-Appeared-S02E04-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A-Wild-Last-Boss-Appeared-S02E05-1080p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A_Wild_Last_Boss_Appeared-S02E06-720p-HEVC-HIN-JAP-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A_Wild_Last_Boss_Appeared-S02E07-720p-HEVC-HIN-JAP-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/A-Wild-Last-Boss-Appeared-S02/A_Wild_Last_Boss_Appeared21-S02E08-720p-HEVC-5BHIN-JAP5D-HindiFlix.CO.mp4",
+        "server2": "",
+        "server3": ""
       }
     }
   },
-     {
+  {
     "name": "Devils Crest",
     "image": "https://i1.wp.com/hindiflix.cc/wp-content/uploads/2026/11/158889.jpg",
     "category": "ANIMATION",
@@ -156,8 +147,8 @@
       }
     }
   },
-   {
-    "name": "Firefly Wedding ",
+  {
+    "name": "Firefly Wedding",
     "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/11/159893.jpg",
     "category": "ANIMATION",
     "country": "japan",
@@ -195,7 +186,7 @@
       }
     }
   },
-   {
+  {
     "name": "Liar Game",
     "image": "https://i0.wp.com/hindiflix.cc/wp-content/uploads/2026/08/1788121664-3697-158634.jpg",
     "category": "ANIMATION",
@@ -334,7 +325,7 @@
       }
     }
   },
-    {
+  {
     "name": "Naruto Shippuden",
     "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1788698856-1567-111305.jpg",
     "category": "ANIMATION",
@@ -2063,7 +2054,7 @@
       }
     }
   },
-    {
+  {
     "name": "Psyren",
     "image": "https://i1.wp.com/hindiflix.cc/wp-content/uploads/2026/11/160405.jpg",
     "category": "ANIMATION",
@@ -2097,7 +2088,7 @@
       }
     }
   },
-   {
+  {
     "name": "Re Zero",
     "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/11/155824.jpg",
     "category": "ANIMATION",
@@ -2186,7 +2177,7 @@
       }
     }
   },
-   {
+  {
     "name": "Love Unseen Beneath The Clear Night Sky",
     "image": "https://i2.wp.com/hindiflix.cc/wp-content/uploads/2026/12/1796135574-7733-158339.jpg",
     "category": "ANIMATION",
@@ -2205,7 +2196,7 @@
       }
     }
   },
-   {
+  {
     "name": "The Drops Of God",
     "image": "https://i0.wp.com/hindiflix.cc/wp-content/uploads/2026/10/1791014203-2078-155698.jpg",
     "category": "ANIMATION",
@@ -2334,180 +2325,7 @@
       }
     }
   },
-     {
-    "name": "The Apothecary Diaries",
-    "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1788759881-5856-138033.jpg",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
-      "S3EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The-Apothecary-Diaries-S03E01-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The-Apothecary-Diaries-S03E02-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The-Apothecary-Diaries-S03E03-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The.Apothecary.Diaries.S03E04-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The.Apothecary.Diaries.S03E05-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP6": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The.Apothecary.Diaries.S03E06-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP7": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The-Apothecary-Diaries-S03E07-720p-HEVC-5BHIN-ENG-JAP5D-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      }
-    }
-  },
-     {
-    "name": "The Apothecary Diaries",
-    "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1788759881-5856-138033.jpg",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
-      "S2EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E01-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E02-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E03-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E04-720p-HEVC-HIN-ENG-JAP-HindiFlix-COM.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E05-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP6": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E06-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP7": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E07-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP8": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E08-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP9": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E09-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP10": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E10-720p-HEVC-HIN-ENG-JAP-HindiFlix-COM.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP11": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E11-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP12": {
-        "server1": "",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP13": {
-        "server1": "",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP14": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E14-HEVC-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP15": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E15-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP16": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E16-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP17": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E17-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
-        "server2": "",
-        "server3": ""
-      },
-     "S2EP18": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E18-720p-HIN-ENG-JAP-HindiFlix-EU.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP19": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E19-720p-HIN-ENG-JAP-HindiFlix-EU.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP20": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E20-720p-HIN-ENG-JAP-HindiFlix-EU.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP21": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E21-720p-HIN-ENG-JAP-HindiFlix-EU.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP22": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E22-720p-HIN-ENG-JAP-HindiFlix-EU.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP23": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E23-720p-HIN-ENG-JAP-HindiFlix-EU.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP24": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E24-720p-HIN-ENG-JAP-HindiFlix-EU.mp4",
-        "server2": "",
-        "server3": ""
-      }
-    }
-  },
-    {
+  {
     "name": "The Apothecary Diaries",
     "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1788759881-5856-138033.jpg",
     "category": "ANIMATION",
@@ -2633,49 +2451,165 @@
         "server1": "https://storage.hindiflix.cc/all_videos/The-Apothecary-Diaries-S01/THAPOTHDIARS-S01E24-720p-HindiFlix.mp4",
         "server2": "",
         "server3": ""
-      }
-    }
-  },
-    {
-    "name": "The Iceblade Sorcerer Shall Rule the World",
-    "image": "https://i2.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1788760025-4891-131580.jpg",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
+      },
       "S2EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02E01-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E01-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02E02-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E02-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02/The_Iceblade_Sorcerer_Shall_Rule_the_World-S02E03-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E03-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02/The_Iceblade_Sorcerer_Shall_Rule_the_World-S02E04-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E04-720p-HEVC-HIN-ENG-JAP-HindiFlix-COM.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02/The_Iceblade_Sorcerer_Shall_Rule_the_World-S02E05-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E05-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP6": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02/The_Iceblade_Sorcerer_Shall_Rule_the_World-S02E06-720p-HEVC-5BHIN-ENG-JAP5D-HindiFlix.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E06-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E07-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E08-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP9": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E09-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP10": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E10-720p-HEVC-HIN-ENG-JAP-HindiFlix-COM.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP11": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E11-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP12": {
+        "server1": "",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP13": {
+        "server1": "",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP14": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E14-HEVC-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP15": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E15-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP16": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E16-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP17": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E17-720p-HIN-ENG-JAP-HindiFlix-COM.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP18": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E18-720p-HIN-ENG-JAP-HindiFlix-EU.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP19": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E19-720p-HIN-ENG-JAP-HindiFlix-EU.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP20": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E20-720p-HIN-ENG-JAP-HindiFlix-EU.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP21": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E21-720p-HIN-ENG-JAP-HindiFlix-EU.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP22": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E22-720p-HIN-ENG-JAP-HindiFlix-EU.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP23": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E23-720p-HIN-ENG-JAP-HindiFlix-EU.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP24": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S02/The-Apothecary-Diaries-S02E24-720p-HIN-ENG-JAP-HindiFlix-EU.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The-Apothecary-Diaries-S03E01-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The-Apothecary-Diaries-S03E02-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The-Apothecary-Diaries-S03E03-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The.Apothecary.Diaries.S03E04-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The.Apothecary.Diaries.S03E05-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The.Apothecary.Diaries.S03E06-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Apothecary-Diaries-S03/The-Apothecary-Diaries-S03E07-720p-HEVC-5BHIN-ENG-JAP5D-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       }
     }
   },
-    {
+  {
     "name": "The Iceblade Sorcerer Shall Rule the World",
     "image": "https://i2.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1788760025-4891-131580.jpg",
     "category": "ANIMATION",
@@ -2741,79 +2675,40 @@
         "server1": "https://storage.hindiflix.cc/all_videos/The-Iceblade-Sorcerer-Shall-Rule-the-World-S01/THEICBLDSORCERRLEWRLD-S01E12-720p-HindiFlix.mp4",
         "server2": "",
         "server3": ""
-      }
-    }
-  },
-    {
-    "name": "The Elusive Samurai",
-    "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1788759921-4321-140401.jpg",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
+      },
       "S2EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E01-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02E01-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E02-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02E02-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E03-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02/The_Iceblade_Sorcerer_Shall_Rule_the_World-S02E03-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E04-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02/The_Iceblade_Sorcerer_Shall_Rule_the_World-S02E04-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E05-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02/The_Iceblade_Sorcerer_Shall_Rule_the_World-S02E05-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP6": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E06-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP7": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E07-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP8": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E08-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP9": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E09-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP10": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E10-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP11": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E11-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP12": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E12-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Iceblade-Sorcerer-Shall-Rule-the-World-S02/The_Iceblade_Sorcerer_Shall_Rule_the_World-S02E06-720p-HEVC-5BHIN-ENG-JAP5D-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       }
     }
   },
-   {
+  {
     "name": "The Elusive Samurai",
     "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1788759921-4321-140401.jpg",
     "category": "ANIMATION",
@@ -2879,10 +2774,70 @@
         "server1": "https://storage.hindiflix.cc/all_videos/The-Elusive-Samurai-S01/TEELSVSMRI-S01E12-720p-HindiFlix.mp4",
         "server2": "",
         "server3": ""
+      },
+      "S2EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E01-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E02-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E03-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E04-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E05-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E06-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E07-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E08-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP9": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E09-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP10": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E10-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP11": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E11-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP12": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E12-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
       }
     }
   },
-   {
+  {
     "name": "Bleach Thousand Year Blood War",
     "image": "https://i1.wp.com/hindiflix.cc/wp-content/uploads/2026/08/1788120353-5349-158595.jpg",
     "category": "ANIMATION",
@@ -2941,184 +2896,7 @@
       }
     }
   },
-   {
-    "name": "Classroom of the Elite",
-    "image": "https://static1.cbrimages.com/wordpress/wp-content/uploads/sharedimages/2024/09/classroom-of-the-elite.jpg",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
-      "S4EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Classroom-of-the-Elite-S04/Classroom-of-the-Elite-S04E01-720p-HEVC-5BHIN-ENG-JAP5D-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S4EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Classroom-of-the-Elite-S04/Classroom-of-the-Elite-S04E02-720p-HEVC-5BHIN-ENG-JAP5D-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S4EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Classroom-of-the-Elite-S04/Classroom-of-the-Elite-S04E03-720p-HEVC-5BHIN-ENG-JAP5D-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S4EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Classroom-of-the-Elite-S04/Classroom-of-the-Elite-S04E04-720p-HEVC-5BHIN-ENG-JAP5D-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      }
-    }
-  },
-   {
-    "name": "Classroom of the Elite",
-    "image": "https://static1.cbrimages.com/wordpress/wp-content/uploads/sharedimages/2024/09/classroom-of-the-elite.jpg",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
-      "S3EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E01-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E02-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E03-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E04-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E05-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP6": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E06-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP7": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E07-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP8": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E08-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP9": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E09-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP10": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E10-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP11": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E11-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP12": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E12-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP13": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E13-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      }
-    }
-  },
-   {
-    "name": "Classroom of the Elite",
-    "image": "https://static1.cbrimages.com/wordpress/wp-content/uploads/sharedimages/2024/09/classroom-of-the-elite.jpg",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
-      "S2EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E01-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E02-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E03-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E04-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E05-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP6": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E06-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP7": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E07-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP8": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E08-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP9": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E09-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP10": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E10-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP11": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E11-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP12": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E12-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP13": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E13-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      }
-    }
-  },
-   {
+  {
     "name": "Classroom of the Elite",
     "image": "https://static1.cbrimages.com/wordpress/wp-content/uploads/sharedimages/2024/09/classroom-of-the-elite.jpg",
     "category": "ANIMATION",
@@ -3184,69 +2962,160 @@
         "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S01/Classroom.Of.The.Elite.S01E12.720p.HIN-JAP.x265.ESub-HindiFlixm.mkv.mp4",
         "server2": "",
         "server3": ""
-      }
-    }
-  },
-   {
-    "name": "The Ramparts of Ice",
-    "image": "https://tse1.mm.bing.net/th/id/OIP.z_6ZeFSm80J1h5c3RaYnNAHaLH?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
+      },
       "S2EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The.Ramparts.of.Ice.S02E01.1080p-HEVC-NF-WEB-DL-5BHIN-ENG-JAP5D-PIKAHD.CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E01-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The.Ramparts.of.Ice.S02E02.720p-HEVC-NF-WEB-DL-5BHIN-ENG-JAP5D-PIKAHD.CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E02-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The-Ramparts-of-Ice-S02E03-720p-HEVC-NF-WEB-DL-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E03-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The-Ramparts-of-Ice-S02E04-720p-HEVC-NF-WEB-DL-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E04-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The-Ramparts-of-Ice-S02E05-720p-x265-NF-WEB-DL-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E05-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP6": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The-Ramparts-of-Ice-S02E06-720p-x265-NF-WEB-DL-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E06-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP7": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The-Ramparts-of-Ice-S02E07-1080p-x265-NF-WEB-DL-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E07-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP8": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The.Ramparts.of.Ice.S02E08.720p-x265-NF-WEB-DL-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E08-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP9": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The.Ramparts.of.Ice.S02E09.720p-x265-NF-WEB-DL-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E09-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP10": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The-Ramparts-of-Ice-S02E10-720p-x265-NF-WEB-DL-5BHIN-ENG-JAP5D-HindiFlix.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E10-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP11": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E11-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP12": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E12-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP13": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-of-the-Elite-S02/Classroom.of.the.Elite-S02E13-720p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E01-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E02-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E03-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E04-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E05-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E06-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E07-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E08-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP9": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E09-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP10": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E10-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP11": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E11-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP12": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E12-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP13": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Classroom-Of-The-Elite-S03/Classroom.Of.The.Elite.S03E13-AMZN-WEB-DL-720p-HEVC-HIN-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Classroom-of-the-Elite-S04/Classroom-of-the-Elite-S04E01-720p-HEVC-5BHIN-ENG-JAP5D-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Classroom-of-the-Elite-S04/Classroom-of-the-Elite-S04E02-720p-HEVC-5BHIN-ENG-JAP5D-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Classroom-of-the-Elite-S04/Classroom-of-the-Elite-S04E03-720p-HEVC-5BHIN-ENG-JAP5D-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Classroom-of-the-Elite-S04/Classroom-of-the-Elite-S04E04-720p-HEVC-5BHIN-ENG-JAP5D-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       }
     }
   },
-   {
+  {
     "name": "The Ramparts of Ice",
     "image": "https://tse1.mm.bing.net/th/id/OIP.z_6ZeFSm80J1h5c3RaYnNAHaLH?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     "category": "ANIMATION",
@@ -3312,10 +3181,60 @@
         "server1": "https://storage.hindiflix.cc/all_videos/The-Ramparts-of-Ice-S01/The.Ramparts.of.Ice.S01E12.720p-HEVC-NF-WEB-DL-HIN-ENG-JAP-HindiFlix.mp4",
         "server2": "",
         "server3": ""
+      },
+      "S2EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The.Ramparts.of.Ice.S02E01.1080p-HEVC-NF-WEB-DL-5BHIN-ENG-JAP5D-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The.Ramparts.of.Ice.S02E02.720p-HEVC-NF-WEB-DL-5BHIN-ENG-JAP5D-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The-Ramparts-of-Ice-S02E03-720p-HEVC-NF-WEB-DL-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The-Ramparts-of-Ice-S02E04-720p-HEVC-NF-WEB-DL-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The-Ramparts-of-Ice-S02E05-720p-x265-NF-WEB-DL-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The-Ramparts-of-Ice-S02E06-720p-x265-NF-WEB-DL-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The-Ramparts-of-Ice-S02E07-1080p-x265-NF-WEB-DL-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The.Ramparts.of.Ice.S02E08.720p-x265-NF-WEB-DL-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP9": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The.Ramparts.of.Ice.S02E09.720p-x265-NF-WEB-DL-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP10": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Ramparts-of-Ice-S02/The-Ramparts-of-Ice-S02E10-720p-x265-NF-WEB-DL-5BHIN-ENG-JAP5D-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
       }
     }
   },
-   {
+  {
     "name": "overgeared",
     "image": "https://www.anime2you.de/media/2026/07/Overgeared-KV-scaled.webp",
     "category": "ANIMATION",
@@ -3368,24 +3287,69 @@
         "server3": ""
       },
       "S1EP10": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/overgeared-S01/Overgeared.S01E10-1080p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP11": {
         "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/overgeared-S01/Overgeared.S01E11-1080p-X264-5BHIN-ENG-JAP5D-HindiFlix.CO.mp4",
         "server2": "",
         "server3": ""
       }
     }
   },
-    {
+  {
     "name": "Hana Kimi",
     "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/08/158523l.webp",
     "category": "ANIMATION",
     "country": "japan",
     "language": "hindi",
     "episodes": {
+      "S1EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E03.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E04.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E05.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E06.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E07.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E08.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E09.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E10.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E11.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E12.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
       "S2EP1": {
         "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Hana.Kimi-S02/Hana.Kimi-S02E01-1080p-HEVC-HIN-ENG-JAP-HindiFlix.mp4",
         "server2": "",
@@ -3453,115 +3417,7 @@
       }
     }
   },
-    {
-    "name": "Hana Kimi",
-    "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/08/158523l.webp",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
-      "S1EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E03.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E04.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E05.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E06.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E07.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP6": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E08.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP7": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E09.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP8": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E10.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP9": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E11.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP10": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Hana-Kimi-S01/Hana-Kimi.S01E12.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      }
-    }
-  },
-    {
-    "name": "Blue Box",
-    "image": "https://i1.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1789799616-9577-145349.jpg",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
-      "S2EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue.Box.S02E01-720p-HEVC-5BHIN-ENG-JAP5D.ESub-PIKAHD.CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue.Box.S02E02-720p-HEVC-5BHIN-ENG-JAP5D.ESub-PIKAHD.CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue-Box-S02E03-720p-HEVC-HIN-ENG-JAP-ESub-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue-Box-S02E04-720p-HEVC-HIN-ENG-JAP-ESub-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue-Box-S02E05-720p-HEVC-HIN-ENG-JAP-ESub-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP6": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue-Box-S02E06-720p-HEVC-HIN-ENG-JAP-ESub-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP7": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue.Box.S02E07-720p-x264-HIN-ENG-JAP-ESub-PIKAHD.CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP8": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue.Box.S02E08-720p-HEVC-HIN-ENG-JAP.5.1.ESub-PIKAHD.CO.mp4",
-        "server2": "",
-        "server3": ""
-      }
-    }
-  },
-    {
+  {
     "name": "Blue Box",
     "image": "https://i1.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1789799616-9577-145349.jpg",
     "category": "ANIMATION",
@@ -3692,44 +3548,50 @@
         "server1": "https://storage.hindiflix.cc/all_videos/Blue-Box-S01/Blue.Box.S01E25-720p-HIN-ENG-JAP-x264-HindiFlix.mp4",
         "server2": "",
         "server3": ""
-      }
-    }
-  },
-   {
-    "name": "The Detective Is Already Dead",
-    "image": "https://static1.cbrimages.com/wordpress/wp-content/uploads/2022/01/Detective-Already-Dead-Manga-01.jpg",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
+      },
       "S2EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Detective-Is-Already-Dead-S02/The-Detective-Is-Already-Dead-S02E01-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue.Box.S02E01-720p-HEVC-5BHIN-ENG-JAP5D.ESub-PIKAHD.CO.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Detective-Is-Already-Dead-S02/The-Detective-Is-Already-Dead-S02E02-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue.Box.S02E02-720p-HEVC-5BHIN-ENG-JAP5D.ESub-PIKAHD.CO.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Detective-Is-Already-Dead-S02/The-Detective-Is-Already-Dead-S02E03-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue-Box-S02E03-720p-HEVC-HIN-ENG-JAP-ESub-HindiFlix-CO.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Detective-Is-Already-Dead-S02/The-Detective-Is-Already-Dead-S02E04-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue-Box-S02E04-720p-HEVC-HIN-ENG-JAP-ESub-HindiFlix-CO.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Detective-Is-Already-Dead-S02/The_Detective_Is_Already_Dead-S02E05-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue-Box-S02E05-720p-HEVC-HIN-ENG-JAP-ESub-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue-Box-S02E06-720p-HEVC-HIN-ENG-JAP-ESub-HindiFlix-CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue.Box.S02E07-720p-x264-HIN-ENG-JAP-ESub-PIKAHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Blue-Box-S02/Blue.Box.S02E08-720p-HEVC-HIN-ENG-JAP.5.1.ESub-PIKAHD.CO.mp4",
         "server2": "",
         "server3": ""
       }
     }
   },
-   {
+  {
     "name": "The Detective Is Already Dead",
     "image": "https://static1.cbrimages.com/wordpress/wp-content/uploads/2022/01/Detective-Already-Dead-Manga-01.jpg",
     "category": "ANIMATION",
@@ -3795,271 +3657,35 @@
         "server1": "https://storage.hindiflix.cc/all_videos/The-Detective-is-Already-Dead-S01/TDDCTVALRDDED-S01E12-720p-HindiFlix.mp4",
         "server2": "",
         "server3": ""
-      }
-    }
-  },
-    {
-    "name": "Ranma ½",
-    "image": "https://tse4.mm.bing.net/th/id/OIP.utlM3dOutDOWzXCQEzaLFgHaKe?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
-      "S3EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma.1-2.S03E01.720p.HIN-ENG-JAP.x265.ESub-PikaHD.mp4",
-        "server2": "",
-        "server3": ""
       },
-      "S3EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma.1-2.S03E02.720p.10bit.HIN-ENG-JAP.ESub-PikaHD.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma-1-2-S03E03-720p-10bit-HIN-ENG-JAP-ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma-1-2-S03E04-720p-10bit-HIN-ENG-JAP-ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma-1-2-S03E05-720p-10bit-HIN-ENG-JAP-ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP6": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma-1-2-S03E06-720p-10bit-HIN-ENG-JAP-ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP7": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma.1-2.S03E07.720p.HIN-ENG-JAP.x265.ESub-PikaHD.CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP8": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma.1-2.S03E08.720p.HIN-ENG-JAP.x265.ESub-PikaHD.CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S3EP9": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma.1-2.S03E09.1080p.10bit.HIN-ENG-JAP.ESub-PikaHD.mp4",
-        "server2": "",
-        "server3": ""
-      }
-    }
-  },
-   {
-    "name": "The Elusive Samurai",
-    "image": "https://tse1.mm.bing.net/th/id/OIP.jt84XfHibJO8z3PfIXYTuAHaLH?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
       "S2EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E01-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Detective-Is-Already-Dead-S02/The-Detective-Is-Already-Dead-S02E01-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E02-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Detective-Is-Already-Dead-S02/The-Detective-Is-Already-Dead-S02E02-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E03-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Detective-Is-Already-Dead-S02/The-Detective-Is-Already-Dead-S02E03-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E04-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Detective-Is-Already-Dead-S02/The-Detective-Is-Already-Dead-S02E04-720p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
         "server2": "",
         "server3": ""
       },
       "S2EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E05-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP6": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E06-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP7": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E07-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP8": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E08-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP9": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E09-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP10": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E10-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP11": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E11-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP12": {
-        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Elusive-Samurai-S02/The-Elusive-Samurai-S02E12-720p-HEVC-HIN-JAP-HindiFlix-CO.mp4",
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The-Detective-Is-Already-Dead-S02/The_Detective_Is_Already_Dead-S02E05-720p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
         "server2": "",
         "server3": ""
       }
     }
   },
-   {
-    "name": "The Elusive Samurai",
-    "image": "https://tse1.mm.bing.net/th/id/OIP.jt84XfHibJO8z3PfIXYTuAHaLH?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
-      "S1EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/The-Elusive-Samurai-S01/TEELSVSMRI-S01E01-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/The-Elusive-Samurai-S01/TEELSVSMRI-S01E02-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/The-Elusive-Samurai-S01/TEELSVSMRI-S01E03-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/The-Elusive-Samurai-S01/TEELSVSMRI-S01E04-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/The-Elusive-Samurai-S01/TEELSVSMRI-S01E05-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP6": {
-        "server1": "https://storage.hindiflix.cc/all_videos/The-Elusive-Samurai-S01/TEELSVSMRI-S01E06-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP7": {
-        "server1": "https://storage.hindiflix.cc/all_videos/The-Elusive-Samurai-S01/TEELSVSMRI-S01E07-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP8": {
-        "server1": "https://storage.hindiflix.cc/all_videos/The-Elusive-Samurai-S01/TEELSVSMRI-S01E08-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP9": {
-        "server1": "https://storage.hindiflix.cc/all_videos/The-Elusive-Samurai-S01/TEELSVSMRI-S01E09-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP10": {
-        "server1": "https://storage.hindiflix.cc/all_videos/The-Elusive-Samurai-S01/TEELSVSMRI-S01E10-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP11": {
-        "server1": "https://storage.hindiflix.cc/all_videos/The-Elusive-Samurai-S01/TEELSVSMRI-S01E11-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP12": {
-        "server1": "https://storage.hindiflix.cc/all_videos/The-Elusive-Samurai-S01/TEELSVSMRI-S01E12-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      }
-    }
-  },
-    {
-    "name": "Ranma ½",
-    "image": "https://tse4.mm.bing.net/th/id/OIP.utlM3dOutDOWzXCQEzaLFgHaKe?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
-      "S2EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E01.720p.10bit.HIN-ENG-JAP.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E02.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E03.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E04.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E05.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mkv.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP6": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E06.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP7": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E07.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP8": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E08.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP9": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E09.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP10": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E10.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP11": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E11.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP12": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E12.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      }
-    }
-  },
-    {
+  {
     "name": "Ranma ½",
     "image": "https://tse4.mm.bing.net/th/id/OIP.utlM3dOutDOWzXCQEzaLFgHaKe?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     "category": "ANIMATION",
@@ -4125,10 +3751,115 @@
         "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S01/Ranma.1-2-2024-S01E12-720p-HIN-ENG-JAP-HindiFlix.mp4",
         "server2": "",
         "server3": ""
+      },
+      "S2EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E01.720p.10bit.HIN-ENG-JAP.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E02.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E03.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E04.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E05.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mkv.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E06.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E07.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E08.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP9": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E09.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP10": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E10.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP11": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E11.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP12": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Ranma-1-2-2024-S02/Ranma.1-2.S02E12.720p.HEVC.HIN-ENG-JAP.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma.1-2.S03E01.720p.HIN-ENG-JAP.x265.ESub-PikaHD.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma.1-2.S03E02.720p.10bit.HIN-ENG-JAP.ESub-PikaHD.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma-1-2-S03E03-720p-10bit-HIN-ENG-JAP-ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma-1-2-S03E04-720p-10bit-HIN-ENG-JAP-ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma-1-2-S03E05-720p-10bit-HIN-ENG-JAP-ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma-1-2-S03E06-720p-10bit-HIN-ENG-JAP-ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma.1-2.S03E07.720p.HIN-ENG-JAP.x265.ESub-PikaHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma.1-2.S03E08.720p.HIN-ENG-JAP.x265.ESub-PikaHD.CO.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP9": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/ranma-S03/Ranma.1-2.S03E09.1080p.10bit.HIN-ENG-JAP.ESub-PikaHD.mp4",
+        "server2": "",
+        "server3": ""
       }
     }
   },
-   {
+  {
     "name": "The Frontier Lord Begins With Zero Subjects",
     "image": "https://m.media-amazon.com/images/M/MV5BYWI0NGFkMDEtOThjOC00NTQ4LTg4OTMtN2ZkMmMxZmM3OGIyXkEyXkFqcGc@._V1_.jpg",
     "category": "ANIMATION",
@@ -4155,44 +3886,44 @@
         "server2": "",
         "server3": ""
       },
-       "S1EP5": {
+      "S1EP5": {
         "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The.Frontier.Lord.Begins.with.Zero.Subjects-S01/The-Frontier-Lord-Begins-with-Zero-Subjects-S01E05-720p-WEB-DL-HIN-JAP-x265-ESub-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       },
-        "S1EP6": {
+      "S1EP6": {
         "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The.Frontier.Lord.Begins.with.Zero.Subjects-S01/The-Frontier-Lord-Begins-with-Zero-Subjects-S01E06-720p-WEB-DL-HIN-JAP-x265-ESub-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       },
-        "S1EP7": {
+      "S1EP7": {
         "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The.Frontier.Lord.Begins.with.Zero.Subjects-S01/The-Frontier-Lord-Begins-with-Zero-Subjects-S01E07-720p-10bit-WEB-DL-HIN-JAP-ESub-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       },
-        "S1EP8": {
+      "S1EP8": {
         "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The.Frontier.Lord.Begins.with.Zero.Subjects-S01/The-Frontier-Lord-Begins-with-Zero-Subjects-S01E08-720p-10bit-WEB-DL-HIN-JAP-ESub-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       },
-        "S1EP9": {
+      "S1EP9": {
         "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The.Frontier.Lord.Begins.with.Zero.Subjects-S01/The-Frontier-Lord-Begins-with-Zero-Subjects-S01E09-720p-WEB-DL-HIN-JAP-x265-ESub-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       },
-        "S1EP10": {
+      "S1EP10": {
         "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The.Frontier.Lord.Begins.with.Zero.Subjects-S01/The.Frontier.Lord.Begins.with.Zero.Subjects.S01E10.720p.WEB-DL.HIN-JAP.x265.ESub-PikaHD.mp4",
         "server2": "",
         "server3": ""
       },
-        "S1EP11": {
+      "S1EP11": {
         "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The.Frontier.Lord.Begins.with.Zero.Subjects-S01/The.Frontier.Lord.Begins.with.Zero.Subjects.S01E11.720p.10bit.WEB-DL.HIN-JAP.ESub-PikaHD.mp4",
         "server2": "",
         "server3": ""
       }
     }
   },
-   {
+  {
     "name": "The Exiled Heavy Knight Knows How To Game The System",
     "image": "https://lesleysanimeandmangacorner.com/wp-content/uploads/2026/06/the-exiled-heavy-knight-knows-how-to-game-the-system-key-art.jpg",
     "category": "ANIMATION",
@@ -4291,140 +4022,6 @@
       },
       "S1EP19": {
         "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The.Exiled.Heavy.Knight.Knows.How.to.Game.the.System-S01/The_Exiled_Heavy_Knight_Knows_How_to_Game_the_System-S01E19-1080p-HEVC-HIN-ENG-JAP-PIKAHD.CO.mp4",
-        "server2": "",
-        "server3": ""
-      }
-    }
-  },
-   {
-    "name": "Mushoku Tensei: Jobless Reincarnation",
-    "image": "https://aniwave.ms/storage/media/2026/11/mushoku-tensei-jobless-reincarnation-season-3.webp",
-    "category": "ANIMATION",
-    "country": "japan",
-    "language": "hindi",
-    "episodes": {
-      "S2EP1": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E01-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP2": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E02-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP3": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E03-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP4": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E04-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP5": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E05-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP6": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E06-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP7": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E07-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP8": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E08-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP9": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E09-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP10": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E10-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP11": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E11-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP12": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E12-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP13": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E13-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP14": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E14-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP15": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E15-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP16": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E16-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP17": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E17-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP18": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E18-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP19": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E19-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP20": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E20-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP21": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E21-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP22": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E22-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP23": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E23-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP24": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E24-720p-HindiFlix.mp4",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP25": {
-        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E25-720p-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       }
@@ -4549,6 +4146,131 @@
       },
       "S1EP23": {
         "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S01/MKTNS-S01E23-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E01-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E02-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E03-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E04-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E05-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E06-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E07-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E08-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP9": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E09-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP10": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E10-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP11": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E11-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP12": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E12-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP13": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E13-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP14": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E14-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP15": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E15-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP16": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E16-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP17": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E17-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP18": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E18-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP19": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E19-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP20": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E20-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP21": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E21-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP22": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E22-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP23": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E23-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP24": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E24-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP25": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Mushoku-Tensei-S02/MKTNS-S02E25-720p-HindiFlix.mp4",
         "server2": "",
         "server3": ""
       }
@@ -4743,6 +4465,66 @@
     "country": "japan",
     "language": "hindi",
     "episodes": {
+      "S1EP1": {
+        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E01%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E02%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E03%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E04%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E05%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E06%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E07%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E08%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E09%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E10%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E11%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E12%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
+        "server2": "",
+        "server3": ""
+      },
       "S2EP1": {
         "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E01%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
         "server2": "",
@@ -5368,210 +5150,6 @@
     }
   },
   {
-    "name": "Baki Hanma",
-    "image": "https://ctgmovies.com/imgcache/69/69bb44591d5d6a9d701ceb190e24b9314bb50c08.webp",
-    "category": "",
-    "country": "Japan",
-    "language": "hindi",
-    "episodes": {
-      "S1EP1": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E01%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP2": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E02%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP3": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E03%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP4": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E04%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP5": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E05%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP6": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E06%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP7": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E07%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP8": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E08%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP9": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E09%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP10": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E10%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP11": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E11%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S1EP12": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S01%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S01%20E12%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP1": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E01%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP2": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E02%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP3": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E03%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP4": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E04%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP5": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E05%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP6": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E06%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP7": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E07%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP8": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E08%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP9": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E09%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP10": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E10%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP11": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E11%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP12": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E12%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP13": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E13%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP14": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E14%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP15": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E15%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP16": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E16%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP17": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E17%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP18": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E18%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP19": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E19%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP20": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E20%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP21": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E21%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP22": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E22%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP23": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E23%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP24": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E24%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP25": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E25%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP26": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E26%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      },
-      "S2EP27": {
-        "server1": "https://data.ctgfun.com/disk11/disk11/TV%20SERIES%20-%20PART%20THREE/Baki%20Hanma/Baki%20Hanma%20S02%20Hindi%20English%20Japaese%20720p%20WEBRip%20x264%20%5BDDN%5D/Baki%20Hanma%20S02%20E27%20WebRip%20720p%20Hin%20Eng%20Jpn%20x264%20ESub%20%5BDDN%5D.mkv",
-        "server2": "",
-        "server3": ""
-      }
-    }
-  },
-  {
     "name": "The Great Cleric",
     "image": "https://ctgmovies.com/imgcache/dc/dc29ee402901b98eeda4cfaaae9aba1ebd19bb3e.webp",
     "category": "Animation",
@@ -5770,7 +5348,7 @@
     }
   },
   {
-    "name": " Was Reincarnated as the 7th Prince",
+    "name": "Was Reincarnated as the 7th Prince",
     "image": "https://ctgmovies.com/imgcache/ae/aefe8fee089de1a53c32c3ab1495f6b5dd4a68e0.webp",
     "category": "Animation",
     "country": "japan",
