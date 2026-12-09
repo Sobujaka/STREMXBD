@@ -1,5 +1,264 @@
 [
   {
+    "name": "Baby Steps",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/579/1448179.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/01.%20Tennis%20and%20Notes.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/02.%20Methodical%20and%20Unorganized.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/03.%20The%20Contest%20is%20a%20Fight.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/04.%20Face%20of%20Conviction.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/05.%20A%20First%20Match%20Full%20of%20Surprises.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/06.%20Diamond%20in%20the%20Rough.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/07.%209Square%20and%20Reality.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/08.%20One%20Year%20and%20Twenty%20Notebooks.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/09.%20Diligence%20is%20My%20Style.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/10.%20Unease%20on%20the%20Edge.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/11.%20Risk%20and%20Possibility.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/12.%20Improvement%20by%20Memory.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/13.%20Art%20and%20Technique.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/14.%20Putting%20the%20Pieces%20Together.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/15.%20Plan%20to%20Be%20Forceful.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/16.%20Beast%20and%20Initiative.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/17.%20Pro%20At%20My%20Age.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/18.%20Determination%20and%20Presentation.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/19.%20Resolve%20and%20Hell.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/20.%20Meat%20Buns%20and%20Yakisoba.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/21.%20Consistency%20and%20Change.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/22.%20Fundamentals%20are%20the%20Weakness.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/23.%20Reckless%20100Square.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/24.%20Duty%20and%20Desire.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%201/25.%20Eiichiro%20and%20Natsu.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/01.%20The%20World%20and%20the%20Wall.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/02.%20A%20Vicious%20Circle%20is%20Lucky.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/03.%20Data%20for%20the%20Future.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/04.%20Awakening%20to%20Simplicity.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/05.%20Takuma's%20Decision.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/06.%20First%20Encounter%20by%20Scouting.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/07.%20Revenge%20at%20the%20Critical%20Moment.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/08.%20The%20Speed%20of%20Evolution.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/09.%20Baffled%20by%20Intuition.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/10.%20Start%20with%20a%20Roar.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/11.%20Choices%20and%20Explosive%20Power.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/12.%20Full%20Force%20Toward%20Adversity.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/13.%20Gathering%20of%20Rivals.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/14.%20Moonlight%20and%20the%20Sound%20of%20Waves.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/15.%20A%20Hero%20and%20Loud%20Cheers.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/16.%20Whish,%20Then%20Fwoom.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/17.%20Dramatic%20By%20Nature.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/18.%20Visualize%20the%20Pressure.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/19.%20A%20Rude%20First%20Meeting.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/20.%20Psychological%20Warfare%20and%20SelfControl.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/21.%20Good,%20Evil,%20and%20Rules.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/22.%20Existence%20is%20the%20Driving%20Force.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/23.%20Aggressive%20is%20Ideal.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/24.%20Recklessness%20and%20Surprise.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baby%20Steps%20(2014-2015)/Season%202/25.%20Final%20Set.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "Azumanga Daioh The Animation (Azumanga daiô)",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/41/104987.jpg",
     "category": "ANIMATION",
