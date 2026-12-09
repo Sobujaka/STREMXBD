@@ -1,5 +1,74 @@
 [ 
   {
+    "name": "Angels of Death",
+    "image": "https://i1.wp.com/image.tmdb.org/t/p/w500/rbeTjIHXyb0LUUWzxaF8epmqWW2.jpg?ssl=1&resize=230,345",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "english",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angels%20of%20Death%20%20(2018)/Season%201/Angels%20of%20Death%20-%2001%20-%20Kill%20me...%20please.%20%20%20[MCR]%20[8C91BCDC].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angels%20of%20Death%20%20(2018)/Season%201/Angels%20of%20Death%20-%2002%20-%20Your%20grave%20is%20not%20here%20%20[MCR]%20[4E91D8DF].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angels%20of%20Death%20%20(2018)/Season%201/Angels%20of%20Death%20-%2003%20-%20I%20swear%20to%20God%20%20[MCR]%20[F4AE4C45].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angels%20of%20Death%20%20(2018)/Season%201/Angels%20of%20Death%20-%2004%20-%20A%20sinner%20has%20no%20right%20of%20choice%20%20[MCR]%20[5163C2EC].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angels%20of%20Death%20%20(2018)/Season%201/Angels%20of%20Death%20-%2005%20-%20Don't%20let%20me%20kill%20you%20just%20yet.%20%20[MCR]%20[0A0C61EA].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angels%20of%20Death%20%20(2018)/Season%201/Angels%20of%20Death%20-%2006%20-%20Zack%20is%20the%20only%20one%20who%20can%20kill%20me.%20%20[MCR]%20[A56CFD4D].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angels%20of%20Death%20%20(2018)/Season%201/Angels%20of%20Death%20-%2007%20-%20Who%20are%20you%20%20[MCR]%20[AC03846C].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angels%20of%20Death%20%20(2018)/Season%201/Angels%20of%20Death%20-%2008%20-%20Yeah…,%20I'm%20a%20monster.%20%20[MCR]%20[9F935505].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angels%20of%20Death%20%20(2018)/Season%201/Angels%20of%20Death%20-%2009%20-%20There%20is%20no%20God%20in%20this%20World%20%20[MCR]%20[59E78ED6].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angels%20of%20Death%20%20(2018)/Season%201/Angels%20of%20Death%20-%2010%20-%20The%20witch%20trial%20shall%20start.%20%20[MCR]%20[B9E3B1B9].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angels%20of%20Death%20%20(2018)/Season%201/Angels%20of%20Death%20-%2011%20-%20'cause%20you%20are%20my%20God,%20Zack%20%20[MCR]%20[A57E3CEF].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angels%20of%20Death%20%20(2018)/Season%201/Angels%20of%20Death%20-%2012%20-%20Try%20to%20know%20everything%20about%20Her%20%20[MCR]%20[60085434].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "Angel Beats!",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/21/53696.jpg",
     "category": "ANIMATION",
