@@ -1,4 +1,68 @@
 [ 
+  {
+    "name": "Angel Beats!",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/21/53696.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "english",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angel%20Beats!%20(2010)/Season%201/[bonkai77].Angel.Beats!.Episode.01.Departure.1080p.Dual.Audio.Bluray%20[F602CA20].mkv",
+        "server2": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angel%20Beats!%20(2010)/Season%201/[bonkai77].Angel.Beats!.Episode.02.Guild.1080p.Dual.Audio.Bluray%20[07BC7863].mkv",
+        "server3": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angel%20Beats!%20(2010)/Season%201/[bonkai77].Angel.Beats!.Episode.03.My.Song.1080p.Dual.Audio.Bluray%20[444288C6].mkv"
+      },
+      "S1EP1_2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angel%20Beats!%20(2010)/Season%201/[bonkai77].Angel.Beats!.Episode.04.Day.Game.1080p.Dual.Audio.Bluray%20[A309CB0A].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angel%20Beats!%20(2010)/Season%201/[bonkai77].Angel.Beats!.Episode.05.Favorite.Flavor.1080p.Dual.Audio.Bluray%20[A1E9DC78].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angel%20Beats!%20(2010)/Season%201/[bonkai77].Angel.Beats!.Episode.06.Family.Affair.1080p.Dual.Audio.Bluray%20[CDCF63A6].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angel%20Beats!%20(2010)/Season%201/[bonkai77].Angel.Beats!.Episode.07.Alive.1080p.Dual.Audio.Bluray%20[09CBEA06].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angel%20Beats!%20(2010)/Season%201/[bonkai77].Angel.Beats!.Episode.08.Dancer.in.the.Dark.1080p.Dual.Audio.Bluray%20[719F142D].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angel%20Beats!%20(2010)/Season%201/[bonkai77].Angel.Beats!.Episode.09.In.Your.Memory.1080p.Dual.Audio.Bluray%20[9349B5A7].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angel%20Beats!%20(2010)/Season%201/[bonkai77].Angel.Beats!.Episode.10.Goodbye.Days.1080p.Dual.Audio.Bluray%20[53C1FE9E].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angel%20Beats!%20(2010)/Season%201/[bonkai77].Angel.Beats!.Episode.11.Change.the.World.1080p.Dual.Audio.Bluray%20[1F9A98F5].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angel%20Beats!%20(2010)/Season%201/[bonkai77].Angel.Beats!.Episode.12.Knockin`.on.Heaven`s.Door.1080p.Dual.Audio.Bluray%20[A32FD934].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Angel%20Beats!%20(2010)/Season%201/[bonkai77].Angel.Beats!.Episode.13.Graduation.1080p.Dual.Audio.Bluray%20[8EE135F2].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
     {
     "name": "American Dad!",
     "image": "https://m.media-amazon.com/images/M/MV5BZDI4ZWYwMGUtZGE1Yi00OTc5LWI3NDctMGY4ZWE4NzI4NWUwXkEyXkFqcGc@._V1_QL75_UX190_CR0,2,190,281_.jpg",
