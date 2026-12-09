@@ -1,5 +1,54 @@
 [
   {
+    "name": "Arknights Reimei Zensou",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/577/1442982.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arknights%20Reimei%20Zensou%20(2022)/Season%201/[SubsPlease]%20Arknights%20-%20Reimei%20Zensou%20-%2001v2%20(1080p)%20[EFFF23E5].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arknights%20Reimei%20Zensou%20(2022)/Season%201/[SubsPlease]%20Arknights%20-%20Reimei%20Zensou%20-%2002v2%20(1080p)%20[F67E25D2].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arknights%20Reimei%20Zensou%20(2022)/Season%201/[SubsPlease]%20Arknights%20-%20Reimei%20Zensou%20-%2003v2%20(1080p)%20[49A5BE30].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arknights%20Reimei%20Zensou%20(2022)/Season%201/[SubsPlease]%20Arknights%20-%20Reimei%20Zensou%20-%2004%20(1080p)%20[9126D49A].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arknights%20Reimei%20Zensou%20(2022)/Season%201/[SubsPlease]%20Arknights%20-%20Reimei%20Zensou%20-%2005%20(1080p)%20[5917B992].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arknights%20Reimei%20Zensou%20(2022)/Season%201/[SubsPlease]%20Arknights%20-%20Reimei%20Zensou%20-%2006%20(1080p)%20[FBC72833].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arknights%20Reimei%20Zensou%20(2022)/Season%201/[SubsPlease]%20Arknights%20-%20Reimei%20Zensou%20-%2007%20(1080p)%20[951620CF].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arknights%20Reimei%20Zensou%20(2022)/Season%201/[SubsPlease]%20Arknights%20-%20Reimei%20Zensou%20-%2008v2%20(1080p)%20[BA1AE098].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "Aquarion EVOL",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/21/54679.jpg",
     "category": "ANIMATION",
