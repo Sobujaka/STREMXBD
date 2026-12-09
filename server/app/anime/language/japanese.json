@@ -1,5 +1,144 @@
 [
   {
+    "name": "Azumanga Daioh The Animation (Azumanga daiô)",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/41/104987.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2001%20-%20Miss%20Yukari.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2002%20-%20Osaka%20Day.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2003%20-%20Nyamo.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2004%20-%20Pool%20Pool%20Pool.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2005%20-%20Summer%20Break.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2006%20-%20Sports%20Fest.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2007%20-%20Culture%20Fest.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2008%20-%20New%20Years%20Dream%20Special.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2009%20-%20Miss%20Sakaki.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2010%20-%20We%20are%202nd%20Year%20Students.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2011%20-%20Kagura%20and%20Sakaki.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2012%20-%20Chiyo-chans%20Day.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2013%20-%20Exams.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2014%20-%20The%20Ocean%20Kimonos%20and%20Party.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2015%20-%20Sports%20Fest%202nd%20Year.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2016%20-%20Culture%20Fest%202nd%20Year.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2017%20-%20End%20of%202nd%20Semester%20and%20Christmas.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2018%20-%20Koyomis%20Ordeals.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2019%20-%20One%20Spring%20Night.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2020%20-%203rd%20Year.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2021%20-%20School%20Trip.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2022%20-%20Entrance%20Exams%20Study.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2023%20-%20Last%20Sports%20Fest.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2024%20-%20Yamamayaa.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2025%20-%20Onwards%20Entrance%20Exams.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azumanga%20Daioh%20The%20Animation%20(Azumanga%20daiô)%20(2022)/Season%201/Azumanga%20Daioh%20-%20Episode%2026%20-%20Graduation%20Ceremony.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "Asu no yoichi!",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/73/182815.jpg",
     "category": "ANIMATION",
