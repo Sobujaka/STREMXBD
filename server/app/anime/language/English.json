@@ -1,4 +1,476 @@
- [
+  [
+  {
+    "name": "Back Arrow",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/583/1457709.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E01-Do%20Guys%20From%20the%20Sky%20Have%20Undies%20[52B21D75].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2001.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E02-Is%20Having%20Dreams%20a%20Burden%20[12C39ADA].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2002.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2003.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E03-Does%20a%20Huge%20Ship%20Bring%20Hope%20[4774B033].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2004.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E04-Does%20Genius%20Come%20When%20Least%20Expected%20[3D2CB67C].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E05-Is%20Today%20Yesterday's%20Tomorrow%20[0A9AD173].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2005.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E06-Are%20Pretty%20Boy%20Farms%20a%20Thing%20[09EA2F25].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2006.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2007.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E07-Is%20the%20Wall%20Really%20That%20Solid%20[0CA4ACF2].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2008.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E08-What%20is%20the%20Bloodstained%20Knight%20Hiding%20[5F0D7660].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2009.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E09-Why%20Do%20Lips%20that%20Profess%20Love%20Hide%20Fangs%20[5B10131E].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2010.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E10-Can%20Have-Nots%20Have%20Backbone%20[EC280C8B].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2011.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E11-Is%20This%20a%20Head-to-Head%20Fight%20[C86C1A2B].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2012.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E12-Is%20Too%20Much%20Pride%20A%20Problem%20[214A8D78].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E13-Do%20the%20Heavens%20Cry%20When%20the%20Princess%20Rises%20[FE393D00].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2013.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP27": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E14-Is%20There%20Love%20on%20the%20Battlefield%20[EEA3B8EA].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP28": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2014.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP29": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E15-What%20Will%20the%20Riots%20Produce%20[3DCA65D7].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP30": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2015.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP31": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E16-When%20People%20Want%20Peace,%20What%20Does%20God%20Desire%20[AC5486A3].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP32": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2016.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP33": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E17-So%20Will%20They%20Stand%20Up%20[BC978966].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP34": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2017.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP35": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E18-Is%20This%20the%20World's%20Truth%20[BBF64198].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP36": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2018.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP37": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E19-Can%20You%20Sort%20This%20Out%20[7AFF681C].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP38": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2019.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP39": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2020.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP40": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E20-Does%20People's%20Anger%20Reach%20God%20[1005F23E].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP41": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2021.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP42": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E21-Who%20Will%20Stop%20Me%20[2EAFC8B0].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP43": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2022.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP44": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E22-But%20What%20Do%20I%20Live%20For%20[0DAA8A4C].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP45": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2023.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP46": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E23-Is%20it%20a%20Sign%20of%20Ruin%20That%20Falls%20From%20Heaven%20[23CE87A5].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP47": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/Season%201/S01E24-Final%20Episode%20[A3DECC43].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP48": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Back%20Arrow%20(2021)/[EMBER]%20Back%20Arrow%20-%2024.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Baka and Test-Summon the Beasts",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6347-DCSHLkCY7UT3.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%201/[SageArt]%20Baka%20and%20Test%2001%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/OVA/[SageArt]%20Baka%20and%20Test%20OVA%20-%201%20-%20Me,%20Maids,%20and%20a%20New%20Start%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%201/[SageArt]%20Baka%20and%20Test%2002%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/OVA/[SageArt]%20Baka%20and%20Test%20OVA%20-%202%20-%20Idiots,%20Fireworks%20and%20the%20Summoner%20Tournament%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%201/[SageArt]%20Baka%20and%20Test%2003%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%201/[SageArt]%20Baka%20and%20Test%2004%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%201/[SageArt]%20Baka%20and%20Test%2005%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%201/[SageArt]%20Baka%20and%20Test%2006%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%201/[SageArt]%20Baka%20and%20Test%2007%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%201/[SageArt]%20Baka%20and%20Test%2008%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%201/[SageArt]%20Baka%20and%20Test%2009%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%201/[SageArt]%20Baka%20and%20Test%2010%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%201/[SageArt]%20Baka%20and%20Test%2011%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%201/[SageArt]%20Baka%20and%20Test%2012%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%201/[SageArt]%20Baka%20and%20Test%2013%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%202/[SageArt]%20Baka%20and%20Test%20-%20Summon%20the%20Beasts%20S2%20Ep%2001%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%202/[SageArt]%20Baka%20and%20Test%20–%20Summon%20the%20Beasts%20S2%20Ep%2002%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%202/[SageArt]%20Baka%20and%20Test%20–%20Summon%20the%20Beasts%20S2%20Ep%2003%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%202/[SageArt]%20Baka%20and%20Test%20–%20Summon%20the%20Beasts%20S2%20Ep%2004%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%202/[SageArt]%20Baka%20and%20Test%20–%20Summon%20the%20Beasts%20S2%20Ep%2005%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%202/[SageArt]%20Baka%20and%20Test%20–%20Summon%20the%20Beasts%20S2%20Ep%2006%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%202/[SageArt]%20Baka%20and%20Test%20–%20Summon%20the%20Beasts%20S2%20Ep%2007%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%202/[SageArt]%20Baka%20and%20Test%20-%20Summon%20the%20Beasts%20S2%20Ep%2008%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%202/[SageArt]%20Baka%20and%20Test%20–%20Summon%20the%20Beasts%20S2%20Ep%2009%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%202/[SageArt]%20Baka%20and%20Test%20-%20Summon%20the%20Beasts%20S2%20Ep%2010%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%202/[SageArt]%20Baka%20and%20Test%20-%20Summon%20the%20Beasts%20S2%20Ep%2011%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%202/[SageArt]%20Baka%20and%20Test%20–%20Summon%20the%20Beasts%20S2%20Ep%2012%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baka%20and%20Test-Summon%20the%20Beasts%20(2010)/Season%202/[SageArt]%20Baka%20and%20Test%20–%20Summon%20the%20Beasts%20S2%20Ep%2013%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Banished from the Hero's Party, I Decided to Live a Quiet Life in the Countryside (Shin no Nakama ja Nai to Yuusha no Party o Oidasareta node, Henkyou de Slow Life Suru Koto ni Shimashita)",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/358/897389.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Banished%20from%20the%20Hero's%20Party,%20I%20Decided%20to%20Live%20a%20Quiet%20Life%20in%20the%20Countryside%20(Shin%20no%20Nakama%20ja%20Nai%20to%20Yuusha%20no%20Party%20o%20Oidasareta%20node,%20Henkyou%20de%20Slow%20Life%20Suru%20Koto%20ni%20Shimashita)%20(2021)/Season%201/Banished%20From%20The%20Hero's%20Party,%20I%20Decided%20To%20Live%20A%20Quiet%20Life%20In%20The%20Countryside%20-%20S01E01.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Banished%20from%20the%20Hero's%20Party,%20I%20Decided%20to%20Live%20a%20Quiet%20Life%20in%20the%20Countryside%20(Shin%20no%20Nakama%20ja%20Nai%20to%20Yuusha%20no%20Party%20o%20Oidasareta%20node,%20Henkyou%20de%20Slow%20Life%20Suru%20Koto%20ni%20Shimashita)%20(2021)/Season%201/Banished%20From%20The%20Hero's%20Party,%20I%20Decided%20To%20Live%20A%20Quiet%20Life%20In%20The%20Countryside%20-%20S01E02.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Banished%20from%20the%20Hero's%20Party,%20I%20Decided%20to%20Live%20a%20Quiet%20Life%20in%20the%20Countryside%20(Shin%20no%20Nakama%20ja%20Nai%20to%20Yuusha%20no%20Party%20o%20Oidasareta%20node,%20Henkyou%20de%20Slow%20Life%20Suru%20Koto%20ni%20Shimashita)%20(2021)/Season%201/Banished%20From%20The%20Hero's%20Party,%20I%20Decided%20To%20Live%20A%20Quiet%20Life%20In%20The%20Countryside%20-%20S01E03.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Banished%20from%20the%20Hero's%20Party,%20I%20Decided%20to%20Live%20a%20Quiet%20Life%20in%20the%20Countryside%20(Shin%20no%20Nakama%20ja%20Nai%20to%20Yuusha%20no%20Party%20o%20Oidasareta%20node,%20Henkyou%20de%20Slow%20Life%20Suru%20Koto%20ni%20Shimashita)%20(2021)/Season%201/Banished%20From%20The%20Hero's%20Party,%20I%20Decided%20To%20Live%20A%20Quiet%20Life%20In%20The%20Countryside%20-%20S01E04.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Banished%20from%20the%20Hero's%20Party,%20I%20Decided%20to%20Live%20a%20Quiet%20Life%20in%20the%20Countryside%20(Shin%20no%20Nakama%20ja%20Nai%20to%20Yuusha%20no%20Party%20o%20Oidasareta%20node,%20Henkyou%20de%20Slow%20Life%20Suru%20Koto%20ni%20Shimashita)%20(2021)/Season%201/Banished%20From%20The%20Hero's%20Party,%20I%20Decided%20To%20Live%20A%20Quiet%20Life%20In%20The%20Countryside%20-%20S01E05.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Banished%20from%20the%20Hero's%20Party,%20I%20Decided%20to%20Live%20a%20Quiet%20Life%20in%20the%20Countryside%20(Shin%20no%20Nakama%20ja%20Nai%20to%20Yuusha%20no%20Party%20o%20Oidasareta%20node,%20Henkyou%20de%20Slow%20Life%20Suru%20Koto%20ni%20Shimashita)%20(2021)/Season%201/Banished%20From%20The%20Hero's%20Party,%20I%20Decided%20To%20Live%20A%20Quiet%20Life%20In%20The%20Countryside%20-%20S01E06.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Banished%20from%20the%20Hero's%20Party,%20I%20Decided%20to%20Live%20a%20Quiet%20Life%20in%20the%20Countryside%20(Shin%20no%20Nakama%20ja%20Nai%20to%20Yuusha%20no%20Party%20o%20Oidasareta%20node,%20Henkyou%20de%20Slow%20Life%20Suru%20Koto%20ni%20Shimashita)%20(2021)/Season%201/Banished%20From%20The%20Hero's%20Party,%20I%20Decided%20To%20Live%20A%20Quiet%20Life%20In%20The%20Countryside%20-%20S01E07.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Banished%20from%20the%20Hero's%20Party,%20I%20Decided%20to%20Live%20a%20Quiet%20Life%20in%20the%20Countryside%20(Shin%20no%20Nakama%20ja%20Nai%20to%20Yuusha%20no%20Party%20o%20Oidasareta%20node,%20Henkyou%20de%20Slow%20Life%20Suru%20Koto%20ni%20Shimashita)%20(2021)/Season%201/Banished%20From%20The%20Hero's%20Party,%20I%20Decided%20To%20Live%20A%20Quiet%20Life%20In%20The%20Countryside%20-%20S01E08.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Banished%20from%20the%20Hero's%20Party,%20I%20Decided%20to%20Live%20a%20Quiet%20Life%20in%20the%20Countryside%20(Shin%20no%20Nakama%20ja%20Nai%20to%20Yuusha%20no%20Party%20o%20Oidasareta%20node,%20Henkyou%20de%20Slow%20Life%20Suru%20Koto%20ni%20Shimashita)%20(2021)/Season%201/Banished%20From%20The%20Hero's%20Party,%20I%20Decided%20To%20Live%20A%20Quiet%20Life%20In%20The%20Countryside%20-%20S01E09.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Banished%20from%20the%20Hero's%20Party,%20I%20Decided%20to%20Live%20a%20Quiet%20Life%20in%20the%20Countryside%20(Shin%20no%20Nakama%20ja%20Nai%20to%20Yuusha%20no%20Party%20o%20Oidasareta%20node,%20Henkyou%20de%20Slow%20Life%20Suru%20Koto%20ni%20Shimashita)%20(2021)/Season%201/Banished%20From%20The%20Hero's%20Party,%20I%20Decided%20To%20Live%20A%20Quiet%20Life%20In%20The%20Countryside%20-%20S01E10.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Banished%20from%20the%20Hero's%20Party,%20I%20Decided%20to%20Live%20a%20Quiet%20Life%20in%20the%20Countryside%20(Shin%20no%20Nakama%20ja%20Nai%20to%20Yuusha%20no%20Party%20o%20Oidasareta%20node,%20Henkyou%20de%20Slow%20Life%20Suru%20Koto%20ni%20Shimashita)%20(2021)/Season%201/Banished%20From%20The%20Hero's%20Party,%20I%20Decided%20To%20Live%20A%20Quiet%20Life%20In%20The%20Countryside%20-%20S01E11.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Banished%20from%20the%20Hero's%20Party,%20I%20Decided%20to%20Live%20a%20Quiet%20Life%20in%20the%20Countryside%20(Shin%20no%20Nakama%20ja%20Nai%20to%20Yuusha%20no%20Party%20o%20Oidasareta%20node,%20Henkyou%20de%20Slow%20Life%20Suru%20Koto%20ni%20Shimashita)%20(2021)/Season%201/Banished%20From%20The%20Hero's%20Party,%20I%20Decided%20To%20Live%20A%20Quiet%20Life%20In%20The%20Countryside%20-%20S01E12.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Banished%20from%20the%20Hero's%20Party,%20I%20Decided%20to%20Live%20a%20Quiet%20Life%20in%20the%20Countryside%20(Shin%20no%20Nakama%20ja%20Nai%20to%20Yuusha%20no%20Party%20o%20Oidasareta%20node,%20Henkyou%20de%20Slow%20Life%20Suru%20Koto%20ni%20Shimashita)%20(2021)/Season%201/Banished%20From%20The%20Hero's%20Party,%20I%20Decided%20To%20Live%20A%20Quiet%20Life%20In%20The%20Countryside%20-%20S01E13.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
   {
     "name": "Avatar-The Last Airbender",
     "image": "https://media.kitsu.app/anime/poster_images/7926/large.jpg",
