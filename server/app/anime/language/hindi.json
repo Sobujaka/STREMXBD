@@ -1,5 +1,74 @@
 [
   {
+    "name": "Aoashi",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/637/1592578.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoashi%20(2022)/Season%201/Aoashi.S01E13.Turn.1080p.DSNP.WEB-DL.AAC2.0.x264-Telly.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoashi%20(2022)/Season%201/Aoashi.S01E14.Its.Just.Soccer.1080p.DSNP.WEB-DL.AAC2.0.x264-Telly.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoashi%20(2022)/Season%201/Aoashi.S01E15.Where.I.Ought.to.Be.1080p.DSNP.WEB-DL.AAC2.0.x264-Telly.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoashi%20(2022)/Season%201/Aoashi.S01E16.Like.You.1080p.DSNP.WEB-DL.AAC2.0.x264-Telly.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoashi%20(2022)/Season%201/Aoashi.S01E17.Tokyo.Metropolis.League.Match.7.Tama.Sports.University.High.School.1080p.DSNP.WEB-DL.AAC2.0.x264-Telly.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoashi%20(2022)/Season%201/Aoashi.S01E18.Wind.of.Change.1080p.DSNP.WEB-DL.AAC2.0.x264-Telly.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoashi%20(2022)/Season%201/Aoashi.S01E19.What.We.Lack.1080p.DSNP.WEB-DL.AAC2.0.x264-Telly.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoashi%20(2022)/Season%201/Aoashi.S01E20.The.Truly.Weak.One.1080p.DSNP.WEB-DL.AAC2.0.x264-Telly.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoashi%20(2022)/Season%201/Aoashi.S01E21.Tokyo.Metropolis.League.Match.8.Tokyo.Musashino.Football.Club.Youths.1080p.DSNP.WEB-DL.AAC2.0.x264-Telly.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoashi%20(2022)/Season%201/Aoashi.S01E22.Like.a.Demon.1080p.DSNP.WEB-DL.AAC2.0.x264-Telly.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoashi%20(2022)/Season%201/Aoashi.S01E23.Do.Your.Best.Dont.Lose.Fight.to.Your.Limits.1080p.DSNP.WEB-DL.AAC2.0.x264-Telly.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoashi%20(2022)/Season%201/Aoashi.S01E24.From.Now.1080p.DSNP.WEB-DL.AAC2.0.x264-Telly.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "A Wild Last Boss Appeared!",
     "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1789798793-4337-160089.jpg",
     "category": "ANIMATION",
