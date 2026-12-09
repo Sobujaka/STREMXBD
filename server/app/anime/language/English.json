@@ -1,5 +1,487 @@
  [
   {
+    "name": "Avatar-The Last Airbender",
+    "image": "https://media.kitsu.app/anime/poster_images/7926/large.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E01.The.Boy.in.the.Iceberg.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Specials/Avatar%20The%20Last%20Airbender%20001%20un-aired%20Pilot%20(no%20Commentary).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E02.The.Avatar.Returns.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Specials/Avatar%20The%20Last%20Airbender%20003%20chibi%20Short%20-%20Swamp%20Skiin'%20Throwdown.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E03.The.Southern.Air.Temple.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Specials/Avatar%20The%20Last%20Airbender%20004%20chibi%20Short%20-%20Bending%20Battle.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E04.The.Warriors.of.Kyoshi.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Specials/Avatar%20The%20Last%20Airbender%20005%20chibi%20Short%20-%20School%20Time%20Shipping.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E05.The.King.of.Omashu.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Specials/Avatar%20The%20Last%20Airbender%20006%20[animated%20Graphic%20Novel]%20Escape%20From%20The%20Spirt%20World.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E06.Imprisoned.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E07.The.Spirit.World.Winter.Solstice.(1).720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E08.Avatar.Roku.Winter.Solstice.(2).720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E09.The.Waterbending.Scroll.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E10.Jet.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E11.The.Great.Divide.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E12.The.Storm.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E13.The.Blue.Spirit.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E14.The.Fortuneteller.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E15.Bato.of.the.Water.Tribe.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E16.The.Deserter.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E17.The.Northern.Air.Temple.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E18.The.Waterbending.Master.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E19.The.Siege.of.the.North.(1).720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2001%20(Book%201%20-%20Water)/Avatar.The.Last.Airbender.S01E20.The.Siege.of.the.North.(2).720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E01.The.Avatar.State.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E02.The.Cave.of.Two.Lovers.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E03.Return.to.Omashu.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E04.The.Swamp.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E05.Avatar.Day.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E06.The.Blind.Bandit.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E07.Zuko.Alone.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E08.The.Chase.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E09.Bitter.Work.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E10.The.Library.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E11.The.Desert.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar%20The%20Last%20Airbender%20S02e12%20-%20Journey%20To%20Ba%20Sing%20Se,%20Part%201%20-%20The%20Serpent's%20Pass%20(720p%20x265%20BMG).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar%20The%20Last%20Airbender%20S02e13%20-%20Journey%20To%20Ba%20Sing%20Se,%20Part%202%20-%20The%20Drill%20(720p%20x265%20BMG).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E14.City.of.Walls.and.Secrets.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E15.Tales.of.Ba.Sing.Se.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E16.Appas.Lost.Days.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E17.Lake.Laogai.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar.The.Last.Airbender.S02E18.The.Earth.King.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar%20The%20Last%20Airbender%20S02e19%20-%20The%20Guru%20(720p%20x265%20BMG).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2002%20(Book%202%20-%20Earth)/Avatar%20The%20Last%20Airbender%20S02e20%20-%20The%20Crossroads%20Of%20Destiny%20(720p%20x265%20BMG).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E01.The.Awakening.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E02.The.Headband.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E03.The.Painted.Lady.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E04.Sokkas.Master.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E05.The.Beach.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E06.The.Avatar.and.the.Firelord.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E07.The.Runaway.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E08.The.Puppetmaster.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E09.Nightmares.and.Daydreams.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E10-E11.The.Day.of.Black.Sun.Pts.1.and.2.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E12.The.Western.Air.Temple.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E13.The.Firebending.Masters.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E14-E15.The.Boiling.Rock.Pts.1.and.2.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E16.The.Southern.Raiders.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E17.The.Ember.Island.Players.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Avatar-The%20Last%20Airbender%20(2005-2008)/Season%2003%20(Book%203%20-%20Fire)/Avatar.The.Last.Airbender.S03E18-E19-E20-E21.Sozins.Comet.720p.WEB-HD.x264-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Azur Lane",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/551/1379388.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azur%20Lane%20(2019)/Season%201/[DragsterPS]%20Azur%20Lane%20S01E01%20[1080p]%20[Multi-Audio]%20[Multi-Subs]%20[32E81E60].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azur%20Lane%20(2019)/Season%201/[DragsterPS]%20Azur%20Lane%20S01E02%20[1080p]%20[Multi-Audio]%20[Multi-Subs]%20[966546CA].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azur%20Lane%20(2019)/Season%201/[DragsterPS]%20Azur%20Lane%20S01E03%20[1080p]%20[Multi-Audio]%20[Multi-Subs]%20[91F0F2A0].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azur%20Lane%20(2019)/Season%201/[DragsterPS]%20Azur%20Lane%20S01E04%20[1080p]%20[Multi-Audio]%20[Multi-Subs]%20[FF049EED].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azur%20Lane%20(2019)/Season%201/[DragsterPS]%20Azur%20Lane%20S01E05%20[1080p]%20[Multi-Audio]%20[Multi-Subs]%20[0D715F5B].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azur%20Lane%20(2019)/Season%201/[DragsterPS]%20Azur%20Lane%20S01E06%20[1080p]%20[Multi-Audio]%20[Multi-Subs]%20[F0261F97].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azur%20Lane%20(2019)/Season%201/[DragsterPS]%20Azur%20Lane%20S01E07%20[1080p]%20[Multi-Audio]%20[Multi-Subs]%20[2A9008DE].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azur%20Lane%20(2019)/Season%201/[DragsterPS]%20Azur%20Lane%20S01E08%20[1080p]%20[Multi-Audio]%20[Multi-Subs]%20[F96BADAF].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azur%20Lane%20(2019)/Season%201/[DragsterPS]%20Azur%20Lane%20S01E09%20[1080p]%20[Multi-Audio]%20[Multi-Subs]%20[AF6014F8].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azur%20Lane%20(2019)/Season%201/[DragsterPS]%20Azur%20Lane%20S01E10%20[1080p]%20[Multi-Audio]%20[Multi-Subs]%20[603A54C8].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azur%20Lane%20(2019)/Season%201/[DragsterPS]%20Azur%20Lane%20S01E11%20[1080p]%20[Multi-Audio]%20[Multi-Subs]%20[18D06675].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Azur%20Lane%20(2019)/Season%201/[DragsterPS]%20Azur%20Lane%20S01E12%20[1080p]%20[Multi-Audio]%20[Multi-Subs]%20[E3F7E5D0].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "B - The Beginning",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/577/1443558.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%201/[AnimeKaizoku]%20B%20The%20Beginning%20-%2001%20(1080p%20x265%2010-bit%20Dual%20Audio).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%201/[AnimeKaizoku]%20B%20The%20Beginning%20-%2002%20(1080p%20x265%2010-bit%20Dual%20Audio).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%201/[AnimeKaizoku]%20B%20The%20Beginning%20-%2003%20(1080p%20x265%2010-bit%20Dual%20Audio).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%201/[AnimeKaizoku]%20B%20The%20Beginning%20-%2004%20(1080p%20x265%2010-bit%20Dual%20Audio).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%201/[AnimeKaizoku]%20B%20The%20Beginning%20-%2005%20(1080p%20x265%2010-bit%20Dual%20Audio).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%201/[AnimeKaizoku]%20B%20The%20Beginning%20-%2006%20(1080p%20x265%2010-bit%20Dual%20Audio).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%201/[AnimeKaizoku]%20B%20The%20Beginning%20-%2007%20(1080p%20x265%2010-bit%20Dual%20Audio).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%201/[AnimeKaizoku]%20B%20The%20Beginning%20-%2008%20(1080p%20x265%2010-bit%20Dual%20Audio).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%201/[AnimeKaizoku]%20B%20The%20Beginning%20-%2009%20(1080p%20x265%2010-bit%20Dual%20Audio).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%201/[AnimeKaizoku]%20B%20The%20Beginning%20-%2010%20(1080p%20x265%2010-bit%20Dual%20Audio).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%201/[AnimeKaizoku]%20B%20The%20Beginning%20-%2011%20(1080p%20x265%2010-bit%20Dual%20Audio).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%201/[AnimeKaizoku]%20B%20The%20Beginning%20-%2012%20(1080p%20x265%2010-bit%20Dual%20Audio).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%202/S02E01-Episode%201.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%202/S02E02-Episode%202.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%202/S02E03-Episode%203.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%202/S02E04-Episode%204.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%202/S02E05-Episode%205.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/B%20-%20The%20Beginning%20(2018)/Season%202/S02E06-Episode%206.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "As the Moon So Beautiful (Tsuki ga Kirei)",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/394/986731.jpg",
     "category": "ANIMATION",
