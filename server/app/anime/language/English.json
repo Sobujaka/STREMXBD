@@ -1,5 +1,4 @@
  [
-  [
   {
     "name": "Another",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/23/58395.jpg",
@@ -68,8 +67,7 @@
         "server3": ""
       }
     }
-  }
-]
+  },
   {
     "name": "Archer",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/475/1188095.jpg",
