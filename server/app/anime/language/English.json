@@ -1,5 +1,143 @@
  [
   {
+    "name": "Asobi ni ikuyo!",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6166-TzYLyxIl3a6i.png",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "english",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20ni%20ikuyo!%20(2010)/Season%201/Cat%20Planet%20Cuties%20S1%2001.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20ni%20ikuyo!%20(2010)/Season%201/Cat%20Planet%20Cuties%20S1%2002.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20ni%20ikuyo!%20(2010)/Season%201/Cat%20Planet%20Cuties%20S1%2003.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20ni%20ikuyo!%20(2010)/Season%201/Cat%20Planet%20Cuties%20S1%2004.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20ni%20ikuyo!%20(2010)/Season%201/Cat%20Planet%20Cuties%20S1%2005.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20ni%20ikuyo!%20(2010)/Season%201/Cat%20Planet%20Cuties%20S1%2006.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20ni%20ikuyo!%20(2010)/Season%201/Cat%20Planet%20Cuties%20S1%2007.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20ni%20ikuyo!%20(2010)/Season%201/Cat%20Planet%20Cuties%20S1%2008.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20ni%20ikuyo!%20(2010)/Season%201/Cat%20Planet%20Cuties%20S1%2009.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20ni%20ikuyo!%20(2010)/Season%201/Cat%20Planet%20Cuties%20S1%2010.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20ni%20ikuyo!%20(2010)/Season%201/Cat%20Planet%20Cuties%20S1%2011.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20ni%20ikuyo!%20(2010)/Season%201/Cat%20Planet%20Cuties%20S1%2012.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Attack on Titan-Junior High",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b21281-GwCKcZii6fVf.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "english",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Attack%20on%20Titan-Junior%20High%20(2015)/Season%201/[AnimeCreed]%20Shingeki!%20Kyojin%20Chuugakkou%20%20-%2001%20[720p][Dual%20Audio][Lucifer22].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Attack%20on%20Titan-Junior%20High%20(2015)/Season%201/[AnimeCreed]%20Shingeki!%20Kyojin%20Chuugakkou%20%20-%2002%20[720p][Dual%20Audio][Lucifer22].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Attack%20on%20Titan-Junior%20High%20(2015)/Season%201/[AnimeCreed]%20Shingeki!%20Kyojin%20Chuugakkou%20%20-%2003%20[720p][Dual%20Audio][Lucifer22].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Attack%20on%20Titan-Junior%20High%20(2015)/Season%201/[AnimeCreed]%20Shingeki!%20Kyojin%20Chuugakkou%20%20-%2004%20[720p][Dual%20Audio][Lucifer22].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Attack%20on%20Titan-Junior%20High%20(2015)/Season%201/[AnimeCreed]%20Shingeki!%20Kyojin%20Chuugakkou%20%20-%2005%20[720p][Dual%20Audio][Lucifer22].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Attack%20on%20Titan-Junior%20High%20(2015)/Season%201/[AnimeCreed]%20Shingeki!%20Kyojin%20Chuugakkou%20%20-%2006%20[720p][Dual%20Audio][Lucifer22].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Attack%20on%20Titan-Junior%20High%20(2015)/Season%201/[AnimeCreed]%20Shingeki!%20Kyojin%20Chuugakkou%20%20-%2007%20[720p][Dual%20Audio][Lucifer22].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Attack%20on%20Titan-Junior%20High%20(2015)/Season%201/[AnimeCreed]%20Shingeki!%20Kyojin%20Chuugakkou%20%20-%2008%20[720p][Dual%20Audio][Lucifer22].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Attack%20on%20Titan-Junior%20High%20(2015)/Season%201/[AnimeCreed]%20Shingeki!%20Kyojin%20Chuugakkou%20%20-%2009%20[720p][Dual%20Audio][Lucifer22].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Attack%20on%20Titan-Junior%20High%20(2015)/Season%201/[AnimeCreed]%20Shingeki!%20Kyojin%20Chuugakkou%20%20-%2010%20[720p][Dual%20Audio][Lucifer22].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Attack%20on%20Titan-Junior%20High%20(2015)/Season%201/[AnimeCreed]%20Shingeki!%20Kyojin%20Chuugakkou%20%20-%2011%20[720p][Dual%20Audio][Lucifer22].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Attack%20on%20Titan-Junior%20High%20(2015)/Season%201/[AnimeCreed]%20Shingeki!%20Kyojin%20Chuugakkou%20%20-%2012%20[720p][Dual%20Audio][Lucifer22].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "Another",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/23/58395.jpg",
     "category": "ANIMATION",
