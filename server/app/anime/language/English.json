@@ -1,4 +1,756 @@
-[
+ [
+  {
+    "name": "Archer",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/475/1188095.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "english",
+    "episodes": {
+      "S7EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%207/Archer.2009.S07E01.The.Figgis.Agency.720p.WEB-DL.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S7EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%207/Archer.2009.S07E02.The.Handoff.720p.WEB-DL.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S7EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%207/Archer.2009.S07E03.Deadly.Prep.720p.WEB-DL.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S7EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%207/Archer.2009.S07E04.Motherless.Child.720p.WEB-DL.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S7EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%207/Archer.2009.S07E05.Bel.Panto.Part.I.720p.WEB-DL.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S7EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%207/Archer.2009.S07E06.Bel.Panto.Part.II.720p.WEB-DL.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S7EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%207/Archer.2009.S07E07.Double.Indecency.720p.WEB-DL.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S7EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%207/Archer.2009.S07E08.Liquid.Lunch.720p.WEB-DL.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S7EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%207/Archer.2009.S07E09.Deadly.Velvet.Part.One.720p.WEB-DL.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S7EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%207/Archer.2009.S07E10.Deadly.Velvet.Part.Two.720p.WEB-DL.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S6EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%206/Archer.2009.S06E01.720p.BluRay.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S6EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%206/Archer.2009.S06E02.720p.BluRay.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S6EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%206/Archer.2009.S06E03.720p.BluRay.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S6EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%206/Archer.2009.S06E04.720p.BluRay.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S6EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%206/Archer.2009.S06E05.720p.BluRay.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S6EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%206/Archer.2009.S06E06.720p.BluRay.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S6EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%206/Archer.2009.S06E07.720p.BluRay.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S6EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%206/Archer.2009.S06E08.720p.BluRay.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S6EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%206/Archer.2009.S06E09.720p.BluRay.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S6EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%206/Archer.2009.S06E10.720p.BluRay.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S6EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%206/Archer.2009.S06E11.720p.BluRay.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S6EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%206/Archer.2009.S06E12.720p.BluRay.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S6EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%206/Archer.2009.S06E13.720p.BluRay.x264.100MB-Pahe.in.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%205/S05E01-%20White%20Elephant.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%205/S05E02-%20A%20Kiss%20While%20Dying.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%205/S05E03-%20A%20Debt%20of%20Honor.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%205/S05E04-%20House%20Call.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%205/S05E05-%20Southbound%20and%20Down.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%205/S05E06-%20Baby%20Shower.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%205/S05E07-%20Smugglers%20Blues.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%205/S05E08-%20The%20Rules%20of%20Extraction.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%205/S05E09-%20On%20The%20Carpet.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%205/S05E10-%20Palace%20Intrigue_Part%201.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%205/S05E11-%20Palace%20Intrigue_Part%202.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%205/S05E12-%20Filibuster.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%205/S05E13-%20Arrival%20Departure.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%204/S04E01-%20Fugue%20and%20Riffs.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%204/S04E02-%20The%20wind%20cries%20mary.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%204/S04E03-%20Legs.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%204/S04E05-%20Viscous%20coupling.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%204/S04E06-%20Once%20bitten.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%204/S04E07-%20Live%20and%20let%20dine.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%204/S04E08-%20Coyote%20lovely.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%204/S04E09-%20The%20honeymooners.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%204/S04E10-%20Un%20chien%20tangerine.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%204/S04E11-%20The%20papal%20chase.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%204/S04E12-%20Sea%20tunt.Part%201.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S4EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%204/S04E13-%20Sea%20tunt.Part%202.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%203/S03E01-%20Heart%20of%20Archness.Part%201.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%203/S03E02-%20Heart%20of%20Archness.Part%202.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%203/S03E03-%20Heart%20of%20Archness.Part%203.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%203/S03E04-%20The%20Man%20From%20Jupiter.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%203/S03E05-%20El%20Contador.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%203/S03E06-%20The%20Limited.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%203/S03E07-%20Drift%20Problem.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%203/S03E08-%20Lo%20Scandalo.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%203/S03E09-%20Bloody%20Ferlin.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%203/S03E10-%20Crossing%20Over.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%202/S02E01-%20Swiss%20Miss.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%202/S02E02-%20A%20Going%20Concern.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%202/S02E03-%20Blood%20Test.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%202/S02E04-%20Pipeline%20Fever.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%202/S02E05-%20The%20Double%20Deuce.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%202/S02E06-%20Tragical%20History.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%202/S02E07-%20Movie%20Star.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%202/S02E08-%20Stage%20Two.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%202/S02E09-%20Placebo%20Effect.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%202/S02E10-%20El%20Secuestro.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%202/S02E11-%20Jeu%20Monegasque.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%202/S02E12-%20White%20Knights.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%202/S02E13-%20Double%20Trouble.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%201/S01E01-%20Mole%20Hunt.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%201/S01E02-%20Training%20Day.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%201/S01E03-%20Diversity%20Hire.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%201/S01E04-%20Killing%20Utne.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%201/S01E05-%20Honeypot.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%201/S01E06-%20Skorpio.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%201/S01E07-%20Skytanic.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%201/S01E08-%20The%20Rock.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%201/S01E09-%20Job%20Offer.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Archer%20(2009)/Season%201/S01E10-%20Dial%20M%20for%20Mother.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Aria The Animation",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx477-CdKPHW7rGbUP.png",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "english",
+    "episodes": {
+      "S3EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%203/Aria%20The%20Animation%20-%20S03E01%20-%20In%20That%20Spring%20Breeze%20That%20Finally%20Came%20To%20Visit....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%203/Aria%20The%20Animation%20-%20S03E02%20-%20That%20Smiling%20Customer....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%203/Aria%20The%20Animation%20-%20S03E03%20-%20Those%20Included%20Thoughts....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%203/Aria%20The%20Animation%20-%20S03E04%20-%20That%20Thing%20We%20Aim%20For%20Tomorrow....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%203/Aria%20The%20Animation%20-%20S03E05%20-%20That%20Clover%20Of%20Memories....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%203/Aria%20The%20Animation%20-%20S03E06%20-%20During%20That%20Wonderful%20Extracurricular%20Lesson....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%203/Aria%20The%20Animation%20-%20S03E07%20-%20In%20The%20Midst%20Of%20That%20Gentle%20Time....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%203/Aria%20The%20Animation%20-%20S03E08%20-%20That%20Important%20Person's%20Memories....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%203/Aria%20The%20Animation%20-%20S03E09%20-%20Enveloped%20By%20That%20Orange%20Wind....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%203/Aria%20The%20Animation%20-%20S03E10%20-%20That%20Viewing%20The%20Moon%20Night's%20Excitement....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%203/Aria%20The%20Animation%20-%20S03E11%20-%20On%20That%20Irregular%20Day....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%203/Aria%20The%20Animation%20-%20S03E12%20-%20In%20That%20Blue%20Sea%20And%20Wind....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%203/Aria%20The%20Animation%20-%20S03E13%20-%20To%20That%20New%20Beginning....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E01%20-%20That%20Meeting%20At%20The%20Carnival....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E02%20-%20Looking%20For%20That%20Treasure....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E03%20-%20On%20That%20Night%20Of%20The%20Meteor%20Shower....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E04%20-%20That%20Neo-Venezia–Coloured%20Heart....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E05%20-%20The%20Things%20We%20Found%20On%20That%20Spring%20Day...%20%20That%20Rainy%20Day's%20Honesty....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E06%20-%20That%20Smile%20Reflected%20In%20The%20Mirror....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E07%20-%20Going%20To%20The%20Cats'%20Kingdom....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E08%20-%20On%20That%20Day%20Of%20The%20Bocolo....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E09%20-%20Those%20Untainted%20Stars%20Are....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E10%20-%20In%20That%20Warm%20Town%20With%20Those%20Warm%20People%20And....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E11%20-%20That%20Precious%20Gleam....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E12%20-%20Chasing%20That%20Mirage...%20%20The%20Light%20Of%20That%20Wind%20Chime....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E13%20-%20That%20Big%20Resolution....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E14%20-%20That%20Newest%20Memory....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E15%20-%20In%20The%20Middle%20Of%20That%20Vast%20Circle....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E16%20-%20The%20Separation%20From%20That%20Gondola....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E17%20-%20If%20That%20Rainy%20Night%20Would%20Become%20Daylight....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E18%20-%20That%20New%20Me....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E19%20-%20That%20Crybaby...%20%20That%20Young%20Girl's%20Heart....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E20%20-%20The%20Shadowless%20Guests....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E21%20-%20That%20Night%20Of%20The%20Milky%20Way%20Railroad....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E22%20-%20In%20That%20Parallel%20World...%20%20The%20Things%20Aqua%20Wants%20To%20Protect....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E23%20-%20That%20Sea,%20That%20Love,%20And%20Those%20Thoughts....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E24%20-%20That%20Undine%20Of%20Tomorrow....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E25%20-%20That%20Meeting's%20Crystal....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%202/Aria%20The%20Animation%20-%20S02E26%20-%20In%20The%20Middle%20Of%20That%20Pure%20White%20Snow....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%201/Aria%20The%20Animation%20-%20S01E01%20-%20That%20Lovely%20Miracle....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%201/Aria%20The%20Animation%20-%20S01E02%20-%20On%20That%20Special%20Day....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%201/Aria%20The%20Animation%20-%20S01E03%20-%20With%20That%20Transparent%20Girl....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%201/Aria%20The%20Animation%20-%20S01E04%20-%20That%20Undeliverable%20Letter....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%201/Aria%20The%20Animation%20-%20S01E05%20-%20To%20That%20Impossibly%20Existing%20Island....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%201/Aria%20The%20Animation%20-%20S01E06%20-%20Things%20That%20We%20Want%20To%20Protect....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%201/Aria%20The%20Animation%20-%20S01E07%20-%20That%20Wonderful%20Job....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%201/Aria%20The%20Animation%20-%20S01E08%20-%20That%20Dejected%20President...%20%20That%20Cool%20Hero....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%201/Aria%20The%20Animation%20-%20S01E09%20-%20That%20Star-Like%20Fairy....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%201/Aria%20The%20Animation%20-%20S01E10%20-%20During%20That%20Warm%20Holiday....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%201/Aria%20The%20Animation%20-%20S01E11%20-%20On%20Those%20Orange%20Days....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%201/Aria%20The%20Animation%20-%20S01E12%20-%20That%20Gentle%20Wish....mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20The%20Animation%20(2005)/Season%201/Aria%20The%20Animation%20-%20S01E13%20-%20That%20White%20Morning....mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Aria the Scarlet Ammo AA",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/632/1581913.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "english",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20the%20Scarlet%20Ammo%20AA%20(2015)/Season%201/[AniDL]%20Aria%20The%20Scarlet%20Ammo%20AA%20-%2001%20[720p%20BD][Dual-Audio][IamTsukasa].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20the%20Scarlet%20Ammo%20AA%20(2015)/Season%201/[AniDL]%20Aria%20The%20Scarlet%20Ammo%20AA%20-%2002%20[720p%20BD][Dual-Audio][IamTsukasa].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20the%20Scarlet%20Ammo%20AA%20(2015)/Season%201/[AniDL]%20Aria%20The%20Scarlet%20Ammo%20AA%20-%2003%20[720p%20BD][Dual-Audio][IamTsukasa].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20the%20Scarlet%20Ammo%20AA%20(2015)/Season%201/[AniDL]%20Aria%20The%20Scarlet%20Ammo%20AA%20-%2004%20[720p%20BD][Dual-Audio][IamTsukasa].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20the%20Scarlet%20Ammo%20AA%20(2015)/Season%201/[AniDL]%20Aria%20The%20Scarlet%20Ammo%20AA%20-%2005%20[720p%20BD][Dual-Audio][IamTsukasa].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20the%20Scarlet%20Ammo%20AA%20(2015)/Season%201/[AniDL]%20Aria%20The%20Scarlet%20Ammo%20AA%20-%2006%20[720p%20BD][Dual-Audio][IamTsukasa].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20the%20Scarlet%20Ammo%20AA%20(2015)/Season%201/[AniDL]%20Aria%20The%20Scarlet%20Ammo%20AA%20-%2007%20[720p%20BD][Dual-Audio][IamTsukasa].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20the%20Scarlet%20Ammo%20AA%20(2015)/Season%201/[AniDL]%20Aria%20The%20Scarlet%20Ammo%20AA%20-%2008%20[720p%20BD][Dual-Audio][IamTsukasa].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20the%20Scarlet%20Ammo%20AA%20(2015)/Season%201/[AniDL]%20Aria%20The%20Scarlet%20Ammo%20AA%20-%2009%20[720p%20BD][Dual-Audio][IamTsukasa].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20the%20Scarlet%20Ammo%20AA%20(2015)/Season%201/[AniDL]%20Aria%20The%20Scarlet%20Ammo%20AA%20-%2010%20[720p%20BD][Dual-Audio][IamTsukasa].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20the%20Scarlet%20Ammo%20AA%20(2015)/Season%201/[AniDL]%20Aria%20The%20Scarlet%20Ammo%20AA%20-%2011%20[720p%20BD][Dual-Audio][IamTsukasa].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aria%20the%20Scarlet%20Ammo%20AA%20(2015)/Season%201/[AniDL]%20Aria%20The%20Scarlet%20Ammo%20AA%20-%2012%20[720p%20BD][Dual-Audio][IamTsukasa].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
   {
     "name": "Anime-Gataris",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98607-00IsY9yY7Aed.jpg",
