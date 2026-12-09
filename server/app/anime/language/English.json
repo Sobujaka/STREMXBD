@@ -1,5 +1,74 @@
  [
   {
+    "name": "As the Moon So Beautiful (Tsuki ga Kirei)",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/394/986731.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "english",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/As%20the%20Moon%20So%20Beautiful%20(Tsuki%20ga%20Kirei)%20(2017)/Season%201/[DB]Tsuki%20ga%20Kirei_-_01_(Dual%20Audio_10bit_BD1080p_x265).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/As%20the%20Moon%20So%20Beautiful%20(Tsuki%20ga%20Kirei)%20(2017)/Season%201/[DB]Tsuki%20ga%20Kirei_-_02_(Dual%20Audio_10bit_BD1080p_x265).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/As%20the%20Moon%20So%20Beautiful%20(Tsuki%20ga%20Kirei)%20(2017)/Season%201/[DB]Tsuki%20ga%20Kirei_-_03_(Dual%20Audio_10bit_BD1080p_x265).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/As%20the%20Moon%20So%20Beautiful%20(Tsuki%20ga%20Kirei)%20(2017)/Season%201/[DB]Tsuki%20ga%20Kirei_-_04_(Dual%20Audio_10bit_BD1080p_x265).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/As%20the%20Moon%20So%20Beautiful%20(Tsuki%20ga%20Kirei)%20(2017)/Season%201/[DB]Tsuki%20ga%20Kirei_-_05_(Dual%20Audio_10bit_BD1080p_x265).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/As%20the%20Moon%20So%20Beautiful%20(Tsuki%20ga%20Kirei)%20(2017)/Season%201/[DB]Tsuki%20ga%20Kirei_-_06_(Dual%20Audio_10bit_BD1080p_x265).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/As%20the%20Moon%20So%20Beautiful%20(Tsuki%20ga%20Kirei)%20(2017)/Season%201/[DB]Tsuki%20ga%20Kirei_-_07_(Dual%20Audio_10bit_BD1080p_x265).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/As%20the%20Moon%20So%20Beautiful%20(Tsuki%20ga%20Kirei)%20(2017)/Season%201/[DB]Tsuki%20ga%20Kirei_-_08_(Dual%20Audio_10bit_BD1080p_x265).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/As%20the%20Moon%20So%20Beautiful%20(Tsuki%20ga%20Kirei)%20(2017)/Season%201/[DB]Tsuki%20ga%20Kirei_-_09_(Dual%20Audio_10bit_BD1080p_x265).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/As%20the%20Moon%20So%20Beautiful%20(Tsuki%20ga%20Kirei)%20(2017)/Season%201/[DB]Tsuki%20ga%20Kirei_-_10_(Dual%20Audio_10bit_BD1080p_x265).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/As%20the%20Moon%20So%20Beautiful%20(Tsuki%20ga%20Kirei)%20(2017)/Season%201/[DB]Tsuki%20ga%20Kirei_-_11_(Dual%20Audio_10bit_BD1080p_x265).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/As%20the%20Moon%20So%20Beautiful%20(Tsuki%20ga%20Kirei)%20(2017)/Season%201/[DB]Tsuki%20ga%20Kirei_-_12_(Dual%20Audio_10bit_BD1080p_x265).mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "Arifureta From Commonplace to World's Strongest (Arifureta Shokugyou de Sekai Saikyou)",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/632/1581915.jpg",
     "category": "ANIMATION",
