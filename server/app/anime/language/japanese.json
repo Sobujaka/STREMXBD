@@ -1,5 +1,74 @@
  [
   {
+    "name": "Another",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/23/58395.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1_9": {
+        "server1": "http://cdn2.discoveryftp.net/Dubbed%20Tv%20Series/Another%20(2012)/Saeson%201/Another%20S01E01.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Dubbed%20Tv%20Series/Another%20(2012)/Saeson%201/Another%20S01E02.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Dubbed%20Tv%20Series/Another%20(2012)/Saeson%201/Another%20S01E03.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Dubbed%20Tv%20Series/Another%20(2012)/Saeson%201/Another%20S01E04.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Dubbed%20Tv%20Series/Another%20(2012)/Saeson%201/Another%20S01E05.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Dubbed%20Tv%20Series/Another%20(2012)/Saeson%201/Another%20S01E06.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Dubbed%20Tv%20Series/Another%20(2012)/Saeson%201/Another%20S01E07.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Dubbed%20Tv%20Series/Another%20(2012)/Saeson%201/Another%20S01E08.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Dubbed%20Tv%20Series/Another%20(2012)/Saeson%201/Another%20S01E09.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Dubbed%20Tv%20Series/Another%20(2012)/Saeson%201/Another%20S01E10.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Dubbed%20Tv%20Series/Another%20(2012)/Saeson%201/Another%20S01E11.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Dubbed%20Tv%20Series/Another%20(2012)/Saeson%201/Another%20S01E12.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "Ano Natsu de Matteru",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/624/1560113.jpg",
     "category": "ANIMATION",
