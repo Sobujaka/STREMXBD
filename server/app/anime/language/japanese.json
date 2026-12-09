@@ -1,4 +1,725 @@
-[
+ [
+  {
+    "name": "Baccano!",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/579/1448677.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baccano!%20(2007-2008)/Season%201/Baccano!%20-%2001%20-%20The%20Vice%20President%20Doesn't%20Say%20Anything%20about%20the%20Possibility%20of%20Him%20Being%20the%20Main%20Character.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Baccano!%20(2007)/Saeson%201/Baccano!%20-%2001.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baccano!%20(2007-2008)/Season%201/Baccano!%20-%2002%20-%20Setting%20the%20Old%20Woman's%20Qualms%20Aside,%20the%20Flying%20Pussyfoot%20Departs.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Baccano!%20(2007)/Saeson%201/Baccano!%20-%2002.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baccano!%20(2007-2008)/Season%201/Baccano!%20-%2003%20-%20Randy%20and%20Pecho%20Are%20Busy%20Getting%20Ready%20for%20the%20Party.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Baccano!%20(2007)/Saeson%201/Baccano!%20-%2003.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baccano!%20(2007-2008)/Season%201/Baccano!%20-%2004%20-%20Ladd%20Russo%20Enjoys%20Talking%20A%20Lot%20and%20Slaughtering%20A%20Lot.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Baccano!%20(2007)/Saeson%201/Baccano!%20-%2004.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baccano!%20(2007-2008)/Season%201/Baccano!%20-%2005%20-%20Jacuzzi%20Splot%20Cries,%20Gets%20Scared%20and%20Musters%20Reckless%20Valor.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Baccano!%20(2007)/Saeson%201/Baccano!%20-%2005.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baccano!%20(2007-2008)/Season%201/Baccano!%20-%2006%20-%20The%20Rail%20Tracer%20Covertly,%20Repeatedly%20Slaughters%20Inside%20the%20Coaches.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Baccano!%20(2007)/Saeson%201/Baccano!%20-%2006.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baccano!%20(2007-2008)/Season%201/Baccano!%20-%2007%20-%20Everything%20Starts%20Aboard%20the%20Advenna%20Avis.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Baccano!%20(2007)/Saeson%201/Baccano!%20-%2007.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baccano!%20(2007-2008)/Season%201/Baccano!%20-%2008%20-%20Isaac%20and%20Miria%20Unintentionally%20Spread%20Happiness%20Around%20Them.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP16": {
+        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Baccano!%20(2007)/Saeson%201/Baccano!%20-%2008.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baccano!%20(2007-2008)/Season%201/Baccano!%20-%2009%20-%20Claire%20Stanfield%20Faithfully%20Carries%20Out%20the%20Mission.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP18": {
+        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Baccano!%20(2007)/Saeson%201/Baccano!%20-%2009.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baccano!%20(2007-2008)/Season%201/Baccano!%20-%2010%20-%20Czeslaw%20Meyer%20is%20Forced%20to%20Rework%20His%20Tremble-Before-the-Specter-of-Immortals%20Strategy.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP20": {
+        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Baccano!%20(2007)/Saeson%201/Baccano!%20-%2010.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baccano!%20(2007-2008)/Season%201/Baccano!%20-%2011%20-%20Chane%20Laforet%20Remains%20Silent%20in%20the%20Face%20of%20Two%20Mysterious%20People.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP22": {
+        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Baccano!%20(2007)/Saeson%201/Baccano!%20-%2011.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baccano!%20(2007-2008)/Season%201/Baccano!%20-%2012%20-%20Firo%20and%20the%20Three%20Gandor%20Brothers%20Are%20Felled%20by%20Assassins'%20Bullets.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP24": {
+        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Baccano!%20(2007)/Saeson%201/Baccano!%20-%2012.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baccano!%20(2007-2008)/Season%201/Baccano!%20-%2013%20-%20Both%20the%20Immortals%20and%20Those%20Who%20Aren't%20Sing%20the%20Praises%20of%20Life%20Equally.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP26": {
+        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Baccano!%20(2007)/Saeson%201/Baccano!%20-%2013.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Bakemonogatari",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/20/50493.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakemonogatari%20(2009)/Season%201/[NoobSubs]%20Bakemonogatari%2001%20(720p%20Blu-ray%208bit%20AAC).mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakemonogatari%20(2009)/Season%201/[NoobSubs]%20Bakemonogatari%2002%20(720p%20Blu-ray%208bit%20AAC).mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakemonogatari%20(2009)/Season%201/[NoobSubs]%20Bakemonogatari%2003%20(720p%20Blu-ray%208bit%20AAC).mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakemonogatari%20(2009)/Season%201/[NoobSubs]%20Bakemonogatari%2004%20(720p%20Blu-ray%208bit%20AAC).mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakemonogatari%20(2009)/Season%201/[NoobSubs]%20Bakemonogatari%2005%20(720p%20Blu-ray%208bit%20AAC).mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakemonogatari%20(2009)/Season%201/[NoobSubs]%20Bakemonogatari%2006%20(720p%20Blu-ray%208bit%20AAC).mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakemonogatari%20(2009)/Season%201/[NoobSubs]%20Bakemonogatari%2007%20(720p%20Blu-ray%208bit%20AAC).mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakemonogatari%20(2009)/Season%201/[NoobSubs]%20Bakemonogatari%2008%20(720p%20Blu-ray%208bit%20AAC).mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakemonogatari%20(2009)/Season%201/[NoobSubs]%20Bakemonogatari%2009%20(720p%20Blu-ray%208bit%20AAC).mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakemonogatari%20(2009)/Season%201/[NoobSubs]%20Bakemonogatari%2010%20(720p%20Blu-ray%208bit%20AAC).mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakemonogatari%20(2009)/Season%201/[NoobSubs]%20Bakemonogatari%2011%20(720p%20Blu-ray%208bit%20AAC).mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakemonogatari%20(2009)/Season%201/[NoobSubs]%20Bakemonogatari%2012%20(720p%20Blu-ray%208bit%20AAC).mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Baki the Grappler",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/20/51270.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_01_Moving_Towards_Destiny_[x264-AAC][ae8dbc33].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_02_The_Ones_that_Squirm_[x264-AAC][ca646488].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_03_The_Monster_of_Yasha_Cave_[x264-AAC][c2696564].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_04_The_Fang_and_Tears_[x264-AAC][8180580e].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_05_A_Warrior’s_Heart_[x264-AAC][437bd132].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_06_A_Man`s_Stand_[x264-AAC][5db12d71].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_07_A_Clash_of_Fists!_[x264-AAC][4bab6486].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_08_Demon_[x264-AAC][b96c38a7].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_09_Parting_Ways_[x264-AAC][5edd1840].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_10_Battlefield_[x264-AAC][96a2a66e].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_11_Gaia_[x264-AAC][391de879].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_12_Bite_Marks_[x264-AAC][b2c68670].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_13_Challenge!_[x264-AAC][30ef861f].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_14_After_The_Dream_[x264-AAC][e9f2d60d].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_15_Him_[x264-AAC][100b5177].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_16_Path_To_The_Holy_Land_[x264-AAC][b7888f90].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_17_Gathering_[x264-AAC][31ad84cd].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_18_The_Cord-Cut_[x264-AAC][f4a4b62e].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_19_Challenger_[x264-AAC][23b74610].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_20_Honorable_Defeat_[x264-AAC][a42d0678].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_21_Killer_Instinct_[x264-AAC][47c0e058].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_22_The_Two_Titans_Clash!_[x264-AAC][ce534ccd].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_23_God_of_War,_God_of_Death_[x264-AAC][be751af0].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20the%20Grappler%20(2001-2007)/Season%201/Baki_The_Grappler_24_The_Devils_Payback_[x264-AAC][71d65cab].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Bakuman.",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/25/63800.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_01_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_02_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_03_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_04_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_05_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_06_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_07_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_08_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_09_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_10_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_11_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_12_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_13_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_14_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_15_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_16_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_17_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_18_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_19_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_20_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_21_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_22_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_23_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_24_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%201/(Hi10)_Bakuman_-_25_(720p)_(TMD_A-Destiny).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_01_(720p)_(SFW).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_02_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_03_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_04_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_05_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_06_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_07_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_08_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_09_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_10_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_11_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_12_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_13_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_14_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_15_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_16_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_17_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_18_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_19_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_20_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_21_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_22_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_23_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_24_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%202/(Hi10)_Bakuman_S2_-_25_(720p)_(SFW).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_01_(720p)_(sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_02_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_03_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_04_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_05_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_06_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_07_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_08_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_09_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_10_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_11_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_12_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_13_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_14_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_15_(720p)_(SFW-sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_16_(720p)_(sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_17_(720p)_(sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_18_(720p)_(sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_19_(720p)_(sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_20_(720p)_(sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_21_(720p)_(sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_22_(720p)_(sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_23_(720p)_(sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_24_(720p)_(sage).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bakuman.%20(2010-2013)/Season%203/(Hi10)_Bakuman_S3_-_25_(720p)_(sage).mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
   {
     "name": "Azur Lane Slow Ahead! (Azur Lane - Bisoku Zenshin!)",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/551/1379389.jpg",
