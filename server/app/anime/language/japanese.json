@@ -1,5 +1,635 @@
 [
   {
+    "name": "Area no Kishi",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/632/1581605.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%201%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%201%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%202%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%202%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%203%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%203%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%204%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%204%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%205%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%205%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%206%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%206%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%207%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%207%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%208%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%208%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%209%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%209%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2010%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2010%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2011%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2011%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2012%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2012%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2013%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2013%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2014%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2014%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2015%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2015%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2016%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2016%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2017%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2017%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2018%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2018%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2019%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2019%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2020%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2020%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2021%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2021%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2022%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2022%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2023%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2023%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2024%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2024%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2025%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2025%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2026%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2026%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP27": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2027%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2027%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP28": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2028%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2028%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP29": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2029%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2029%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP30": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2030%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2030%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP31": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2031%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2031%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP32": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2032%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2032%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP33": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2033%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2033%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP34": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2034%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2034%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP35": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2035%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2035%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP36": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2036%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2036%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP37": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Area%20no%20Kishi%20(2012)/Season%201/Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2037%20-%20Watch%20Area%20no%20Kishi%20(The%20Knight%20in%20the%20Area)%2037%20Stream.mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Armor Shop for Ladies and Gentlemen (Otona no Bouguya-san)",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/653/1632882.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%201/S01E01-I%20Will%20Lend%20You%20the%20Key%20to%20the%20Armor%20Shop.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%201/S01E02-Life%20Is%20Armorful.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%201/S01E03-I%20Want%20to%20Eat%20Your%20Armor.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%201/S01E04-New%20Armor%20Shop%20Paradise.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%201/S01E05-Breakfast%20at%20the%20Armor%20Shop.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%201/S01E06-All%20You%20Need%20Is%20Armor.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%201/S01E07-Star%20Borg.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%201/S01E08-Pirates%20of%20the%20Boobarian.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%201/S01E09-Constantinty.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%201/S01E10-My%20Neighbor%20Mokuku.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%201/S01E11-Lord%20of%20the%20Wings.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%201/S01E12-The%20Armor%20Shop%20for%20Ladies%20&%20Gentlemen.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%202/[EMBER]%20Otona%20no%20Bouguya-san%20S2%20-%2001.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%202/[EMBER]%20Otona%20no%20Bouguya-san%20S2%20-%2002.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%202/[EMBER]%20Otona%20no%20Bouguya-san%20S2%20-%2003.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%202/[EMBER]%20Otona%20no%20Bouguya-san%20S2%20-%2004.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%202/[EMBER]%20Otona%20no%20Bouguya-san%20S2%20-%2005.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%202/[EMBER]%20Otona%20no%20Bouguya-san%20S2%20-%2006.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%202/[EMBER]%20Otona%20no%20Bouguya-san%20S2%20-%2007.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%202/[EMBER]%20Otona%20no%20Bouguya-san%20S2%20-%2008.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%202/[EMBER]%20Otona%20no%20Bouguya-san%20S2%20-%2009.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%202/[EMBER]%20Otona%20no%20Bouguya-san%20S2%20-%2010.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%202/[EMBER]%20Otona%20no%20Bouguya-san%20S2%20-%2011.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armor%20Shop%20for%20Ladies%20and%20Gentlemen%20(Otona%20no%20Bouguya-san)%20(2018)/Season%202/[EMBER]%20Otona%20no%20Bouguya-san%20S2%20-%2012.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Arslan Senki",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/15/39492.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2001%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2002%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2003%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2004%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2005%20[720p].mkv",
+        "server2": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2013.5%20[720p].mkv",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2006%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2007%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2008%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2009%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2010%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2011%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2012%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2013%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2014%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2015%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2016%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2017%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2018%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2019%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2020%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2021%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2022%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2023%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%201/[HorribleSubs]%20Arslan%20Senki%20-%2024%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%202/[HorribleSubs]%20Arslan%20Senki%20S2%20-%2001%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%202/[HorribleSubs]%20Arslan%20Senki%20S2%20-%2002%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%202/[HorribleSubs]%20Arslan%20Senki%20S2%20-%2003%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%202/[HorribleSubs]%20Arslan%20Senki%20S2%20-%2004%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%202/[HorribleSubs]%20Arslan%20Senki%20S2%20-%2005%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%202/[HorribleSubs]%20Arslan%20Senki%20S2%20-%2006%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%202/[HorribleSubs]%20Arslan%20Senki%20S2%20-%2007%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arslan%20Senki%20(2015)/Season%202/[HorribleSubs]%20Arslan%20Senki%20S2%20-%2008%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Asobi Asobase",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/158/397489.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20Asobase%20(2018)/Season%201/[HorribleSubs]%20Asobi%20Asobase%20-%2001%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20Asobase%20(2018)/Season%201/[HorribleSubs]%20Asobi%20Asobase%20-%2002%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20Asobase%20(2018)/Season%201/[HorribleSubs]%20Asobi%20Asobase%20-%2003%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20Asobase%20(2018)/Season%201/[HorribleSubs]%20Asobi%20Asobase%20-%2004%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20Asobase%20(2018)/Season%201/[HorribleSubs]%20Asobi%20Asobase%20-%2005%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20Asobase%20(2018)/Season%201/[HorribleSubs]%20Asobi%20Asobase%20-%2006%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20Asobase%20(2018)/Season%201/[HorribleSubs]%20Asobi%20Asobase%20-%2007%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20Asobase%20(2018)/Season%201/[HorribleSubs]%20Asobi%20Asobase%20-%2008%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20Asobase%20(2018)/Season%201/[HorribleSubs]%20Asobi%20Asobase%20-%2009%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20Asobase%20(2018)/Season%201/[HorribleSubs]%20Asobi%20Asobase%20-%2010%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20Asobase%20(2018)/Season%201/[HorribleSubs]%20Asobi%20Asobase%20-%2011%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asobi%20Asobase%20(2018)/Season%201/[HorribleSubs]%20Asobi%20Asobase%20-%2012%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Atom-The Beginning",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21830-cF5rYbbDElYZ.png",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Atom-The%20Beginning%20(2017)/Season%201/[HorribleSubs]%20Atom%20-%20The%20Beginning%20-%2001%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Atom-The%20Beginning%20(2017)/Season%201/[HorribleSubs]%20Atom%20-%20The%20Beginning%20-%2002%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Atom-The%20Beginning%20(2017)/Season%201/[HorribleSubs]%20Atom%20-%20The%20Beginning%20-%2003%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Atom-The%20Beginning%20(2017)/Season%201/[HorribleSubs]%20Atom%20-%20The%20Beginning%20-%2004%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Atom-The%20Beginning%20(2017)/Season%201/[HorribleSubs]%20Atom%20-%20The%20Beginning%20-%2005%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Atom-The%20Beginning%20(2017)/Season%201/[HorribleSubs]%20Atom%20-%20The%20Beginning%20-%2006%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Atom-The%20Beginning%20(2017)/Season%201/[HorribleSubs]%20Atom%20-%20The%20Beginning%20-%2007%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Atom-The%20Beginning%20(2017)/Season%201/[HorribleSubs]%20Atom%20-%20The%20Beginning%20-%2008%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Atom-The%20Beginning%20(2017)/Season%201/[HorribleSubs]%20Atom%20-%20The%20Beginning%20-%2009%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Atom-The%20Beginning%20(2017)/Season%201/[HorribleSubs]%20Atom%20-%20The%20Beginning%20-%2010%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Atom-The%20Beginning%20(2017)/Season%201/[HorribleSubs]%20Atom%20-%20The%20Beginning%20-%2011%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Atom-The%20Beginning%20(2017)/Season%201/[HorribleSubs]%20Atom%20-%20The%20Beginning%20-%2012%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "Aoashi",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/637/1592578.jpg",
     "category": "ANIMATION",
