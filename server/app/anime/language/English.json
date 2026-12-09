@@ -1,4 +1,868 @@
- [
+  [
+  {
+    "name": "Ano Natsu de Matteru",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/624/1560113.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ano%20Natsu%20de%20Matteru%20(2012)/Season%201/(project-gxs)_Ano_Natsu_de_Matteru_-_01_(10bit_BD_720p).mkv",
+        "server2": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ano%20Natsu%20de%20Matteru%20(2012)/Season%201/(project-gxs)_Ano_Natsu_de_Matteru_-_02_(10bit_BD_720p).mkv",
+        "server3": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ano%20Natsu%20de%20Matteru%20(2012)/Season%201/(project-gxs)_Ano_Natsu_de_Matteru_-_03_(10bit_BD_720p).mkv"
+      },
+      "S1EP1_2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ano%20Natsu%20de%20Matteru%20(2012)/Season%201/(project-gxs)_Ano_Natsu_de_Matteru_-_04_(10bit_BD_720p).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ano%20Natsu%20de%20Matteru%20(2012)/Season%201/(project-gxs)_Ano_Natsu_de_Matteru_-_05_(10bit_BD_720p).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ano%20Natsu%20de%20Matteru%20(2012)/Season%201/(project-gxs)_Ano_Natsu_de_Matteru_-_06_(10bit_BD_720p).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ano%20Natsu%20de%20Matteru%20(2012)/Season%201/(project-gxs)_Ano_Natsu_de_Matteru_-_07_(10bit_BD_720p).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ano%20Natsu%20de%20Matteru%20(2012)/Season%201/(project-gxs)_Ano_Natsu_de_Matteru_-_08_(10bit_BD_720p).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ano%20Natsu%20de%20Matteru%20(2012)/Season%201/(project-gxs)_Ano_Natsu_de_Matteru_-_09_(10bit_BD_720p).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ano%20Natsu%20de%20Matteru%20(2012)/Season%201/(project-gxs)_Ano_Natsu_de_Matteru_-_10_(10bit_BD_720p).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ano%20Natsu%20de%20Matteru%20(2012)/Season%201/(project-gxs)_Ano_Natsu_de_Matteru_-_11_(10bit_BD_720p).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ano%20Natsu%20de%20Matteru%20(2012)/Season%201/(project-gxs)_Ano_Natsu_de_Matteru_-_12_(10bit_BD_720p).mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Anohana-The Flower We Saw That Day",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx9989-hImMg6kCMm6I.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anohana-The%20Flower%20We%20Saw%20That%20Day%20(2011)/Season%201/(project-gxs)_AnoHana_-_01_(10bit_720p).mkv",
+        "server2": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anohana-The%20Flower%20We%20Saw%20That%20Day%20(2011)/Season%201/(project-gxs)_AnoHana_-_02_(10bit_720p).mkv",
+        "server3": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anohana-The%20Flower%20We%20Saw%20That%20Day%20(2011)/Season%201/(project-gxs)_AnoHana_-_03_(10bit_720p).mkv"
+      },
+      "S1EP1_2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anohana-The%20Flower%20We%20Saw%20That%20Day%20(2011)/Season%201/(project-gxs)_AnoHana_-_04_(10bit_720p).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anohana-The%20Flower%20We%20Saw%20That%20Day%20(2011)/Season%201/(project-gxs)_AnoHana_-_05_(10bit_720p).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anohana-The%20Flower%20We%20Saw%20That%20Day%20(2011)/Season%201/(project-gxs)_AnoHana_-_06_(10bit_720p).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anohana-The%20Flower%20We%20Saw%20That%20Day%20(2011)/Season%201/(project-gxs)_AnoHana_-_07_(10bit_720p).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anohana-The%20Flower%20We%20Saw%20That%20Day%20(2011)/Season%201/(project-gxs)_AnoHana_-_08_(10bit_720p).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anohana-The%20Flower%20We%20Saw%20That%20Day%20(2011)/Season%201/(project-gxs)_AnoHana_-_09_(10bit_720p).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anohana-The%20Flower%20We%20Saw%20That%20Day%20(2011)/Season%201/(project-gxs)_AnoHana_-_10_(10bit_720p).mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1_9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anohana-The%20Flower%20We%20Saw%20That%20Day%20(2011)/Season%201/(project-gxs)_AnoHana_-_11_(10bit_720p).mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Ao No Kanata No Four Rhythm",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/632/1581485.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ao%20No%20Kanata%20No%20Four%20Rhythm%20(2016)/Season%201/[HorribleSubs]%20Ao%20no%20Kanata%20no%20Four%20Rhythm%20-%2001%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ao%20No%20Kanata%20No%20Four%20Rhythm%20(2016)/Season%201/[HorribleSubs]%20Ao%20no%20Kanata%20no%20Four%20Rhythm%20-%2002%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ao%20No%20Kanata%20No%20Four%20Rhythm%20(2016)/Season%201/[HorribleSubs]%20Ao%20no%20Kanata%20no%20Four%20Rhythm%20-%2003%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ao%20No%20Kanata%20No%20Four%20Rhythm%20(2016)/Season%201/[HorribleSubs]%20Ao%20no%20Kanata%20no%20Four%20Rhythm%20-%2004%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ao%20No%20Kanata%20No%20Four%20Rhythm%20(2016)/Season%201/[HorribleSubs]%20Ao%20no%20Kanata%20no%20Four%20Rhythm%20-%2005%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ao%20No%20Kanata%20No%20Four%20Rhythm%20(2016)/Season%201/[HorribleSubs]%20Ao%20no%20Kanata%20no%20Four%20Rhythm%20-%2006%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ao%20No%20Kanata%20No%20Four%20Rhythm%20(2016)/Season%201/[HorribleSubs]%20Ao%20no%20Kanata%20no%20Four%20Rhythm%20-%2007%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ao%20No%20Kanata%20No%20Four%20Rhythm%20(2016)/Season%201/[HorribleSubs]%20Ao%20no%20Kanata%20no%20Four%20Rhythm%20-%2008%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ao%20No%20Kanata%20No%20Four%20Rhythm%20(2016)/Season%201/[HorribleSubs]%20Ao%20no%20Kanata%20no%20Four%20Rhythm%20-%2009%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ao%20No%20Kanata%20No%20Four%20Rhythm%20(2016)/Season%201/[HorribleSubs]%20Ao%20no%20Kanata%20no%20Four%20Rhythm%20-%2010%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ao%20No%20Kanata%20No%20Four%20Rhythm%20(2016)/Season%201/[HorribleSubs]%20Ao%20no%20Kanata%20no%20Four%20Rhythm%20-%2011%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Ao%20No%20Kanata%20No%20Four%20Rhythm%20(2016)/Season%201/[HorribleSubs]%20Ao%20no%20Kanata%20no%20Four%20Rhythm%20-%2012%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Aoharu x Machinegun",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/632/1581492.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoharu%20x%20Machinegun%20(2015)/Season%201/[HorribleSubs]%20Aoharu%20x%20Kikanjuu%20-%2001%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoharu%20x%20Machinegun%20(2015)/Season%201/[HorribleSubs]%20Aoharu%20x%20Kikanjuu%20-%2002%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoharu%20x%20Machinegun%20(2015)/Season%201/[HorribleSubs]%20Aoharu%20x%20Kikanjuu%20-%2003%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoharu%20x%20Machinegun%20(2015)/Season%201/[HorribleSubs]%20Aoharu%20x%20Kikanjuu%20-%2004%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoharu%20x%20Machinegun%20(2015)/Season%201/[HorribleSubs]%20Aoharu%20x%20Kikanjuu%20-%2005%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoharu%20x%20Machinegun%20(2015)/Season%201/[HorribleSubs]%20Aoharu%20x%20Kikanjuu%20-%2006%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoharu%20x%20Machinegun%20(2015)/Season%201/[HorribleSubs]%20Aoharu%20x%20Kikanjuu%20-%2007%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoharu%20x%20Machinegun%20(2015)/Season%201/[HorribleSubs]%20Aoharu%20x%20Kikanjuu%20-%2008%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoharu%20x%20Machinegun%20(2015)/Season%201/[HorribleSubs]%20Aoharu%20x%20Kikanjuu%20-%2009%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoharu%20x%20Machinegun%20(2015)/Season%201/[HorribleSubs]%20Aoharu%20x%20Kikanjuu%20-%2010%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoharu%20x%20Machinegun%20(2015)/Season%201/[HorribleSubs]%20Aoharu%20x%20Kikanjuu%20-%2011%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoharu%20x%20Machinegun%20(2015)/Season%201/[HorribleSubs]%20Aoharu%20x%20Kikanjuu%20-%2012%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Aoi Bungaku Series",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/632/1581494.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20Bungaku%20Series%20(2009)/Season%201/[DeadFish]%20Aoi%20Bungaku%20-%2001%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20Bungaku%20Series%20(2009)/Season%201/[DeadFish]%20Aoi%20Bungaku%20-%2002%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20Bungaku%20Series%20(2009)/Season%201/[DeadFish]%20Aoi%20Bungaku%20-%2003%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20Bungaku%20Series%20(2009)/Season%201/[DeadFish]%20Aoi%20Bungaku%20-%2004%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20Bungaku%20Series%20(2009)/Season%201/[DeadFish]%20Aoi%20Bungaku%20-%2005%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20Bungaku%20Series%20(2009)/Season%201/[DeadFish]%20Aoi%20Bungaku%20-%2006%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20Bungaku%20Series%20(2009)/Season%201/[DeadFish]%20Aoi%20Bungaku%20-%2007%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20Bungaku%20Series%20(2009)/Season%201/[DeadFish]%20Aoi%20Bungaku%20-%2008%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20Bungaku%20Series%20(2009)/Season%201/[DeadFish]%20Aoi%20Bungaku%20-%2009%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20Bungaku%20Series%20(2009)/Season%201/[DeadFish]%20Aoi%20Bungaku%20-%2010%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20Bungaku%20Series%20(2009)/Season%201/[DeadFish]%20Aoi%20Bungaku%20-%2011%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20Bungaku%20Series%20(2009)/Season%201/[DeadFish]%20Aoi%20Bungaku%20-%2012%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Aoi hana",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/69/173236.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20hana%20(2009)/Season%201/[Commie]%20Aoi%20Hana%20-%2001%20[BD%20720p%20AAC]%20[516ED5C2].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20hana%20(2009)/Season%201/[Commie]%20Aoi%20Hana%20-%2002%20[BD%20720p%20AAC]%20[885175F0].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20hana%20(2009)/Season%201/[Commie]%20Aoi%20Hana%20-%2003%20[BD%20720p%20AAC]%20[625441DF].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20hana%20(2009)/Season%201/[Commie]%20Aoi%20Hana%20-%2004%20[BD%20720p%20AAC]%20[EFAF5B02].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20hana%20(2009)/Season%201/[Commie]%20Aoi%20Hana%20-%2005%20[BD%20720p%20AAC]%20[4DDF45F5].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20hana%20(2009)/Season%201/[Commie]%20Aoi%20Hana%20-%2006%20[BD%20720p%20AAC]%20[068DA17B].mkv",
+        "server2": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20hana%20(2009)/Season%201/[Commie]%20Aoi%20Hana%20-%2007%20[BD%20720p%20AAC]%20[FF4BB2E6].mkv",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20hana%20(2009)/Season%201/[Commie]%20Aoi%20Hana%20-%2008%20[BD%20720p%20AAC]%20[C36BA602].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20hana%20(2009)/Season%201/[Commie]%20Aoi%20Hana%20-%2009%20[BD%20720p%20AAC]%20[41E126F5].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20hana%20(2009)/Season%201/[Commie]%20Aoi%20Hana%20-%2010%20[BD%20720p%20AAC]%20[3538BE17].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoi%20hana%20(2009)/Season%201/[Commie]%20Aoi%20Hana%20-%2011%20[BD%20720p%20AAC]%20[869ABD9B].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Aoki Hagane no Arpeggio",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/632/1581496.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoki%20Hagane%20no%20Arpeggio/Season%201/01%20-%20Those%20with%20Shipping%20Routes.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoki%20Hagane%20no%20Arpeggio/Season%201/02%20-%20Into%20the%20Storm.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoki%20Hagane%20no%20Arpeggio/Season%201/03%20-%20The%20Fortress%20Port%20of%20Yokosuka.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoki%20Hagane%20no%20Arpeggio/Season%201/04%20-%20Assault%20on%20Yokosuka.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoki%20Hagane%20no%20Arpeggio/Season%201/05%20-%20Not%20Human.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoki%20Hagane%20no%20Arpeggio/Season%201/06%20-%20Friends.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoki%20Hagane%20no%20Arpeggio/Season%201/07%20-%20Iwo%20Jima.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoki%20Hagane%20no%20Arpeggio/Season%201/08%20-%20House%20of%20Dolls.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoki%20Hagane%20no%20Arpeggio/Season%201/09%20-%20Desperate%20Escape.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoki%20Hagane%20no%20Arpeggio/Season%201/10%20-%20Devotion%20of%20Self.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoki%20Hagane%20no%20Arpeggio/Season%201/11%20-%20Sisters.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aoki%20Hagane%20no%20Arpeggio/Season%201/12%20-%20The%20Power%20to%20Open%20a%20Path.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Aquarion Logos",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/21/54679.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2001%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2002%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2003%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2004%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2005%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2006%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2007%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2008%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2009%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2010%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2011%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2012%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2013%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2014%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2015%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2016%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2017%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2018%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2019%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2020%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2021%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2022%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2023%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2024%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2025%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Aquarion%20Logos%20(2015)/Season%201/[HorribleSubs]%20Aquarion%20Logos%20-%2026%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Arakawa Under the Bridge",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/25/63804.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S2EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%202/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20x2%20-%2001%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%202/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20x2%20-%2002%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%202/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20x2%20-%2003%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%202/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20x2%20-%2004%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%202/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20x2%20-%2005%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%202/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20x2%20-%2006%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%202/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20x2%20-%2007%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%202/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20x2%20-%2008%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%202/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20x2%20-%2009%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%202/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20x2%20-%2010%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%202/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20x2%20-%2011%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%202/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20x2%20-%2012%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%202/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20x2%20-%2013%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%201/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20-%2001%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%201/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20-%2002%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%201/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20-%2003%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%201/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20-%2004%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%201/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20-%2005%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%201/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20-%2006%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%201/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20-%2007%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%201/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20-%2008%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%201/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20-%2009%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%201/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20-%2010%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%201/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20-%2011%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%201/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20-%2012%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arakawa%20Under%20the%20Bridge%20(2010)/Season%201/[DeadFish]%20Arakawa%20Under%20the%20Bridge%20-%2013%20[BD][720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Arata Kangatari",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/632/1581542.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arata%20Kangatari%20(2013)/Season%201/[HorribleSubs]%20Arata%20Kangatari%20-%2001%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arata%20Kangatari%20(2013)/Season%201/[HorribleSubs]%20Arata%20Kangatari%20-%2002%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arata%20Kangatari%20(2013)/Season%201/[HorribleSubs]%20Arata%20Kangatari%20-%2003%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arata%20Kangatari%20(2013)/Season%201/[HorribleSubs]%20Arata%20Kangatari%20-%2004%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arata%20Kangatari%20(2013)/Season%201/[HorribleSubs]%20Arata%20Kangatari%20-%2005%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arata%20Kangatari%20(2013)/Season%201/[HorribleSubs]%20Arata%20Kangatari%20-%2006%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arata%20Kangatari%20(2013)/Season%201/[HorribleSubs]%20Arata%20Kangatari%20-%2007%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arata%20Kangatari%20(2013)/Season%201/[HorribleSubs]%20Arata%20Kangatari%20-%2008%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arata%20Kangatari%20(2013)/Season%201/[HorribleSubs]%20Arata%20Kangatari%20-%2009%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arata%20Kangatari%20(2013)/Season%201/[HorribleSubs]%20Arata%20Kangatari%20-%2010%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arata%20Kangatari%20(2013)/Season%201/[HorribleSubs]%20Arata%20Kangatari%20-%2011%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Arata%20Kangatari%20(2013)/Season%201/[HorribleSubs]%20Arata%20Kangatari%20-%2012%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Argevollen",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/29/74653.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Argevollen%20(2014)/Season%201/[HorribleSubs]%20Argevollen%20-%2001%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Argevollen%20(2014)/Season%201/[HorribleSubs]%20Argevollen%20-%2002%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Argevollen%20(2014)/Season%201/[HorribleSubs]%20Argevollen%20-%2003%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Argevollen%20(2014)/Season%201/[HorribleSubs]%20Argevollen%20-%2004%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Argevollen%20(2014)/Season%201/[HorribleSubs]%20Argevollen%20-%2005%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Argevollen%20(2014)/Season%201/[HorribleSubs]%20Argevollen%20-%2006%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Argevollen%20(2014)/Season%201/[HorribleSubs]%20Argevollen%20-%2007%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Argevollen%20(2014)/Season%201/[HorribleSubs]%20Argevollen%20-%2008%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Argevollen%20(2014)/Season%201/[HorribleSubs]%20Argevollen%20-%2009%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Argevollen%20(2014)/Season%201/[HorribleSubs]%20Argevollen%20-%2010%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Argevollen%20(2014)/Season%201/[HorribleSubs]%20Argevollen%20-%2011%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Argevollen%20(2014)/Season%201/[HorribleSubs]%20Argevollen%20-%2012%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
   {
     "name": "Anime-Gataris",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98607-00IsY9yY7Aed.jpg",
