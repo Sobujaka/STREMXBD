@@ -1,5 +1,74 @@
  [
   {
+    "name": "Anime-Gataris",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx98607-00IsY9yY7Aed.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "english",
+    "episodes": {
+      "S1EP86": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anime-Gataris%20(2017)/Season%201/[Golumpa]%20Anime-Gataris%20-%2001%20(Animegataris)%20[FuniDub%20720p%20x264%20AAC]%20[28C8EE86].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anime-Gataris%20(2017)/Season%201/[Golumpa]%20Anime-Gataris%20-%2002%20(Animegataris)%20[FuniDub%20720p%20x264%20AAC]%20[9CB400C0].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anime-Gataris%20(2017)/Season%201/[Golumpa]%20Anime-Gataris%20-%2003%20(Animegataris)%20[FuniDub%20720p%20x264%20AAC]%20[ED316F84].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anime-Gataris%20(2017)/Season%201/[Golumpa]%20Anime-Gataris%20-%2004%20(Animegataris)%20[FuniDub%20720p%20x264%20AAC]%20[73CAC67C].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anime-Gataris%20(2017)/Season%201/[Golumpa]%20Anime-Gataris%20-%2005%20(Animegataris)%20[FuniDub%20720p%20x264%20AAC]%20[D580BD20].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anime-Gataris%20(2017)/Season%201/[Golumpa]%20Anime-Gataris%20-%2006%20(Animegataris)%20[FuniDub%20720p%20x264%20AAC]%20[3413B961].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anime-Gataris%20(2017)/Season%201/[Golumpa]%20Anime-Gataris%20-%2007%20(Animegataris)%20[FuniDub%20720p%20x264%20AAC]%20[F0D41DEC].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anime-Gataris%20(2017)/Season%201/[Golumpa]%20Anime-Gataris%20-%2008%20(Animegataris)%20[FuniDub%20720p%20x264%20AAC]%20[EF5A9314].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anime-Gataris%20(2017)/Season%201/[Golumpa]%20Anime-Gataris%20-%2009%20(Animegataris)%20[FuniDub%20720p%20x264%20AAC]%20[C994BA24].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anime-Gataris%20(2017)/Season%201/[Golumpa]%20Anime-Gataris%20-%2010%20(Animegataris)%20[FuniDub%20720p%20x264%20AAC]%20[1C090724].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anime-Gataris%20(2017)/Season%201/[Golumpa]%20Anime-Gataris%20-%2011%20(Animegataris)%20[FuniDub%20720p%20x264%20AAC]%20[3B2B0994].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Anime-Gataris%20(2017)/Season%201/[Golumpa]%20Anime-Gataris%20-%2012%20END%20(Animegataris)%20[FuniDub%20720p%20x264%20AAC]%20[4B1DD7CD].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "Angry Birds Toons",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/21/54205.jpg",
     "category": "ANIMATION",
