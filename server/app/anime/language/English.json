@@ -1,4 +1,5 @@
  [
+  [
   {
     "name": "Another",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/23/58395.jpg",
@@ -8,56 +9,67 @@
     "episodes": {
       "S1EP1": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Another%20(2012)/Season%201/[CBM]_Another_-_01_-_Rough_Sketch_[720p]_[35ED63AE].mkv",
-        "server2": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Another%20(2012)/Season%201/[CBM]_Another_-_02_-_Blueprint_[720p]_[578A07B1].mkv",
-        "server3": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Another%20(2012)/Season%201/[CBM]_Another_-_03_-_Bone_Work_[720p]_[3B7F036F].mkv"
+        "server2": "",
+        "server3": ""
       },
-      "S1EP1_2": {
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Another%20(2012)/Season%201/[CBM]_Another_-_02_-_Blueprint_[720p]_[578A07B1].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Another%20(2012)/Season%201/[CBM]_Another_-_03_-_Bone_Work_[720p]_[3B7F036F].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Another%20(2012)/Season%201/[CBM]_Another_-_04_-_Put_Flesh_[720p]_[339B8625].mkv",
         "server2": "",
         "server3": ""
       },
-      "S1EP77": {
+      "S1EP5": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Another%20(2012)/Season%201/[CBM]_Another_-_05_-_Build_Limbs_[720p]_[69F02E77].mkv",
         "server2": "",
         "server3": ""
       },
-      "S1EP1_3": {
+      "S1EP6": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Another%20(2012)/Season%201/[CBM]_Another_-_06_-_Face_to_Face_[720p]_[255CEF5F].mkv",
         "server2": "",
         "server3": ""
       },
-      "S1EP1_4": {
+      "S1EP7": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Another%20(2012)/Season%201/[CBM]_Another_-_07_-_Sphere_Joint_[720p]_[C5623BC6].mkv",
         "server2": "",
         "server3": ""
       },
-      "S1EP1_5": {
+      "S1EP8": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Another%20(2012)/Season%201/[CBM]_Another_-_08_-_Hair_Stand_[720p]_[1312D980].mkv",
         "server2": "",
         "server3": ""
       },
-      "S1EP1_6": {
+      "S1EP9": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Another%20(2012)/Season%201/[CBM]_Another_-_09_-_Body_Paint_[720p]_[F807C7B9].mkv",
         "server2": "",
         "server3": ""
       },
-      "S1EP1_7": {
+      "S1EP10": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Another%20(2012)/Season%201/[CBM]_Another_-_10_-_Glass_Eye_[720p]_[938CDAB9].mkv",
         "server2": "",
         "server3": ""
       },
-      "S1EP1_8": {
+      "S1EP11": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Another%20(2012)/Season%201/[CBM]_Another_-_11_-_Makeup_[720p]_[FA6C246A].mkv",
         "server2": "",
         "server3": ""
       },
-      "S1EP7": {
+      "S1EP12": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Another%20(2012)/Season%201/[CBM]_Another_-_12_-_Stand_By_Oneself_[720p]_[46D91E07].mkv",
-        "server2": "http://cdn2.discoveryftp.net/Dubbed%20Tv%20Series/Another%20(2012)/Saeson%201/Another%20S01E07.mkv",
+        "server2": "",
         "server3": ""
       }
     }
-  },
+  }
+]
   {
     "name": "Archer",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/475/1188095.jpg",
