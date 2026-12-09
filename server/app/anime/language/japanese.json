@@ -1,5 +1,74 @@
 [
   {
+    "name": "Asu no yoichi!",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/73/182815.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "japanese",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asu%20no%20yoichi!%20(2009)/Season%201/[CoalGuys]%20Asu%20no%20Yoichi%20-%2001%20[D9430D25].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asu%20no%20yoichi!%20(2009)/Season%201/[CoalGuys-Doremi]%20Asu%20no%20Yoichi%20-%2002%20[F5F27EAB].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asu%20no%20yoichi!%20(2009)/Season%201/[CoalGuys-Doremi]%20Asu%20no%20Yoichi%20-%2003%20[82598AC7].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asu%20no%20yoichi!%20(2009)/Season%201/[CoalGuys-Doremi]%20Asu%20no%20Yoichi%20-%2004%20[6FEDE4B7].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asu%20no%20yoichi!%20(2009)/Season%201/[CoalGuys-Doremi]%20Asu%20no%20Yoichi%20-%2005%20[1E16B070].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asu%20no%20yoichi!%20(2009)/Season%201/[CoalGuys-Doremi]%20Asu%20no%20Yoichi%20-%2006%20[E618A958].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asu%20no%20yoichi!%20(2009)/Season%201/[CoalGuys-Doremi]%20Asu%20no%20Yoichi%20-%2007%20[EA521E28].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asu%20no%20yoichi!%20(2009)/Season%201/[CoalGuys-Doremi]%20Asu%20no%20Yoichi%20-%2008%20[899493DC].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asu%20no%20yoichi!%20(2009)/Season%201/[CoalGuys-Doremi]%20Asu%20no%20Yoichi%20-%2009%20[77DB1DBE].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asu%20no%20yoichi!%20(2009)/Season%201/[CoalGuys-Doremi]%20Asu%20no%20Yoichi%20-%2010%20[B615121E].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asu%20no%20yoichi!%20(2009)/Season%201/[CoalGuys-Doremi]%20Asu%20no%20Yoichi%20-%2011%20[D05CED22].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Asu%20no%20yoichi!%20(2009)/Season%201/[CoalGuys-Doremi]%20Asu%20no%20Yoichi%20-%2012%20[1D5BFF04].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "Arknights Reimei Zensou",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/577/1442982.jpg",
     "category": "ANIMATION",
