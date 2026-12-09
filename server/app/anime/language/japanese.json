@@ -1,5 +1,74 @@
 [
   {
+    "name": "Armed Girl's Machiavellism",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/566/1417189.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armed%20Girl's%20Machiavellism%20(2017)/Season%201/S01E01-The%20Magnificent%20Blade,%20Rin%20Onigawara%20[C03C3DA0].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armed%20Girl's%20Machiavellism%20(2017)/Season%201/S01E02-The%20Chastity%20Dorm%20Riot%20[EC9EC619].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armed%20Girl's%20Machiavellism%20(2017)/Season%201/S01E03-The%20Fair%20Sword,%20Mary%20Kikakujo%20[B379478E].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armed%20Girl's%20Machiavellism%20(2017)/Season%201/S01E04-The%20Warabinpics%20Are%20Starting!%20[AE299212].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armed%20Girl's%20Machiavellism%20(2017)/Season%201/S01E05-The%20Love-Crazed%20Blade,%20Warabi%20Hanasaka%20[80AC6D8D].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armed%20Girl's%20Machiavellism%20(2017)/Season%201/S01E06-Memorandum%20of%20a%20Scandal%20[F5C0EB49].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armed%20Girl's%20Machiavellism%20(2017)/Season%201/S01E07-The%20Dubious%20Sword,%20Satori%20Tamaba%20[933102E1].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armed%20Girl's%20Machiavellism%20(2017)/Season%201/S01E08-His%20and%20Crossdressing%20Her%20Circumstances%20[5076F15D].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armed%20Girl's%20Machiavellism%20(2017)/Season%201/S01E09-The%20Day%20Love%20Died%20[4962F4E4].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armed%20Girl's%20Machiavellism%20(2017)/Season%201/S01E10-The%20Terrifying%20Blade,%20Tsukuyo%20Inaba%20[FEDF18E8].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armed%20Girl's%20Machiavellism%20(2017)/Season%201/S01E11-The%20Magic%20Bullet%20I'll%20Always%20Remember%20[49A15CA6].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Armed%20Girl's%20Machiavellism%20(2017)/Season%201/S01E12-The%20Girls'%20Machiavellism%20[AE9312AA].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "Arknights Reimei Zensou",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/577/1442982.jpg",
     "category": "ANIMATION",
