@@ -1,4 +1,1905 @@
  [
+  {
+    "name": "Bananya",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161415.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%201/[&]%20Bananya%20-%2001%20[720p][7C90E53B].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%201/[&]%20Bananya%20-%2001%20[720p][7C90E53B].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%201/[&]%20Bananya%20-%2002%20[720p][5B71BD64].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%201/[&]%20Bananya%20-%2002%20[720p][5B71BD64].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%201/[&]%20Bananya%20-%2003%20[720p][ADD8EC91].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%201/[&]%20Bananya%20-%2003%20[720p][ADD8EC91].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%201/[&]%20Bananya%20-%2004%20[720p][51EA1296].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%201/[&]%20Bananya%20-%2004%20[720p][51EA1296].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%201/[&]%20Bananya%20-%2005%20[720p][532499A1].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%201/[&]%20Bananya%20-%2005%20[720p][532499A1].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%201/[&]%20Bananya%20-%2006%20[720p][80EDDDAB].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%201/[&]%20Bananya%20-%2006%20[720p][80EDDDAB].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%201/[&]%20Bananya%20-%2007%20[720p][B986D461].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%201/[&]%20Bananya%20-%2007%20[720p][B986D461].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%201/[&]%20Bananya%20-%2008%20[720p][A5EA9FB1].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%201/[&]%20Bananya%20-%2008%20[720p][A5EA9FB1].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%201/[&]%20Bananya%20-%2009%20[720p][0F9E5C73].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%201/[&]%20Bananya%20-%2009%20[720p][0F9E5C73].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%201/[&]%20Bananya%20-%2010%20[720p][BF8DBF8F].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%201/[&]%20Bananya%20-%2010%20[720p][BF8DBF8F].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%201/[&]%20Bananya%20-%2011%20[720p][1361AF30].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%201/[&]%20Bananya%20-%2011%20[720p][1361AF30].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%201/[&]%20Bananya%20-%2012%20[720p][E4D87DA8].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%201/[&]%20Bananya%20-%2012%20[720p][E4D87DA8].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%201/[&]%20Bananya%20-%2013%20[720p][ADAE1B99].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%201/[&]%20Bananya%20-%2013%20[720p][ADAE1B99].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2001%20[720p][B53A2609].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2001%20[720p][B53A2609].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2002%20[720p][137C8F1F].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2002%20[720p][137C8F1F].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2003%20[720p][CC0F693A].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2003%20[720p][CC0F693A].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2004%20[720p][8FA215B9].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2004%20[720p][8FA215B9].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2005%20[720p][27D19031].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2005%20[720p][27D19031].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2006%20[720p][7E91641F].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2006%20[720p][7E91641F].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2007%20[720p][603EA90C].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2007%20[720p][603EA90C].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2008%20[720p][8A9C9C7D].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2008%20[720p][8A9C9C7D].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2009%20[720p][214C88D4].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2009%20[720p][214C88D4].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2010%20[720p][ACB61AD4].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2010%20[720p][ACB61AD4].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2011%20[720p][30A1EAA6].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2011%20[720p][30A1EAA6].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2012%20[720p][41E1AC89].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2012%20[720p][41E1AC89].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2013%20[720p][A3BBA481].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016-2019)/season%202/[NBA]%20Bananya%20and%20the%20Curious%20Bunch%20-%2013%20[720p][A3BBA481].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Bastard!! Heavy Metal, Dark Fantasy (Basutado!! Ankoku no hakaishin)",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/608/1520955.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2001/S01E01-The%20Arrival%20[70E035C3].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2001/S01E02-Rampage%20[34D14AC7].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2001/S01E03-Abduction%20[13A7C797].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2001/S01E04-Invasion%20[0F414E86].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2001/S01E05-Showdown%20[761697DF].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2001/S01E06-Destiny%20[3A01BCEE].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2001/S01E07-The%20Demon%20Beast%20[1875544F].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2001/S01E08-The%20Progenitor%20[B56CA8CF].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2001/S01E09-Blue%20Nail%20[40ECE51E].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2001/S01E10-The%20Goddess%20of%20Thunder%20[DC5847FF].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2001/S01E11-Prophecy%20[D1B95BCB].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2001/S01E12-Life%20or%20Death%20[64264323].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2001/S01E13-Wavering%20[F57157E2].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2002/S01E14-Moved%20to%20Tears%20[B8F5BD08].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2002/S01E15-Triumphant%20Returns%20[DAA192BC].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2002/S01E16-Incantation%20[E2CB7206].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2002/S01E17-Ring%20[237D4ED4].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2002/S01E18-Secrets%20of%20the%20Sword%20[29ECFD99].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2002/S01E19-Empress%20of%20Thunder%20[DE1CCF30].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2002/S01E20-Tyranny%20[498FA14F].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2002/S01E21-Fierce%20Battle%20[FC135F55].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2002/S01E22-Conclusion%20[80CB6C0B].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2002/S01E23-Annihilation%20[623D4500].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bastard!!%20Heavy%20Metal,%20Dark%20Fantasy%20(Basutado!!%20Ankoku%20no%20hakaishin)%20(2022)/Season%201%20Part%2002/S01E24-End%20[5B7F2F18].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Battle Game in 5 Seconds",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/339/849042.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Game%20in%205%20Seconds%20(2021)/Season%201/[EMBER]%20Deatte%205-byou%20de%20Battle%20-%2001.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Game%20in%205%20Seconds%20(2021)/Season%201/[EMBER]%20Deatte%205-byou%20de%20Battle%20-%2002.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Game%20in%205%20Seconds%20(2021)/Season%201/[EMBER]%20Deatte%205-byou%20de%20Battle%20-%2003.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Game%20in%205%20Seconds%20(2021)/Season%201/[EMBER]%20Deatte%205-byou%20de%20Battle%20-%2004.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Game%20in%205%20Seconds%20(2021)/Season%201/[EMBER]%20Deatte%205-byou%20de%20Battle%20-%2005.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Game%20in%205%20Seconds%20(2021)/Season%201/[EMBER]%20Deatte%205-byou%20de%20Battle%20-%2006.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Game%20in%205%20Seconds%20(2021)/Season%201/[EMBER]%20Deatte%205-byou%20de%20Battle%20-%2007.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Game%20in%205%20Seconds%20(2021)/Season%201/[EMBER]%20Deatte%205-byou%20de%20Battle%20-%2008.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Game%20in%205%20Seconds%20(2021)/Season%201/[EMBER]%20Deatte%205-byou%20de%20Battle%20-%2009.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Game%20in%205%20Seconds%20(2021)/Season%201/[EMBER]%20Deatte%205-byou%20de%20Battle%20-%2010.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Game%20in%205%20Seconds%20(2021)/Season%201/[EMBER]%20Deatte%205-byou%20de%20Battle%20-%2011.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Game%20in%205%20Seconds%20(2021)/Season%201/[EMBER]%20Deatte%205-byou%20de%20Battle%20-%2012.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Battle Through the Heavens",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/255/638545.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.1.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/10.%20Season%2004%20Specials%20(Three%20Year%20Agreement)/[SanKyuu]%20Battle%20Through%20the%20Heavens%20~Three%20Year%20Agreement%20-%2001%20[WEB%201080p%20HEVC%20AAC][MxT].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/06.%20Season%2002%20Specials/[SanKyuu]%20Battle%20Through%20the%20Heavens%20SP2%20~Song%20of%20Desert%20-%2001%20[WEB%201080p%20HEVC%20AAC].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/01.%20Season%2001/[tlh1138].Battle.Through.The.Heavens.S01E01.1080p.x265.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/04.%20Season%2001%20Specials/[SanKyuu]%20Battle%20Through%20the%20Heavens%20SP1%20-%2001%20[WEB%201080p%20HEVC%20AAC]%20[D464D263].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/02.%20Season%2001%20(The%20Origin)/[tlh1138].Battle.Through.The.Heavens.The.Origin.1.2160p.x265.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.2.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/02.%20Season%2001%20(The%20Origin)/[tlh1138].Battle.Through.The.Heavens.The.Origin.2.2160p.x265.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/10.%20Season%2004%20Specials%20(Three%20Year%20Agreement)/[SanKyuu]%20Battle%20Through%20the%20Heavens%20~Three%20Year%20Agreement%20-%2002%20[WEB%201080p%20HEVC%20AAC][MxT].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/06.%20Season%2002%20Specials/[SanKyuu]%20Battle%20Through%20the%20Heavens%20SP2%20~Song%20of%20Desert%20-%2002%20[WEB%201080p%20HEVC%20AAC].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/01.%20Season%2001/[tlh1138].Battle.Through.The.Heavens.S01E02.1080p.x265.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/04.%20Season%2001%20Specials/[SanKyuu]%20Battle%20Through%20the%20Heavens%20SP1%20-%2002%20[WEB%201080p%20HEVC%20AAC]%20[74BEE035].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.3.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/02.%20Season%2001%20(The%20Origin)/[tlh1138].Battle.Through.The.Heavens.The.Origin.3.2160p.x265.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/10.%20Season%2004%20Specials%20(Three%20Year%20Agreement)/[SanKyuu]%20Battle%20Through%20the%20Heavens%20~Three%20Year%20Agreement%20-%2003%20[WEB%201080p%20HEVC%20AAC][MxT].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/06.%20Season%2002%20Specials/[SanKyuu]%20Battle%20Through%20the%20Heavens%20SP2%20~Song%20of%20Desert%20-%2003%20[WEB%201080p%20HEVC%20AAC].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/01.%20Season%2001/[tlh1138].Battle.Through.The.Heavens.S01E03.1080p.x265.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.4.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/10.%20Season%2004%20Specials%20(Three%20Year%20Agreement)/[SanKyuu]%20Battle%20Through%20the%20Heavens%20~Three%20Year%20Agreement%20-%2004%20[WEB%201080p%20HEVC%20AAC][MxT].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/05.%20Season%2002%20(3-9)/Doupo%20Cangqiong%202%20ep4.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/01.%20Season%2001/[tlh1138].Battle.Through.The.Heavens.S01E04.1080p.x265.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.5.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/10.%20Season%2004%20Specials%20(Three%20Year%20Agreement)/[SanKyuu]%20Battle%20Through%20the%20Heavens%20~Three%20Year%20Agreement%20-%2005%20[WEB%201080p%20HEVC%20AAC][MxT].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/05.%20Season%2002%20(3-9)/Doupo%20Cangqiong%202%20ep5.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/01.%20Season%2001/[tlh1138].Battle.Through.The.Heavens.S01E05.1080p.x265.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.6.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP27": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/10.%20Season%2004%20Specials%20(Three%20Year%20Agreement)/[SanKyuu]%20Battle%20Through%20the%20Heavens%20~Three%20Year%20Agreement%20-%2006%20[WEB%201080p%20HEVC%20AAC][MxT].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP28": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/05.%20Season%2002%20(3-9)/Doupo%20Cangqiong%202%20ep6.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP29": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/01.%20Season%2001/[tlh1138].Battle.Through.The.Heavens.S01E06.1080p.x265.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP30": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.7.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP31": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/10.%20Season%2004%20Specials%20(Three%20Year%20Agreement)/[SanKyuu]%20Battle%20Through%20the%20Heavens%20~Three%20Year%20Agreement%20-%2007%20[WEB%201080p%20HEVC%20AAC][MxT].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP32": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/05.%20Season%2002%20(3-9)/Doupo%20Cangqiong%202%20ep7.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP33": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/01.%20Season%2001/[tlh1138].Battle.Through.The.Heavens.S01E07.1080p.x265.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP34": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.8.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP35": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/10.%20Season%2004%20Specials%20(Three%20Year%20Agreement)/[SanKyuu]%20Battle%20Through%20the%20Heavens%20~Three%20Year%20Agreement%20-%2008%20[WEB%201080p%20HEVC%20AAC][MxT].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP36": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/05.%20Season%2002%20(3-9)/Doupo%20Cangqiong%202%20ep8.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP37": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/01.%20Season%2001/[tlh1138].Battle.Through.The.Heavens.S01E08.1080p.x265.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP38": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.9.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP39": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/10.%20Season%2004%20Specials%20(Three%20Year%20Agreement)/[SanKyuu]%20Battle%20Through%20the%20Heavens%20~Three%20Year%20Agreement%20-%2009%20[WEB%201080p%20HEVC%20AAC][MxT].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP40": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/05.%20Season%2002%20(3-9)/Doupo%20Cangqiong%202%20ep9.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP41": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/01.%20Season%2001/[tlh1138].Battle.Through.The.Heavens.S01E09.1080p.x265.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP42": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.10.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP43": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/10.%20Season%2004%20Specials%20(Three%20Year%20Agreement)/[SanKyuu]%20Battle%20Through%20the%20Heavens%20~Three%20Year%20Agreement%20-%2010%20[WEB%201080p%20HEVC%20AAC][MxT].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP44": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/07.%20Season%2002%20(10-12)/Doupo%20Cangqiong%202%20ep10.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP45": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/01.%20Season%2001/[tlh1138].Battle.Through.The.Heavens.S01E10.1080p.x265.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP46": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.11.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP47": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/10.%20Season%2004%20Specials%20(Three%20Year%20Agreement)/[SanKyuu]%20Battle%20Through%20the%20Heavens%20~Three%20Year%20Agreement%20-%2011%20[WEB%201080p%20HEVC%20AAC][MxT].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP48": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/07.%20Season%2002%20(10-12)/Doupo%20Cangqiong%202%20ep11.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP49": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/01.%20Season%2001/[tlh1138].Battle.Through.The.Heavens.S01E11.1080p.x265.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP50": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.12.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP51": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/10.%20Season%2004%20Specials%20(Three%20Year%20Agreement)/[SanKyuu]%20Battle%20Through%20the%20Heavens%20~Three%20Year%20Agreement%20-%2012%20[WEB%201080p%20HEVC%20AAC][MxT].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP52": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/07.%20Season%2002%20(10-12)/Doupo%20Cangqiong%202%20ep12.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP53": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/01.%20Season%2001/[tlh1138].Battle.Through.The.Heavens.S01E12.1080p.x265.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP54": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.13.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP55": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/10.%20Season%2004%20Specials%20(Three%20Year%20Agreement)/[SanKyuu]%20Battle%20Through%20the%20Heavens%20~Three%20Year%20Agreement%20-%2013%20[WEB%201080p%20HEVC%20AAC][MxT].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP56": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.14.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP57": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.15.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP58": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.16.080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP59": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.17.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP60": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.18.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP61": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.19.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP62": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.20.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP63": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.21.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP64": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.22.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP65": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.23.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP66": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/09.%20Season%2004/EP.24.1080p.mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/03.%20Season%2002%20(1-2)/BTTH%20-%20S02E01.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/03.%20Season%2002%20(1-2)/BTTH%20-%20S02E02.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/05.%20Season%2002%20(3-9)/BTTH%20-%20S02E03.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/08.%20Season%2003/[SanKyuu]%20Battle%20Through%20the%20Heavens%20S3%20-%2001%20[WEB%201080p%20HEVC%20AAC]%20[8EA69F9D].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/08.%20Season%2003/[SanKyuu]%20Battle%20Through%20the%20Heavens%20S3%20-%2002%20[WEB%201080p%20HEVC%20AAC]%20[5E25EEA3].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/08.%20Season%2003/[SanKyuu]%20Battle%20Through%20the%20Heavens%20S3%20-%2003%20[WEB%201080p%20HEVC%20AAC]%20[BF8AA233].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/08.%20Season%2003/[SanKyuu]%20Battle%20Through%20the%20Heavens%20S3%20-%2004%20[WEB%201080p%20HEVC%20AAC]%20[6C4B5BE9].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/08.%20Season%2003/[SanKyuu]%20Battle%20Through%20the%20Heavens%20S3%20-%2005%20[WEB%201080p%20HEVC%20AAC]%20[53334AC8].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/08.%20Season%2003/[SanKyuu]%20Battle%20Through%20the%20Heavens%20S3%20-%2006%20[WEB%201080p%20HEVC%20AAC]%20[5C58FA91].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/08.%20Season%2003/[SanKyuu]%20Battle%20Through%20the%20Heavens%20S3%20-%2007%20[WEB%201080p%20HEVC%20AAC]%20[FDCF12CA].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/08.%20Season%2003/[SanKyuu]%20Battle%20Through%20the%20Heavens%20S3%20-%2008%20[WEB%201080p%20HEVC%20AAC]%20[33D72A25].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/08.%20Season%2003/[SanKyuu]%20Battle%20Through%20the%20Heavens%20S3%20-%2009%20[WEB%201080p%20HEVC%20AAC]%20[182E7897].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/08.%20Season%2003/[SanKyuu]%20Battle%20Through%20the%20Heavens%20S3%20-%2010%20[WEB%201080p%20HEVC%20AAC]%20[CDB418EC].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/08.%20Season%2003/[SanKyuu]%20Battle%20Through%20the%20Heavens%20S3%20-%2011%20[WEB%201080p%20HEVC%20AAC]%20[1457A5FA].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S3EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/08.%20Season%2003/[SanKyuu]%20Battle%20Through%20the%20Heavens%20S3%20-%2012%20[WEB%201080p%20HEVC%20AAC]%20[2502180D].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E01%20[4K]%20[3E87D508].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E02%20[4K]%20[69D5EA3C].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E03%20[4K]%20[202DC1A3].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E04%20[4K]%20[DA21E32C].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E05%20[4K]%20[7C36F06A].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E06%20[4K]%20[2C5C2B49].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E07%20[4K]%20[E4804F6F].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E08%20[4K]%20[8BD1DDD6].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E09%20[4K]%20[40EECBE7].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E10%20[4K]%20[B7ABFB4F].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E11%20[4K]%20[28754B13].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E12%20[4K]%20[D5EE1014].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E13%20[4K]%20[65D627D5].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E14%20[4K]%20[4639CB9D].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E15%20[4K]%20[BF0275DA].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E16%20[4K]%20[C8D8C731].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E17v2%20[4K]%20[F9141E8D].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E18%20[4K]%20[1A870176].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E19%20[4K]%20[C700DC21].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E20%20[4K]%20[7AB5F559].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E21%20[4K]%20[FB452860].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E22%20[4K]%20[2C6F7332].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E23%20[4K]%20[A3BA0677].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E24%20[4K]%20[A4904521].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E25%20[4K]%20[ED8379D2].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E26%20[4K]%20[420E1430].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP27": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E27%20[4K]%20[4AE3E6FC].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP28": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E28%20[4K]%20[971F5A7A].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP29": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E29%20[4K]%20[BC20A952].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP30": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E30%20[4K]%20[63380D88].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP31": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E31%20[4K]%20[CD61BC87].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP32": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E32%20[4K]%20[AA0865F6].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP33": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E33%20[4K]%20[EC6311B2].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP34": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E34%20[4K]%20[A8668521].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP35": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E35%20[4K]%20[C559FF1F].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP36": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E36%20[4K]%20[1C1B28AC].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP37": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E37v2%20[4K]%20[8D833855].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP38": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E38%20[4K]%20[7A540BDB].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP39": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E39%20[4K]%20[5B9FAFE4].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP40": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E40%20[4K]%20[84268671].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP41": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E41%20[4K]%20[E2330923].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP42": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E42%20[4K]%20[387CC44D].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP43": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E43%20[4K]%20[8624D1AF].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP44": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E44%20[4K]%20[991F53B6].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP45": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E45%20[4K]%20[71F792E6].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP46": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E46%20[4K]%20[36ACD613].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP47": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E47%20[4K]%20[810222E9].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP48": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E48%20[4K]%20[F1946D0F].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP49": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E49%20[4K]%20[CF7EF436].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP50": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E50%20[4K]%20[A72083DD].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP51": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E51%20[4K]%20[3F760DCC].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP52": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E52%20[4K]%20[3D1FAFA9].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP53": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E53%20[4K]%20[7D4383B8].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP54": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E54%20[4K]%20[C09C78FD].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S5EP55": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Battle%20Through%20the%20Heavens%20(2017)/11.%20Season%2005/[FS%20Pavilion][斗破苍穹%20第5季][Battle%20Through%20The%20Heavens%20S5%20E55%20[4K]%20[4E5478B2].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Beelzebub",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/42/107229.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2001%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2002%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2003%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2004%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2005%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2006%20-.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2007%20-.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2008%20-.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2009%20-.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2010%20-.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2011%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2012%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2013%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2014%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2015%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2016%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2017%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2018%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2019%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2020%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2021%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2022%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2023%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2024%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2025%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2026%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP27": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2027%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP28": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2028%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP29": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2029%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP30": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2030%20-.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP31": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2031%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP32": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2032%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP33": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2033%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP34": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2034%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP35": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2035%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP36": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2036%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP37": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2037%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP38": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2038%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP39": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2039%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP40": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2040%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP41": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2041%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP42": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2042%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP43": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2043%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP44": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2044%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP45": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2045%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP46": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2046%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP47": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2047%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP48": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2048%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP49": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2049%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP50": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2050%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP51": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2051%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP52": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2052%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP53": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2053%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP54": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2054%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP55": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2055%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP56": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2056%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP57": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2057%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP58": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2058%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP59": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2059%20-%20%20.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP60": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beelzebub%20(2011)/Season%201/Beelzebub%20-%2060%20-%20.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Bem",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/200/500824.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bem/[Judas]%20Bem%20-%2001.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bem/[Judas]%20Bem%20-%2002.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bem/[Judas]%20Bem%20-%2003.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bem/[Judas]%20Bem%20-%2004.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bem/[Judas]%20Bem%20-%2005.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bem/[Judas]%20Bem%20-%2006.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bem/[Judas]%20Bem%20-%2007.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bem/[Judas]%20Bem%20-%2008.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bem/[Judas]%20Bem%20-%2009.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bem/[Judas]%20Bem%20-%2010.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bem/[Judas]%20Bem%20-%2011.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bem/[Judas]%20Bem%20-%2012.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Beyblade Burst",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/579/1448515.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2001%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2002%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2003%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2004%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2005%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2006%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2007%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2008%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2009%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2010%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2011%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2012%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2013%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2014%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2015%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2016%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2017%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2018%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2019%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2020%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2021%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2022%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2023%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2024%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2025%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2026%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP27": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2027%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP28": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2028%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP29": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2029%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP30": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2030%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP31": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2031%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP32": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2032%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP33": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2033%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP34": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2034%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP35": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2035%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP36": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2036%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP37": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2037%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP38": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2038%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP39": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2039%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP40": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2040%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP41": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2041%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP42": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2042%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP43": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2043%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP44": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2044%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP45": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Beyblade%20Burst%20(2016)/Season%201/[DeadFish]%20Beyblade%20Burst%20-%2045%20[720p][AAC].mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Big Order",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/54/137208.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Big%20Order%20(2016)/Season%201/[HorribleSubs]%20Big%20Order%20-%2001%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Big%20Order%20(2016)/Season%201/[HorribleSubs]%20Big%20Order%20-%2002%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Big%20Order%20(2016)/Season%201/[HorribleSubs]%20Big%20Order%20-%2003%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Big%20Order%20(2016)/Season%201/[HorribleSubs]%20Big%20Order%20-%2004%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Big%20Order%20(2016)/Season%201/[HorribleSubs]%20Big%20Order%20-%2005%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Big%20Order%20(2016)/Season%201/[HorribleSubs]%20Big%20Order%20-%2006%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Big%20Order%20(2016)/Season%201/[HorribleSubs]%20Big%20Order%20-%2007%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Big%20Order%20(2016)/Season%201/[HorribleSubs]%20Big%20Order%20-%2008%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Big%20Order%20(2016)/Season%201/[HorribleSubs]%20Big%20Order%20-%2009%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Big%20Order%20(2016)/Season%201/[HorribleSubs]%20Big%20Order%20-%2010%20[720p].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
+    "name": "Black Bullet",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/29/74614.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Black%20Bullet%20(2014)/Season%201/[Hatsuyuki]_Black_Bullet_-_01_[1280x720][98616049].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Black%20Bullet%20(2014)/Season%201/[Hatsuyuki]_Black_Bullet_-_02_[1280x720][918414D8].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Black%20Bullet%20(2014)/Season%201/[Hatsuyuki]_Black_Bullet_-_03_[1280x720][5D1018A2].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Black%20Bullet%20(2014)/Season%201/[Hatsuyuki]_Black_Bullet_-_04_[1280x720][5D0C6F51].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Black%20Bullet%20(2014)/Season%201/[Hatsuyuki]_Black_Bullet_-_05_[1280x720][D0189650].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Black%20Bullet%20(2014)/Season%201/[Hatsuyuki]_Black_Bullet_-_06_[1280x720][9C4821BC].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Black%20Bullet%20(2014)/Season%201/[Hatsuyuki]_Black_Bullet_-_07_[1280x720][1BFCD05A].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Black%20Bullet%20(2014)/Season%201/[Hatsuyuki]_Black_Bullet_-_08_[1280x720][7DCA6A91].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Black%20Bullet%20(2014)/Season%201/[Hatsuyuki]_Black_Bullet_-_09_[1280x720][6FC84403].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Black%20Bullet%20(2014)/Season%201/[Hatsuyuki]_Black_Bullet_-_10_[1280x720][4ABACF6E].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Black%20Bullet%20(2014)/Season%201/[Hatsuyuki]_Black_Bullet_-_11_[1280x720][32DA105A].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Black%20Bullet%20(2014)/Season%201/[Hatsuyuki]_Black_Bullet_-_12_[1280x720][5E1BBD01].mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Black%20Bullet%20(2014)/Season%201/[Hatsuyuki]_Black_Bullet_-_13_END_[1280x720][A4B4281A].mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
    {
     "name": "Bai Yao Pu",
     "image": "https://tse3.mm.bing.net/th/id/OIP.sjMWs0onAKaFJPTFp1ZbpwAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
