@@ -1,5 +1,79 @@
   [
     {
+    "name": "Baki",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/160/401566.jpg",
+    "category": "ANIMATION",
+    "country": "japan",
+    "language": "hindi",
+    "episodes": {
+      "S2EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20(2018)/Season%202/[Judas]%20Baki%20S2%20-%2001.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20(2018)/Season%202/[Judas]%20Baki%20S2%20-%2002.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20(2018)/Season%202/[Judas]%20Baki%20S2%20-%2003.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20(2018)/Season%202/[Judas]%20Baki%20S2%20-%2004.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20(2018)/Season%202/[Judas]%20Baki%20S2%20-%2005.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20(2018)/Season%202/[Judas]%20Baki%20S2%20-%2006.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20(2018)/Season%202/[Judas]%20Baki%20S2%20-%2007.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20(2018)/Season%202/[Judas]%20Baki%20S2%20-%2008.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20(2018)/Season%202/[Judas]%20Baki%20S2%20-%2009.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20(2018)/Season%202/[Judas]%20Baki%20S2%20-%2010.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20(2018)/Season%202/[Judas]%20Baki%20S2%20-%2011.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20(2018)/Season%202/[Judas]%20Baki%20S2%20-%2012.mkv",
+        "server2": "",
+        "server3": ""
+      },
+      "S2EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Baki%20(2018)/Season%202/[Judas]%20Baki%20S2%20-%2013.mkv",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+    {
     "name": "Barakamon",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/80/201816.jpg",
     "category": "ANIMATION",
