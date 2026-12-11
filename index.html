@@ -894,9 +894,9 @@
 
             <div class="nav-links-row">
                 <button class="nav-link active" data-tab="All" onclick="filterTab('All', this)">All</button>
-                <button class="nav-link" data-tab="Anime" onclick="filterTab('Anime', this)">Anime</button>
                 <button class="nav-link" data-tab="Movie" onclick="filterTab('Movie', this)">Movie</button>
                 <button class="nav-link" data-tab="TV Series" onclick="filterTab('TV Series', this)">TV Series</button>
+                <button class="nav-link" data-tab="Anime" onclick="filterTab('Anime', this)">Anime</button>
                 <button class="nav-link" data-tab="Live TV" onclick="filterTab('Live TV', this)">Live TV</button>
                 <button class="nav-link" data-tab="Music" onclick="filterTab('Music', this)">Music</button>
                 <button class="nav-link" data-tab="Sports" onclick="filterTab('Sports', this)">Sports</button>
@@ -1056,7 +1056,6 @@
                 let activeEp = null;
                 let sourceLabel = 'JSON Only';
 
-                // 1. Check AniList GraphQL for live airing / next episode info
                 try {
                     const ctrl = new AbortController();
                     const timer = setTimeout(() => ctrl.abort(), 4500);
@@ -1094,7 +1093,6 @@
                     }
                 } catch (_) {}
 
-                // 2. Fallback / Supplement with Jikan API
                 if (!releasedEp) {
                     try {
                         const ctrl = new AbortController();
@@ -2402,3 +2400,4 @@
     </script>
 </body>
 </html>
+```[cite: 1]
