@@ -66,7 +66,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Aoashi"
   },
   {
     "name": "A Wild Last Boss Appeared!",
@@ -175,7 +176,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "A Wild Last Boss Appeared!"
   },
   {
     "name": "Devils Crest",
@@ -214,7 +216,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Devils Crest"
   },
   {
     "name": "Firefly Wedding",
@@ -253,7 +256,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Firefly Wedding"
   },
   {
     "name": "Liar Game",
@@ -392,7 +396,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Liar Game"
   },
   {
     "name": "Naruto Shippuden",
@@ -2121,7 +2126,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Naruto Shippuden"
   },
   {
     "name": "Psyren",
@@ -2155,7 +2161,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Psyren"
   },
   {
     "name": "Re Zero",
@@ -2244,7 +2251,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Re Zero"
   },
   {
     "name": "Love Unseen Beneath The Clear Night Sky",
@@ -2263,7 +2271,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Love Unseen Beneath The Clear Night Sky"
   },
   {
     "name": "The Drops Of God",
@@ -2392,7 +2401,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "The Drops Of God"
   },
   {
     "name": "The Apothecary Diaries",
@@ -2676,7 +2686,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "The Apothecary Diaries"
   },
   {
     "name": "The Iceblade Sorcerer Shall Rule the World",
@@ -2775,7 +2786,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "The Iceblade Sorcerer Shall Rule the World"
   },
   {
     "name": "The Elusive Samurai",
@@ -2904,7 +2916,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "The Elusive Samurai"
   },
   {
     "name": "Bleach Thousand Year Blood War",
@@ -2963,7 +2976,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Bleach Thousand Year Blood War"
   },
   {
     "name": "Classroom of the Elite",
@@ -3182,7 +3196,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Classroom of the Elite"
   },
   {
     "name": "The Ramparts of Ice",
@@ -3301,7 +3316,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "The Ramparts of Ice"
   },
   {
     "name": "overgeared",
@@ -3360,7 +3376,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "overgeared"
   },
   {
     "name": "Hana Kimi",
@@ -3484,7 +3501,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Hana Kimi"
   },
   {
     "name": "Blue Box",
@@ -3658,7 +3676,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Blue Box"
   },
   {
     "name": "The Detective Is Already Dead",
@@ -3752,7 +3771,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "The Detective Is Already Dead"
   },
   {
     "name": "Ranma ½",
@@ -3926,7 +3946,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Ranma ½"
   },
   {
     "name": "The Frontier Lord Begins With Zero Subjects",
@@ -3990,7 +4011,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "The Frontier Lord Begins With Zero Subjects"
   },
   {
     "name": "The Exiled Heavy Knight Knows How To Game The System",
@@ -4094,7 +4116,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "The Exiled Heavy Knight Knows How To Game The System"
   },
   {
     "name": "Mushoku Tensei: Jobless Reincarnation",
@@ -4343,7 +4366,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Mushoku Tensei: Jobless Reincarnation"
   },
   {
     "name": "Fool Night",
@@ -4412,7 +4436,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Fool Night"
   },
   {
     "name": "As a Reincarnated Aristocrat I ll Use My Appraisal Skill to Rise in the World",
@@ -4481,7 +4506,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "As a Reincarnated Aristocrat I ll Use My Appraisal Skill to Rise in the World"
   },
   {
     "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -4524,8 +4550,15 @@
         "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The_Laid-Off_Cheat-Granting_Mage_Enjoys_a_Second_Lease_on_Life-S01/The-Laid-Off-Cheat-Granting-Mage-Enjoys-a-Second-Lease-on-Life-S01E07-1080p-HEVC-HIN-ENG-JAP-HindiFlix-CO.mp4",
         "server2": "",
         "server3": ""
+      },
+      "S1EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/The_Laid-Off_Cheat-Granting_Mage_Enjoys_a_Second_Lease_on_Life-S01/The_Laid-Off_Cheat-Granting_Mage_Enjoys_a_Second_Lease_on_Life-S01E08.mp4",
+        "server2": "",
+        "server3": ""
       }
-    }
+    },
+    "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+    "Date": "2026-12-12"
   },
   {
     "name": "Baki Hanma",
@@ -4729,7 +4762,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Baki Hanma"
   },
   {
     "name": "Onimusha",
@@ -4778,7 +4812,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Onimusha"
   },
   {
     "name": "Akuma Kun",
@@ -4847,7 +4882,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Akuma Kun"
   },
   {
     "name": "ReLIFE",
@@ -4921,7 +4957,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "ReLIFE"
   },
   {
     "name": "The Grimm Variations",
@@ -4960,7 +4997,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "The Grimm Variations"
   },
   {
     "name": "Garouden: The Way of the Lone Wolf",
@@ -5009,7 +5047,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Garouden: The Way of the Lone Wolf"
   },
   {
     "name": "Leviathan",
@@ -5078,7 +5117,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Leviathan"
   },
   {
     "name": "Once Upon a Witch's Death",
@@ -5147,7 +5187,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Once Upon a Witch's Death"
   },
   {
     "name": "Catch Me at the Ballpark!",
@@ -5216,7 +5257,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Catch Me at the Ballpark!"
   },
   {
     "name": "The Great Cleric",
@@ -5285,7 +5327,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "The Great Cleric"
   },
   {
     "name": "Delicious in Dungeon",
@@ -5414,7 +5457,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Delicious in Dungeon"
   },
   {
     "name": "Was Reincarnated as the 7th Prince",
@@ -5483,7 +5527,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Was Reincarnated as the 7th Prince"
   },
   {
     "name": "WIND BREAKER",
@@ -5617,7 +5662,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "WIND BREAKER"
   },
   {
     "name": "Attack on Titan",
@@ -5921,7 +5967,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Attack on Titan"
   },
   {
     "name": "Takopi's Original Sin",
@@ -5960,7 +6007,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Takopi's Original Sin"
   },
   {
     "name": "SAKAMOTO DAYS",
@@ -6079,7 +6127,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "SAKAMOTO DAYS"
   },
   {
     "name": "The Shiunji Family Children",
@@ -6148,7 +6197,8 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "The Shiunji Family Children"
   },
   {
     "name": "Solo Leveling",
@@ -6282,7 +6332,8 @@
         "server2": "https://storage.hindiflix.cc/all_videos/Solo-Leveling-S02/S_O_L_G._S02E_13_HindiFlix.mp4",
         "server3": ""
       }
-    }
+    },
+    "title": "Solo Leveling"
   },
   {
     "name": "Gachiakuta",
@@ -6411,6 +6462,7 @@
         "server2": "",
         "server3": ""
       }
-    }
+    },
+    "title": "Gachiakuta"
   }
 ]
