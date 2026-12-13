@@ -951,7 +951,7 @@
             const searchVal = document.getElementById('searchInput').value.toLowerCase();
             const favs = getFavorites();
             const filtered = favs.filter(item => {
-                const title = item.type === "tv-channel" ? (item.country || item.name || "") : (item.title || item.name || "");
+                const title = item.type === "tv-channel" ? item.country : (item.title || item.name || "");
                 return title.toLowerCase().includes(searchVal);
             });
 
@@ -1079,57 +1079,52 @@
 
         const jsonSources = {
             "Movie": [
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/English.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Tamil.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/hindi.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Telugu.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Malayalam.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/unknown.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/hindi-on.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Kannada.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/panjabi.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/hindi2.json",
-                ""
+                { language: "English", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/English.json"] },
+                { language: "Tamil", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Tamil.json"] },
+                { language: "Hindi", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/hindi.json"] },
+                { language: "Telugu", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Telugu.json"] },
+                { language: "Malayalam", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Malayalam.json"] },
+                { language: "unknown", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/unknown.json"] },
+                { language: "hindi3", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/hindi-on.json"] },
+                { language: "Kannada", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Kannada.json"] },
+                { language: "panjabi", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/panjabi.json"] },
+                { language: "hindi2", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/hindi2.json"] },
+                { language: "Kannada", urls: [""] }
             ],
             "TV Series": [
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/tv-sriese/language/bangla.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/tv-sriese/language/hindi.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/tv-sriese/language/all_tv_series.json",
-                ""
+                { language: "Bangla", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/tv-sriese/language/bangla.json"] },
+                { language: "Hindi", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/tv-sriese/language/hindi.json"] },
+                { language: "unkown", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/tv-sriese/language/all_tv_series.json"] }
             ],
             "Anime": [
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/English.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/japanese.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/hindi.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/all_anime.json",
-                ""
+                { language: "English", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/English.json"] },
+                { language: "Japanese", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/japanese.json"] },
+                { language: "Hindi", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/hindi.json"] },
+                { language: "unkown", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/all_anime.json"] },
             ],
             "Live TV": [
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/bangladesh.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-hindi.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-Kannada.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-Marathi.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-Telugu.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-kolkata.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/korea.json",
-                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/china.json",
-                ""
+                { country: "Bangladesh", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/bangladesh.json"] },
+                { country: "India-hindi", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-hindi.json"] },
+                { country: "india-Kannada", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-Kannada.json"] },
+                { country: "india-Marathi", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-Marathi.json"] },
+                { country: "india-Telugu", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-Telugu.json"] },
+                { country: "india-kolkata", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-kolkata.json"] },
+                { country: "korea", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/korea.json"] },
+                { country: "china", urls: [" https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/china.json"] },
+                { country: "", urls: [""] },
+                { country: "", urls: [""] }
             ],
             "Music": [
-                "",
-                ""
+                { urls: [""] }
             ],
             "Sports": [
-                "",
-                ""
+                { urls: [""] }
             ],
             "Kids": [
-                "",
-                ""
+                { urls: [""] }
             ],
             "Education": [
-                "",
-                ""
+                { urls: [""] }
             ]
         };
 
@@ -1166,15 +1161,8 @@
 
             Object.keys(jsonSources).forEach(category => {
                 const sources = jsonSources[category];
-                if (!Array.isArray(sources)) return;
-
                 sources.forEach(source => {
-                    let urlList = [];
-                    if (typeof source === 'string') {
-                        urlList = [source];
-                    } else if (source && typeof source === 'object') {
-                        urlList = source.urls ? source.urls : (source.url ? [source.url] : []);
-                    }
+                    const urlList = source.urls ? source.urls : (source.url ? [source.url] : []);
 
                     urlList.forEach(singleUrl => {
                         if (!singleUrl || !singleUrl.trim()) return;
@@ -1186,13 +1174,10 @@
                                     if (Array.isArray(parsed)) {
                                         parsed = parsed.map(item => ({
                                             ...item,
-                                            sourceCategory: category
+                                            sourceCategory: category,
+                                            ...(source.language && { language: source.language }),
+                                            ...(source.country && { country: source.country })
                                         }));
-                                    } else if (parsed && typeof parsed === 'object') {
-                                        parsed = [{
-                                            ...parsed,
-                                            sourceCategory: category
-                                        }];
                                     }
                                     return { category: category, data: parsed };
                                 })
@@ -1267,7 +1252,7 @@
                 if (loadedData[cat] && Array.isArray(loadedData[cat])) {
                     loadedData[cat].forEach(item => {
                         if (item.country) {
-                            const countryList = String(item.country).split(/[,/]+/).map(c => c.trim());
+                            const countryList = item.country.split(/[,/]+/).map(c => c.trim());
                             countryList.forEach(c => {
                                 if (c) {
                                     const key = c.toLowerCase();
@@ -1277,7 +1262,7 @@
                         }
                         
                         if (item.category) {
-                            const catList = String(item.category).split(/[,/]+/).map(c => c.trim());
+                            const catList = item.category.split(/[,/]+/).map(c => c.trim());
                             catList.forEach(c => {
                                 if (c) {
                                     const key = c.toLowerCase();
@@ -1287,7 +1272,7 @@
                         }
                         
                         if (item.language) {
-                            const langList = String(item.language).split(/[,/]+/).map(l => l.trim());
+                            const langList = item.language.split(/[,/]+/).map(l => l.trim());
                             langList.forEach(l => {
                                 if (l) {
                                     const key = l.toLowerCase();
@@ -1372,18 +1357,17 @@
             let filtered = items.filter(item => {
                 if (!item) return false;
                 if (currentTab === 'Live TV' || item.type === 'tv-channel') {
-                    const tvName = (item.country || item.name || item.title || '').toLowerCase();
-                    return tvName.includes(searchVal);
+                    return (item.country || '').toLowerCase().includes(searchVal);
                 }
                 const title = (item.name || item.title || '').toLowerCase();
                 
-                const itemCategories = item.category ? String(item.category).split(/[,/]+/).map(c => c.trim().toLowerCase()) : [];
+                const itemCategories = item.category ? item.category.split(/[,/]+/).map(c => c.trim().toLowerCase()) : [];
                 const matchesCategory = categoryVal === 'all' || itemCategories.includes(categoryVal);
 
-                const itemCountries = item.country ? String(item.country).split(/[,/]+/).map(c => c.trim().toLowerCase()) : [];
+                const itemCountries = item.country ? item.country.split(/[,/]+/).map(c => c.trim().toLowerCase()) : [];
                 const matchesCountry = countryVal === 'all' || itemCountries.includes(countryVal);
 
-                const itemLanguages = item.language ? String(item.language).split(/[,/]+/).map(l => l.trim().toLowerCase()) : [];
+                const itemLanguages = item.language ? item.language.split(/[,/]+/).map(l => l.trim().toLowerCase()) : [];
                 const matchesLanguage = languageVal === 'all' || itemLanguages.includes(languageVal);
 
                 return title.includes(searchVal) &&
@@ -1415,15 +1399,8 @@
             items.forEach(item => {
                 if (!item) return;
                 if (item.type === "tv-channel") {
-                    const tvTitle = item.country || item.name || item.title || "Live TV";
-                    const key = "tv_" + tvTitle.toLowerCase();
-                    if (!map.has(key)) {
-                        map.set(key, { ...item, country: tvTitle });
-                    } else if (Array.isArray(item.CN)) {
-                        const existing = map.get(key);
-                        if (!Array.isArray(existing.CN)) existing.CN = [];
-                        existing.CN.push(...item.CN);
-                    }
+                    const key = "tv_" + item.country;
+                    if (!map.has(key)) map.set(key, item);
                     return;
                 }
                 const title = (item.name || item.title || "Untitled").trim();
@@ -1482,8 +1459,8 @@
 
             chunk.forEach(item => {
                 const isSquare = item.type === "tv-channel";
-                const displayTitle = isSquare ? (item.country || item.name || item.title || "Live TV") : (item.title || item.name || "Untitled");
-                const idKey = isSquare ? "tv_" + displayTitle : displayTitle.toLowerCase();
+                const displayTitle = isSquare ? item.country : (item.title || item.name || "Untitled");
+                const idKey = isSquare ? "tv_" + item.country : displayTitle.toLowerCase();
 
                 let langText = '';
                 if (item.languagesMap) {
@@ -1554,9 +1531,7 @@
                     if (country) {
                         Object.values(loadedData).forEach(cat => {
                             if (Array.isArray(cat)) {
-                                cat.forEach(i => { 
-                                    if (i.type === 'tv-channel' && (i.country || i.name || i.title) === country) matchedItem = i; 
-                                });
+                                cat.forEach(i => { if (i.type === 'tv-channel' && i.country === country) matchedItem = i; });
                             }
                         });
                     } else if (title) {
@@ -1582,10 +1557,9 @@
             document.getElementById('player-view').style.display = 'block';
             document.getElementById('player-view').scrollTop = 0;
 
-            const tvTitle = item.country || item.name || item.title || "Live TV";
-            const displayTitle = item.type === "tv-channel" ? tvTitle : (item.title || item.name || "Untitled");
+            const displayTitle = item.type === "tv-channel" ? item.country : (item.title || item.name || "Untitled");
             if (updateHash) {
-                const paramKey = item.type === "tv-channel" ? `country=${encodeURIComponent(tvTitle)}` : `title=${encodeURIComponent(displayTitle)}`;
+                const paramKey = item.type === "tv-channel" ? `country=${encodeURIComponent(item.country)}` : `title=${encodeURIComponent(displayTitle)}`;
                 window.location.hash = `player?${paramKey}`;
             }
 
@@ -1608,8 +1582,8 @@
             if (!favBtn || !currentPlayingItem) return;
 
             const isSquare = currentPlayingItem.type === "tv-channel";
-            const displayTitle = isSquare ? (currentPlayingItem.country || currentPlayingItem.name || currentPlayingItem.title || "Live TV") : (currentPlayingItem.title || currentPlayingItem.name || "Untitled");
-            const idKey = isSquare ? "tv_" + displayTitle : displayTitle.toLowerCase();
+            const displayTitle = isSquare ? currentPlayingItem.country : (currentPlayingItem.title || currentPlayingItem.name || "Untitled");
+            const idKey = isSquare ? "tv_" + currentPlayingItem.country : displayTitle.toLowerCase();
             const favStatus = isFavorite(idKey);
 
             const heartFill = favStatus ? '#ef4444' : 'none';
@@ -1628,14 +1602,14 @@
             if (item.languagesMap) {
                 rawLangs = Object.keys(item.languagesMap);
             } else if (item.language) {
-                rawLangs = String(item.language).split(/[,/]+/).map(l => l.trim());
+                rawLangs = item.language.split(/[,/]+/).map(l => l.trim());
             } else {
                 rawLangs = ['Default'];
             }
 
             let langKeys = [];
             rawLangs.forEach(l => {
-                const subLangs = String(l).split(/[,/]+/).map(sub => sub.trim());
+                const subLangs = l.split(/[,/]+/).map(sub => sub.trim());
                 subLangs.forEach(sub => {
                     if (sub && !langKeys.includes(sub)) langKeys.push(sub);
                 });
@@ -1692,19 +1666,20 @@
             });
         }
 
+        // Anime & TV Series player with Season 1 first & remaining seasons ordered ascending
         function setupSeriesPlayer(item, sidebar) {
             let rawLangs = [];
             if (item.languagesMap) {
                 rawLangs = Object.keys(item.languagesMap);
             } else if (item.language) {
-                rawLangs = String(item.language).split(/[,/]+/).map(l => l.trim());
+                rawLangs = item.language.split(/[,/]+/).map(l => l.trim());
             } else {
                 rawLangs = ['Default'];
             }
 
             let langKeys = [];
             rawLangs.forEach(l => {
-                const subLangs = String(l).split(/[,/]+/).map(sub => sub.trim());
+                const subLangs = l.split(/[,/]+/).map(sub => sub.trim());
                 subLangs.forEach(sub => {
                     if (sub && !langKeys.includes(sub)) langKeys.push(sub);
                 });
@@ -1775,6 +1750,7 @@
                     }
                 });
 
+                // Sort seasons so Season 1 (S1) always comes first, followed by S2, S3, etc.
                 const sortedSeasonKeys = Object.keys(seasonsMap).sort((a, b) => {
                     const numA = extractSeasonNumber(a);
                     const numB = extractSeasonNumber(b);
@@ -1816,6 +1792,7 @@
             if (langKeys.length > 0) loadSeriesContent(langKeys[0]);
         }
 
+        // Live TV player setup
         function setupLiveTVPlayer(item, sidebar) {
             const groups = new Set();
             const uniqueChannels = {};
@@ -1893,6 +1870,7 @@
             });
         }
 
+        // Manual Server Selection Only (No Auto Switch)
         function playWithServers(servers, title, activeIndex = 0) {
             const titleContainer = document.getElementById('videoTitle');
 
@@ -1934,8 +1912,8 @@
         function togglePlayerFavorite() {
             if (!currentPlayingItem) return;
             const isSquare = currentPlayingItem.type === "tv-channel";
-            const displayTitle = isSquare ? (currentPlayingItem.country || currentPlayingItem.name || currentPlayingItem.title || "Live TV") : (currentPlayingItem.title || currentPlayingItem.name || "Untitled");
-            const idKey = isSquare ? "tv_" + displayTitle : displayTitle.toLowerCase();
+            const displayTitle = isSquare ? currentPlayingItem.country : (currentPlayingItem.title || currentPlayingItem.name || "Untitled");
+            const idKey = isSquare ? "tv_" + currentPlayingItem.country : displayTitle.toLowerCase();
             toggleFavorite(null, currentPlayingItem, idKey);
         }
 
