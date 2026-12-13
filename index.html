@@ -584,107 +584,6 @@
             overflow-y: auto;
         }
 
-        .player-ai-card {
-            background: linear-gradient(145deg, #0f172a, #1e1b4b);
-            border: 1px solid #6366f1;
-            border-radius: 8px;
-            padding: 10px 12px;
-            display: flex;
-            flex-direction: column;
-            gap: 7px;
-            font-size: 12px;
-            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.15);
-        }
-
-        .player-ai-top {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            color: #a5b4fc;
-            font-weight: 700;
-            border-bottom: 1px solid rgba(99, 102, 241, 0.25);
-            padding-bottom: 5px;
-        }
-
-        .player-ai-tag {
-            background: #4f46e5;
-            color: #fff;
-            font-size: 9px;
-            padding: 2px 6px;
-            border-radius: 10px;
-            font-weight: 700;
-            letter-spacing: 0.4px;
-        }
-
-        .ai-meta-line {
-            color: #e2e8f0;
-            font-size: 11.5px;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 6px;
-        }
-
-        .ai-meta-chip {
-            background: rgba(59, 130, 246, 0.15);
-            border: 1px solid rgba(59, 130, 246, 0.35);
-            color: #93c5fd;
-            padding: 2px 7px;
-            border-radius: 4px;
-            font-size: 11px;
-            font-weight: 600;
-        }
-
-        .ai-stats-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 6px;
-        }
-
-        .ai-stat-box {
-            background: rgba(15, 23, 42, 0.85);
-            border: 1px solid #1e293b;
-            border-radius: 5px;
-            padding: 5px 7px;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .ai-stat-label {
-            font-size: 10px;
-            color: #94a3b8;
-        }
-
-        .ai-stat-val {
-            font-size: 13px;
-            font-weight: 700;
-            color: #f8fafc;
-        }
-
-        .ai-source-note {
-            font-size: 10px;
-            color: #94a3b8;
-        }
-
-        .ai-missing-list {
-            background: rgba(251, 191, 36, 0.1);
-            border: 1px solid rgba(251, 191, 36, 0.35);
-            color: #fcd34d;
-            padding: 5px 8px;
-            border-radius: 5px;
-            font-size: 11px;
-            line-height: 1.4;
-        }
-
-        .ai-status-good {
-            background: rgba(16, 185, 129, 0.12);
-            border: 1px solid rgba(16, 185, 129, 0.35);
-            color: #34d399;
-            padding: 5px 8px;
-            border-radius: 5px;
-            font-size: 11px;
-            font-weight: 600;
-        }
-
         .filter-group { display: flex; flex-direction: column; gap: 5px; }
         .filter-group label { font-size: 12px; color: #94a3b8; }
         .filter-group select {
@@ -719,8 +618,6 @@
             border-radius: 4px;
             cursor: pointer;
             text-align: center;
-            position: relative;
-            transition: all 0.2s ease;
         }
 
         .music-ep-btn {
@@ -733,14 +630,9 @@
             cursor: pointer;
             text-align: left;
             width: 100%;
-            position: relative;
-            transition: all 0.2s ease;
         }
 
-        .ep-btn:hover, .ep-btn.active, .music-ep-btn:hover, .music-ep-btn.active { 
-            background: #3b82f6; 
-            border-color: #3b82f6; 
-        }
+        .ep-btn:hover, .ep-btn.active, .music-ep-btn:hover, .music-ep-btn.active { background: #3b82f6; border-color: #3b82f6; }
 
         .channel-list { display: flex; flex-direction: column; gap: 8px; }
 
@@ -894,9 +786,9 @@
 
             <div class="nav-links-row">
                 <button class="nav-link active" data-tab="All" onclick="filterTab('All', this)">All</button>
+                <button class="nav-link" data-tab="Anime" onclick="filterTab('Anime', this)">Anime</button>
                 <button class="nav-link" data-tab="Movie" onclick="filterTab('Movie', this)">Movie</button>
                 <button class="nav-link" data-tab="TV Series" onclick="filterTab('TV Series', this)">TV Series</button>
-                <button class="nav-link" data-tab="Anime" onclick="filterTab('Anime', this)">Anime</button>
                 <button class="nav-link" data-tab="Live TV" onclick="filterTab('Live TV', this)">Live TV</button>
                 <button class="nav-link" data-tab="Music" onclick="filterTab('Music', this)">Music</button>
                 <button class="nav-link" data-tab="Sports" onclick="filterTab('Sports', this)">Sports</button>
@@ -970,188 +862,6 @@
         
         let currentPlaylistEpisodes = [];
         let currentEpisodeIndex = 0;
-
-        const externalShowInfoCache = new Map();
-        let playerSessionToken = 0;
-
-        const PlayerAI = {
-            detectCountryAndLanguage(item, selectedLang = '') {
-                const title = (item.title || item.name || '').toLowerCase();
-                const cat = (item.sourceCategory || '').toLowerCase();
-                let rawLang = (selectedLang && selectedLang !== 'Default' && selectedLang !== 'unkown' && selectedLang !== 'unknown')
-                    ? selectedLang
-                    : (item.language || '');
-                let rawCountry = (item.country || '').trim();
-
-                let cleanLang = rawLang.trim();
-                const lLow = cleanLang.toLowerCase();
-                if (!lLow || lLow === 'unkown' || lLow === 'unknown' || lLow === 'default' || lLow === 'null') {
-                    if (title.includes('hindi') || title.includes('hin ')) cleanLang = 'Hindi';
-                    else if (title.includes('bangla') || title.includes('bengali')) cleanLang = 'Bengali';
-                    else if (title.includes('tamil')) cleanLang = 'Tamil';
-                    else if (title.includes('telugu')) cleanLang = 'Telugu';
-                    else if (title.includes('malayalam')) cleanLang = 'Malayalam';
-                    else if (title.includes('kannada')) cleanLang = 'Kannada';
-                    else if (title.includes('korean')) cleanLang = 'Korean';
-                    else if (title.includes('chinese')) cleanLang = 'Chinese';
-                    else if (cat === 'anime' || title.includes('sub') || title.includes('japanese')) cleanLang = 'Japanese';
-                    else cleanLang = 'English';
-                } else {
-                    cleanLang = cleanLang.split(/[,/]+/).map(part => {
-                        const p = part.trim().toLowerCase();
-                        if (p.startsWith('hindi')) return 'Hindi';
-                        if (p === 'bangla' || p === 'bengali') return 'Bengali';
-                        if (p === 'panjabi' || p === 'punjabi') return 'Punjabi';
-                        if (p === 'unkown' || p === 'unknown') return '';
-                        return part.trim().charAt(0).toUpperCase() + part.trim().slice(1).toLowerCase();
-                    }).filter(Boolean).join(', ') || 'English';
-                }
-
-                let cleanCountry = rawCountry;
-                const cLow = cleanCountry.toLowerCase();
-                if (!cLow || cLow === 'unkown' || cLow === 'unknown' || cLow === 'null') {
-                    const primaryLang = cleanLang.split(',')[0].trim().toLowerCase();
-                    if (cat === 'anime' || primaryLang === 'japanese') cleanCountry = 'Japan';
-                    else if (['hindi', 'tamil', 'telugu', 'malayalam', 'kannada', 'punjabi', 'marathi'].includes(primaryLang)) cleanCountry = 'India';
-                    else if (primaryLang === 'bengali') cleanCountry = (title.includes('kolkata') || title.includes('hoichoi')) ? 'India' : 'Bangladesh';
-                    else if (primaryLang === 'korean') cleanCountry = 'South Korea';
-                    else if (primaryLang === 'chinese') cleanCountry = 'China';
-                    else cleanCountry = 'USA';
-                } else {
-                    cleanCountry = cleanCountry.split(/[,/]+/).map(part => {
-                        const p = part.trim().toLowerCase();
-                        if (p === 'usa' || p === 'us' || p === 'united states' || p === 'america') return 'USA';
-                        if (p === 'uk' || p === 'united kingdom' || p === 'england') return 'UK';
-                        if (p.startsWith('india')) return 'India';
-                        if (p === 'korea' || p === 'south korea') return 'South Korea';
-                        if (p === 'japan' || p === 'jp') return 'Japan';
-                        if (p === 'bangladesh' || p === 'bd') return 'Bangladesh';
-                        if (p === 'unkown' || p === 'unknown') return '';
-                        return part.trim().charAt(0).toUpperCase() + part.trim().slice(1).toLowerCase();
-                    }).filter(Boolean).join(', ') || 'USA';
-                }
-
-                return { country: cleanCountry, language: cleanLang };
-            },
-
-            cleanSearchTitle(rawTitle = '') {
-                return rawTitle
-                    .replace(/\b(season|s)\s*\d+\b/gi, '')
-                    .replace(/\b(hindi|dub|sub|english|bengali|bangla|tamil|telugu)\b/gi, '')
-                    .replace(/[-–|:]+/g, ' ')
-                    .replace(/\s+/g, ' ')
-                    .trim();
-            },
-
-            async fetchShowProgress(item) {
-                const cleanTitle = this.cleanSearchTitle(item.title || item.name || '');
-                if (!cleanTitle) return null;
-
-                const cacheKey = cleanTitle.toLowerCase();
-                if (externalShowInfoCache.has(cacheKey)) {
-                    return externalShowInfoCache.get(cacheKey);
-                }
-
-                let releasedEp = null;
-                let activeEp = null;
-                let sourceLabel = 'JSON Only';
-
-                try {
-                    const ctrl = new AbortController();
-                    const timer = setTimeout(() => ctrl.abort(), 4500);
-                    const query = `
-                        query ($search: String) {
-                            Media(search: $search, type: ANIME) {
-                                episodes
-                                status
-                                nextAiringEpisode { episode }
-                            }
-                        }
-                    `;
-                    const res = await fetch('https://graphql.anilist.co', {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-                        body: JSON.stringify({ query, variables: { search: cleanTitle } }),
-                        signal: ctrl.signal
-                    });
-                    clearTimeout(timer);
-
-                    if (res.ok) {
-                        const data = await res.json();
-                        const media = data?.data?.Media;
-                        if (media) {
-                            if (media.nextAiringEpisode?.episode) {
-                                activeEp = media.nextAiringEpisode.episode;
-                                releasedEp = Math.max(1, activeEp - 1);
-                                sourceLabel = 'AniList Live';
-                            } else if (typeof media.episodes === 'number' && media.episodes > 0) {
-                                releasedEp = media.episodes;
-                                activeEp = media.episodes;
-                                sourceLabel = 'AniList';
-                            }
-                        }
-                    }
-                } catch (_) {}
-
-                if (!releasedEp) {
-                    try {
-                        const ctrl = new AbortController();
-                        const timer = setTimeout(() => ctrl.abort(), 4500);
-                        const res = await fetch(`https://api.jikan.moe/v4/anime?q=${encodeURIComponent(cleanTitle)}&limit=1`, {
-                            signal: ctrl.signal
-                        });
-                        clearTimeout(timer);
-
-                        if (res.ok) {
-                            const json = await res.json();
-                            const anime = json?.data?.[0];
-                            if (anime && typeof anime.episodes === 'number' && anime.episodes > 0) {
-                                releasedEp = anime.episodes;
-                                activeEp = anime.airing ? anime.episodes : null;
-                                sourceLabel = anime.airing ? 'Jikan (Airing)' : 'Jikan';
-                            }
-                        }
-                    } catch (_) {}
-                }
-
-                const result = { releasedEp, activeEp, sourceLabel };
-                externalShowInfoCache.set(cacheKey, result);
-                return result;
-            },
-
-            analyzeSeason(episodesList, apiInfo = null) {
-                const epNums = [];
-                (episodesList || []).forEach(ep => {
-                    const match = String(ep.epName).match(/(?:EP|E|Episode)?\s*(\d+)/i);
-                    if (match) epNums.push(parseInt(match[1], 10));
-                });
-
-                const uniqueSorted = Array.from(new Set(epNums)).sort((a, b) => a - b);
-                const maxJsonEp = uniqueSorted.length ? uniqueSorted[uniqueSorted.length - 1] : 0;
-
-                const releasedCount = (apiInfo && apiInfo.releasedEp && apiInfo.releasedEp >= maxJsonEp)
-                    ? apiInfo.releasedEp
-                    : maxJsonEp;
-
-                const activeEp = (apiInfo && apiInfo.activeEp)
-                    ? `EP${apiInfo.activeEp}`
-                    : (releasedCount ? `EP${releasedCount}` : 'N/A');
-
-                const missingNames = [];
-                for (let i = 1; i <= releasedCount; i++) {
-                    if (!uniqueSorted.includes(i)) missingNames.push(`EP${i}`);
-                }
-
-                return {
-                    releasedCount,
-                    availableCount: uniqueSorted.length,
-                    missingCount: missingNames.length,
-                    missingNames,
-                    activeEp,
-                    sourceLabel: apiInfo?.sourceLabel || 'JSON Only'
-                };
-            }
-        };
 
         if(!localStorage.getItem('deviceId')) {
             localStorage.setItem('deviceId', 'DEV-' + Math.random().toString(36).substr(2, 9).toUpperCase());
@@ -1241,7 +951,7 @@
             const searchVal = document.getElementById('searchInput').value.toLowerCase();
             const favs = getFavorites();
             const filtered = favs.filter(item => {
-                const title = item.type === "tv-channel" ? item.country : (item.title || item.name || "");
+                const title = item.type === "tv-channel" ? (item.country || item.name || "") : (item.title || item.name || "");
                 return title.toLowerCase().includes(searchVal);
             });
 
@@ -1369,52 +1079,57 @@
 
         const jsonSources = {
             "Movie": [
-                { language: "English", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/English.json"] },
-                { language: "Tamil", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Tamil.json"] },
-                { language: "Hindi", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/hindi.json"] },
-                { language: "Telugu", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Telugu.json"] },
-                { language: "Malayalam", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Malayalam.json"] },
-                { language: "unknown", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/unknown.json"] },
-                { language: "hindi3", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/hindi-on.json"] },
-                { language: "Kannada", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Kannada.json"] },
-                { language: "panjabi", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/panjabi.json"] },
-                { language: "hindi2", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/hindi2.json"] },
-                { language: "Kannada", urls: [""] }
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/English.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Tamil.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/hindi.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Telugu.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Malayalam.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/unknown.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/hindi-on.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/Kannada.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/panjabi.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/movie/language/hindi2.json",
+                ""
             ],
             "TV Series": [
-                { language: "Bangla", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/tv-sriese/language/bangla.json"] },
-                { language: "Hindi", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/tv-sriese/language/hindi.json"] },
-                { language: "unkown", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/tv-sriese/language/all_tv_series.json"] }
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/tv-sriese/language/bangla.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/tv-sriese/language/hindi.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/tv-sriese/language/all_tv_series.json",
+                ""
             ],
             "Anime": [
-                { language: "English", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/English.json"] },
-                { language: "Japanese", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/japanese.json"] },
-                { language: "Hindi", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/hindi.json"] },
-                { language: "unkown", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/all_anime.json"] },
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/English.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/japanese.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/hindi.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/anime/language/all_anime.json",
+                ""
             ],
             "Live TV": [
-                { country: "Bangladesh", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/bangladesh.json"] },
-                { country: "India-hindi", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-hindi.json"] },
-                { country: "india-Kannada", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-Kannada.json"] },
-                { country: "india-Marathi", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-Marathi.json"] },
-                { country: "india-Telugu", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-Telugu.json"] },
-                { country: "india-kolkata", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-kolkata.json"] },
-                { country: "korea", urls: ["https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/korea.json"] },
-                { country: "china", urls: [" https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/china.json"] },
-                { country: "", urls: [""] },
-                { country: "", urls: [""] }
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/bangladesh.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-hindi.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-Kannada.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-Marathi.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-Telugu.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/india-kolkata.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/korea.json",
+                "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/app/live-tv/country/china.json",
+                ""
             ],
             "Music": [
-                { urls: [""] }
+                "",
+                ""
             ],
             "Sports": [
-                { urls: [""] }
+                "",
+                ""
             ],
             "Kids": [
-                { urls: [""] }
+                "",
+                ""
             ],
             "Education": [
-                { urls: [""] }
+                "",
+                ""
             ]
         };
 
@@ -1451,8 +1166,15 @@
 
             Object.keys(jsonSources).forEach(category => {
                 const sources = jsonSources[category];
+                if (!Array.isArray(sources)) return;
+
                 sources.forEach(source => {
-                    const urlList = source.urls ? source.urls : (source.url ? [source.url] : []);
+                    let urlList = [];
+                    if (typeof source === 'string') {
+                        urlList = [source];
+                    } else if (source && typeof source === 'object') {
+                        urlList = source.urls ? source.urls : (source.url ? [source.url] : []);
+                    }
 
                     urlList.forEach(singleUrl => {
                         if (!singleUrl || !singleUrl.trim()) return;
@@ -1464,10 +1186,13 @@
                                     if (Array.isArray(parsed)) {
                                         parsed = parsed.map(item => ({
                                             ...item,
-                                            sourceCategory: category,
-                                            ...(source.language && { language: source.language }),
-                                            ...(source.country && { country: source.country })
+                                            sourceCategory: category
                                         }));
+                                    } else if (parsed && typeof parsed === 'object') {
+                                        parsed = [{
+                                            ...parsed,
+                                            sourceCategory: category
+                                        }];
                                     }
                                     return { category: category, data: parsed };
                                 })
@@ -1542,7 +1267,7 @@
                 if (loadedData[cat] && Array.isArray(loadedData[cat])) {
                     loadedData[cat].forEach(item => {
                         if (item.country) {
-                            const countryList = item.country.split(/[,/]+/).map(c => c.trim());
+                            const countryList = String(item.country).split(/[,/]+/).map(c => c.trim());
                             countryList.forEach(c => {
                                 if (c) {
                                     const key = c.toLowerCase();
@@ -1552,7 +1277,7 @@
                         }
                         
                         if (item.category) {
-                            const catList = item.category.split(/[,/]+/).map(c => c.trim());
+                            const catList = String(item.category).split(/[,/]+/).map(c => c.trim());
                             catList.forEach(c => {
                                 if (c) {
                                     const key = c.toLowerCase();
@@ -1562,7 +1287,7 @@
                         }
                         
                         if (item.language) {
-                            const langList = item.language.split(/[,/]+/).map(l => l.trim());
+                            const langList = String(item.language).split(/[,/]+/).map(l => l.trim());
                             langList.forEach(l => {
                                 if (l) {
                                     const key = l.toLowerCase();
@@ -1647,17 +1372,18 @@
             let filtered = items.filter(item => {
                 if (!item) return false;
                 if (currentTab === 'Live TV' || item.type === 'tv-channel') {
-                    return (item.country || '').toLowerCase().includes(searchVal);
+                    const tvName = (item.country || item.name || item.title || '').toLowerCase();
+                    return tvName.includes(searchVal);
                 }
                 const title = (item.name || item.title || '').toLowerCase();
                 
-                const itemCategories = item.category ? item.category.split(/[,/]+/).map(c => c.trim().toLowerCase()) : [];
+                const itemCategories = item.category ? String(item.category).split(/[,/]+/).map(c => c.trim().toLowerCase()) : [];
                 const matchesCategory = categoryVal === 'all' || itemCategories.includes(categoryVal);
 
-                const itemCountries = item.country ? item.country.split(/[,/]+/).map(c => c.trim().toLowerCase()) : [];
+                const itemCountries = item.country ? String(item.country).split(/[,/]+/).map(c => c.trim().toLowerCase()) : [];
                 const matchesCountry = countryVal === 'all' || itemCountries.includes(countryVal);
 
-                const itemLanguages = item.language ? item.language.split(/[,/]+/).map(l => l.trim().toLowerCase()) : [];
+                const itemLanguages = item.language ? String(item.language).split(/[,/]+/).map(l => l.trim().toLowerCase()) : [];
                 const matchesLanguage = languageVal === 'all' || itemLanguages.includes(languageVal);
 
                 return title.includes(searchVal) &&
@@ -1689,8 +1415,15 @@
             items.forEach(item => {
                 if (!item) return;
                 if (item.type === "tv-channel") {
-                    const key = "tv_" + item.country;
-                    if (!map.has(key)) map.set(key, item);
+                    const tvTitle = item.country || item.name || item.title || "Live TV";
+                    const key = "tv_" + tvTitle.toLowerCase();
+                    if (!map.has(key)) {
+                        map.set(key, { ...item, country: tvTitle });
+                    } else if (Array.isArray(item.CN)) {
+                        const existing = map.get(key);
+                        if (!Array.isArray(existing.CN)) existing.CN = [];
+                        existing.CN.push(...item.CN);
+                    }
                     return;
                 }
                 const title = (item.name || item.title || "Untitled").trim();
@@ -1749,8 +1482,8 @@
 
             chunk.forEach(item => {
                 const isSquare = item.type === "tv-channel";
-                const displayTitle = isSquare ? item.country : (item.title || item.name || "Untitled");
-                const idKey = isSquare ? "tv_" + item.country : displayTitle.toLowerCase();
+                const displayTitle = isSquare ? (item.country || item.name || item.title || "Live TV") : (item.title || item.name || "Untitled");
+                const idKey = isSquare ? "tv_" + displayTitle : displayTitle.toLowerCase();
 
                 let langText = '';
                 if (item.languagesMap) {
@@ -1821,7 +1554,9 @@
                     if (country) {
                         Object.values(loadedData).forEach(cat => {
                             if (Array.isArray(cat)) {
-                                cat.forEach(i => { if (i.type === 'tv-channel' && i.country === country) matchedItem = i; });
+                                cat.forEach(i => { 
+                                    if (i.type === 'tv-channel' && (i.country || i.name || i.title) === country) matchedItem = i; 
+                                });
                             }
                         });
                     } else if (title) {
@@ -1841,16 +1576,16 @@
                 return;
             }
 
-            playerSessionToken++;
             currentPlayingItem = item;
             previousScrollPosition = window.scrollY || document.documentElement.scrollTop;
             document.getElementById('home-view').style.display = 'none';
             document.getElementById('player-view').style.display = 'block';
             document.getElementById('player-view').scrollTop = 0;
 
-            const displayTitle = item.type === "tv-channel" ? item.country : (item.title || item.name || "Untitled");
+            const tvTitle = item.country || item.name || item.title || "Live TV";
+            const displayTitle = item.type === "tv-channel" ? tvTitle : (item.title || item.name || "Untitled");
             if (updateHash) {
-                const paramKey = item.type === "tv-channel" ? `country=${encodeURIComponent(item.country)}` : `title=${encodeURIComponent(displayTitle)}`;
+                const paramKey = item.type === "tv-channel" ? `country=${encodeURIComponent(tvTitle)}` : `title=${encodeURIComponent(displayTitle)}`;
                 window.location.hash = `player?${paramKey}`;
             }
 
@@ -1873,8 +1608,8 @@
             if (!favBtn || !currentPlayingItem) return;
 
             const isSquare = currentPlayingItem.type === "tv-channel";
-            const displayTitle = isSquare ? currentPlayingItem.country : (currentPlayingItem.title || currentPlayingItem.name || "Untitled");
-            const idKey = isSquare ? "tv_" + currentPlayingItem.country : displayTitle.toLowerCase();
+            const displayTitle = isSquare ? (currentPlayingItem.country || currentPlayingItem.name || currentPlayingItem.title || "Live TV") : (currentPlayingItem.title || currentPlayingItem.name || "Untitled");
+            const idKey = isSquare ? "tv_" + displayTitle : displayTitle.toLowerCase();
             const favStatus = isFavorite(idKey);
 
             const heartFill = favStatus ? '#ef4444' : 'none';
@@ -1893,38 +1628,22 @@
             if (item.languagesMap) {
                 rawLangs = Object.keys(item.languagesMap);
             } else if (item.language) {
-                rawLangs = item.language.split(/[,/]+/).map(l => l.trim());
+                rawLangs = String(item.language).split(/[,/]+/).map(l => l.trim());
             } else {
                 rawLangs = ['Default'];
             }
 
             let langKeys = [];
             rawLangs.forEach(l => {
-                const subLangs = l.split(/[,/]+/).map(sub => sub.trim());
+                const subLangs = String(l).split(/[,/]+/).map(sub => sub.trim());
                 subLangs.forEach(sub => {
                     if (sub && !langKeys.includes(sub)) langKeys.push(sub);
                 });
             });
 
-            const aiMeta = PlayerAI.detectCountryAndLanguage(item, langKeys[0]);
-            let langOptions = langKeys.map(lang => {
-                const fixedOption = PlayerAI.detectCountryAndLanguage(item, lang).language;
-                return `<option value="${lang}">${fixedOption}</option>`;
-            }).join('');
+            let langOptions = langKeys.map(lang => `<option value="${lang}">${lang}</option>`).join('');
 
-            sidebar.innerHTML = `
-                <div class="player-ai-card">
-                    <div class="player-ai-top">
-                        <span>AI Auto Info</span>
-                        <span class="player-ai-tag">FAST</span>
-                    </div>
-                    <div class="ai-meta-line" id="aiMovieMeta">
-                        <span class="ai-meta-chip">Country: ${aiMeta.country}</span>
-                        <span class="ai-meta-chip">Lang: ${aiMeta.language}</span>
-                    </div>
-                </div>
-                <div class="filter-group"><label>Language</label><select id="movieLangSelect">${langOptions}</select></div>
-            `;
+            sidebar.innerHTML = `<div class="filter-group"><label>Language</label><select id="movieLangSelect">${langOptions}</select></div>`;
             const langSelect = document.getElementById('movieLangSelect');
 
             function playSelectedLanguage(lang) {
@@ -1934,16 +1653,10 @@
                         (i.language || '').toLowerCase().includes(lang.toLowerCase())
                     ) || item;
                 }
-
-                const fixedMeta = PlayerAI.detectCountryAndLanguage(currentItem, lang);
-                document.getElementById('aiMovieMeta').innerHTML = `
-                    <span class="ai-meta-chip">Country: ${fixedMeta.country}</span>
-                    <span class="ai-meta-chip">Lang: ${fixedMeta.language}</span>
-                `;
                 
                 const movieUrl = currentItem["Movie link"] || currentItem["movie_link"] || currentItem.link || currentItem.url || '';
                 document.getElementById('videoTitle').innerHTML = '';
-                loadVideo(movieUrl, `${currentItem.title || currentItem.name} (${fixedMeta.language})`);
+                loadVideo(movieUrl, `${currentItem.title || currentItem.name} (${lang})`);
             }
             
             langSelect.onchange = (e) => playSelectedLanguage(e.target.value);
@@ -1951,31 +1664,14 @@
         }
 
         function setupMusicPlayer(item, sidebar) {
-            const fixedMeta = PlayerAI.detectCountryAndLanguage(item);
-            const songs = item.song || {};
-            const songKeys = Object.keys(songs);
-
             sidebar.innerHTML = `
-                <div class="player-ai-card">
-                    <div class="player-ai-top">
-                        <span>AI Auto Info</span>
-                        <span class="player-ai-tag">FAST</span>
-                    </div>
-                    <div class="ai-meta-line">
-                        <span class="ai-meta-chip">Country: ${fixedMeta.country}</span>
-                        <span class="ai-meta-chip">Lang: ${fixedMeta.language}</span>
-                    </div>
-                    <div class="ai-stats-grid">
-                        <div class="ai-stat-box" style="grid-column: span 2;">
-                            <span class="ai-stat-label">Total Songs</span>
-                            <span class="ai-stat-val">${songKeys.length}</span>
-                        </div>
-                    </div>
-                </div>
                 <div class="filter-group"><label>Songs</label><div id="episodesGrid" class="music-episodes-grid"></div></div>
             `;
 
             const epGrid = document.getElementById('episodesGrid');
+            const songs = item.song || {};
+            const songKeys = Object.keys(songs);
+            
             currentPlaylistEpisodes = songKeys.map(sName => ({ epName: sName, url: songs[sName] }));
 
             songKeys.forEach((songName, index) => {
@@ -1997,46 +1693,26 @@
         }
 
         function setupSeriesPlayer(item, sidebar) {
-            let rawLangs = item.languagesMap
-                ? Object.keys(item.languagesMap)
-                : (item.language ? item.language.split(/[,/]+/).map(l => l.trim()) : ['Default']);
+            let rawLangs = [];
+            if (item.languagesMap) {
+                rawLangs = Object.keys(item.languagesMap);
+            } else if (item.language) {
+                rawLangs = String(item.language).split(/[,/]+/).map(l => l.trim());
+            } else {
+                rawLangs = ['Default'];
+            }
 
-            const langKeys = [];
+            let langKeys = [];
             rawLangs.forEach(l => {
-                l.split(/[,/]+/).map(s => s.trim()).forEach(sub => {
+                const subLangs = String(l).split(/[,/]+/).map(sub => sub.trim());
+                subLangs.forEach(sub => {
                     if (sub && !langKeys.includes(sub)) langKeys.push(sub);
                 });
             });
 
-            const langOptions = langKeys.map(lang => {
-                const fixedLang = PlayerAI.detectCountryAndLanguage(item, lang).language;
-                return `<option value="${lang}">${fixedLang}</option>`;
-            }).join('');
+            let langOptions = langKeys.map(lang => `<option value="${lang}">${lang}</option>`).join('');
 
             sidebar.innerHTML = `
-                <div class="player-ai-card">
-                    <div class="player-ai-top">
-                        <span>AI Auto Tracker</span>
-                        <span class="player-ai-tag">FAST</span>
-                    </div>
-                    <div class="ai-meta-line" id="aiSeriesMeta"></div>
-                    <div class="ai-stats-grid">
-                        <div class="ai-stat-box">
-                            <span class="ai-stat-label">EP Release Hoise</span>
-                            <span class="ai-stat-val" id="aiReleasedCount">...</span>
-                        </div>
-                        <div class="ai-stat-box">
-                            <span class="ai-stat-label">Active / Current EP</span>
-                            <span class="ai-stat-val" id="aiActiveEpVal" style="color:#38bdf8;">...</span>
-                        </div>
-                        <div class="ai-stat-box" style="grid-column: span 2;">
-                            <span class="ai-stat-label">Ache / Missing</span>
-                            <span class="ai-stat-val" id="aiAvailMissCount">0 / 0</span>
-                        </div>
-                    </div>
-                    <div class="ai-source-note" id="aiSourceNote">Checking...</div>
-                    <div id="aiMissingDetailBox"></div>
-                </div>
                 <div class="filter-group"><label>Language</label><select id="langSelect">${langOptions}</select></div>
                 <div class="filter-group"><label>Season</label><select id="seasonSelect"></select></div>
                 <div class="filter-group"><label>Episodes</label><div id="episodesGrid" class="episodes-grid"></div></div>
@@ -2050,40 +1726,38 @@
                 const servers = [];
                 if (Array.isArray(epValue)) {
                     epValue.forEach((u, idx) => {
-                        if (typeof u === 'string' && u.trim()) servers.push({ label: `Server ${idx + 1}`, url: u.trim() });
+                        if (typeof u === 'string' && u.trim() !== '') {
+                            servers.push({ label: `Server ${idx + 1}`, url: u.trim() });
+                        }
                     });
                 } else if (epValue && typeof epValue === 'object') {
                     Object.keys(epValue).forEach((key, idx) => {
                         const u = epValue[key];
-                        if (typeof u === 'string' && u.trim()) {
+                        if (typeof u === 'string' && u.trim() !== '') {
                             const numMatch = key.match(/\d+/);
-                            servers.push({ label: numMatch ? `Server ${numMatch[0]}` : `Server ${idx + 1}`, url: u.trim() });
+                            const label = numMatch ? `Server ${numMatch[0]}` : `Server ${idx + 1}`;
+                            servers.push({ label: label, url: u.trim() });
                         }
                     });
-                } else if (typeof epValue === 'string' && epValue.trim()) {
+                } else if (typeof epValue === 'string' && epValue.trim() !== '') {
                     servers.push({ label: 'Server 1', url: epValue.trim() });
                 }
                 return servers;
             }
 
             function extractSeasonNumber(seasonCode) {
-                const match = String(seasonCode || '').match(/\d+/);
+                if (!seasonCode) return 999999;
+                const match = String(seasonCode).match(/\d+/);
                 return match ? parseInt(match[0], 10) : 999999;
             }
 
             function loadSeriesContent(selectedLang) {
                 let activeItem = item;
                 if (item.languagesMap) {
-                    activeItem = Object.values(item.languagesMap).find(i =>
+                    activeItem = Object.values(item.languagesMap).find(i => 
                         (i.language || '').toLowerCase().includes(selectedLang.toLowerCase())
                     ) || item;
                 }
-
-                const fixedMeta = PlayerAI.detectCountryAndLanguage(activeItem, selectedLang);
-                document.getElementById('aiSeriesMeta').innerHTML = `
-                    <span class="ai-meta-chip">Country: ${fixedMeta.country}</span>
-                    <span class="ai-meta-chip">Lang: ${fixedMeta.language}</span>
-                `;
 
                 const episodes = activeItem.episodes || {};
                 const seasonsMap = {};
@@ -2092,9 +1766,9 @@
                     const serverList = getEpisodeServers(episodes[key]);
                     const match = key.match(/(S\d+)(EP\d+)/i);
                     if (match) {
-                        const s = match[1].toUpperCase(), ep = match[2].toUpperCase();
-                        if (!seasonsMap[s]) seasonsMap[s] = [];
-                        seasonsMap[s].push({ epName: ep, servers: serverList });
+                        const season = match[1].toUpperCase(), ep = match[2].toUpperCase();
+                        if (!seasonsMap[season]) seasonsMap[season] = [];
+                        seasonsMap[season].push({ epName: ep, servers: serverList });
                     } else {
                         if (!seasonsMap['S1']) seasonsMap['S1'] = [];
                         seasonsMap['S1'].push({ epName: key, servers: serverList });
@@ -2102,42 +1776,19 @@
                 });
 
                 const sortedSeasonKeys = Object.keys(seasonsMap).sort((a, b) => {
-                    const nA = extractSeasonNumber(a), nB = extractSeasonNumber(b);
-                    return nA !== nB ? nA - nB : a.localeCompare(b);
+                    const numA = extractSeasonNumber(a);
+                    const numB = extractSeasonNumber(b);
+                    if (numA === 1 && numB !== 1) return -1;
+                    if (numB === 1 && numA !== 1) return 1;
+                    if (numA !== numB) return numA - numB;
+                    return a.localeCompare(b);
                 });
 
                 seasonSelect.innerHTML = sortedSeasonKeys.map(s => `<option value="${s}">Season ${s.replace('S', '')}</option>`).join('');
 
                 function renderEpisodes(selectedSeason) {
-                    playerSessionToken++;
-                    const currentSession = playerSessionToken;
                     epGrid.innerHTML = '';
-                    currentPlaylistEpisodes = (seasonsMap[selectedSeason] || []).sort((a, b) => {
-                        const nA = parseInt((a.epName.match(/\d+/) || [0])[0], 10);
-                        const nB = parseInt((b.epName.match(/\d+/) || [0])[0], 10);
-                        return nA - nB;
-                    });
-
-                    function paintStats(apiInfo) {
-                        const stats = PlayerAI.analyzeSeason(currentPlaylistEpisodes, apiInfo);
-                        document.getElementById('aiReleasedCount').innerText = `${stats.releasedCount} EP`;
-                        document.getElementById('aiActiveEpVal').innerText = stats.activeEp;
-                        document.getElementById('aiAvailMissCount').innerHTML =
-                            `<span style="color:#34d399;">${stats.availableCount} Ache</span> / <span style="color:${stats.missingCount > 0 ? '#fbbf24' : '#94a3b8'};">${stats.missingCount} Nai</span>`;
-                        document.getElementById('aiSourceNote').innerText = `Source: ${stats.sourceLabel}`;
-
-                        const missBox = document.getElementById('aiMissingDetailBox');
-                        if (stats.missingCount > 0) {
-                            missBox.innerHTML = `<div class="ai-missing-list"><b>Missing (${stats.missingCount}):</b> ${stats.missingNames.slice(0, 12).join(', ')}</div>`;
-                        } else {
-                            missBox.innerHTML = `<div class="ai-status-good">Kono episode missing nai (${stats.availableCount}/${stats.releasedCount})</div>`;
-                        }
-                    }
-
-                    paintStats(null);
-                    PlayerAI.fetchShowProgress(activeItem).then(apiInfo => {
-                        if (currentSession === playerSessionToken && apiInfo) paintStats(apiInfo);
-                    });
+                    currentPlaylistEpisodes = seasonsMap[selectedSeason] || [];
 
                     currentPlaylistEpisodes.forEach((epData, index) => {
                         const btn = document.createElement('button');
@@ -2145,21 +1796,22 @@
                         btn.innerText = epData.epName;
                         btn.onclick = () => {
                             currentEpisodeIndex = index;
-                            document.querySelectorAll('.ep-btn').forEach((b, idx) => b.classList.toggle('active', idx === index));
-                            const title = `${activeItem.title || activeItem.name} - ${selectedSeason} ${epData.epName} (${fixedMeta.language})`;
-                            playWithServers(epData.servers, title, 0);
+                            document.querySelectorAll('.ep-btn').forEach((b, idx) => {
+                                if (idx === currentEpisodeIndex) b.classList.add('active');
+                                else b.classList.remove('active');
+                            });
+                            const baseTitle = `${activeItem.title || activeItem.name} - ${selectedSeason} ${epData.epName} (${selectedLang})`;
+                            playWithServers(epData.servers, baseTitle, 0);
                         };
                         epGrid.appendChild(btn);
                         if (index === 0) btn.click();
                     });
                 }
-
                 seasonSelect.onchange = (e) => renderEpisodes(e.target.value);
                 const defaultSeason = sortedSeasonKeys.includes('S1') ? 'S1' : (sortedSeasonKeys[0] || 'S1');
                 seasonSelect.value = defaultSeason;
                 renderEpisodes(defaultSeason);
             }
-
             langSelect.onchange = (e) => loadSeriesContent(e.target.value);
             if (langKeys.length > 0) loadSeriesContent(langKeys[0]);
         }
@@ -2282,8 +1934,8 @@
         function togglePlayerFavorite() {
             if (!currentPlayingItem) return;
             const isSquare = currentPlayingItem.type === "tv-channel";
-            const displayTitle = isSquare ? currentPlayingItem.country : (currentPlayingItem.title || currentPlayingItem.name || "Untitled");
-            const idKey = isSquare ? "tv_" + currentPlayingItem.country : displayTitle.toLowerCase();
+            const displayTitle = isSquare ? (currentPlayingItem.country || currentPlayingItem.name || currentPlayingItem.title || "Live TV") : (currentPlayingItem.title || currentPlayingItem.name || "Untitled");
+            const idKey = isSquare ? "tv_" + displayTitle : displayTitle.toLowerCase();
             toggleFavorite(null, currentPlayingItem, idKey);
         }
 
@@ -2382,7 +2034,6 @@
         }
 
         function closePlayerPage() {
-            playerSessionToken++;
             if (playbackTimer) {
                 clearTimeout(playbackTimer);
                 playbackTimer = null;
