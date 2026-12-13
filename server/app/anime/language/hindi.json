@@ -1,5 +1,2554 @@
 [
   {
+    "name": "Doraemon",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/321/803650.jpg",
+    "category": "Anime",
+    "country": "japan",
+    "language": "unkown",
+    "episodes": {
+      "S1EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E01.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E02.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E03.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E04.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E05.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E06.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E07.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E08.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E09.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E10.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E11.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E12.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E13.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E14.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E15.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E16.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E17.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E18.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E19.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E20.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E21.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E22.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E23.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E24.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E25.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E26.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP27": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E27.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP28": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E28.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP29": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E29.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP30": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E30.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP31": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E31.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP32": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E32.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP33": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E33.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP34": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E34.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP35": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E35.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP36": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E36.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP37": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E37.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP38": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E38.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP39": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E39.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP40": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E40.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP41": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E41.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP42": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E42.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP43": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E43.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP44": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E44.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP45": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E45.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP46": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E46.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP47": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E47.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP48": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E48.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP49": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E49.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP50": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E50.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP51": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E51.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S1EP52": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%201/S01E52.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP53": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E53.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP54": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E54.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP55": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E55.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP56": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E56.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP57": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E57.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP58": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E58.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP59": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E59.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP60": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E60.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP61": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E61.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP62": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E62.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP63": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E63.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP64": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E64.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP65": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E65.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP66": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E66.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP67": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E67.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP68": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E68.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP69": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E69.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP70": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E70.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP71": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E71.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP72": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E72.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP73": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E73.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP75": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E75.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP76": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E76.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP77": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E77.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP78": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E78.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP79": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E79.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP80": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E80.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP81": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E81.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP82": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E82.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP83": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E83.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP84": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E84.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP85": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E85.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP86": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E86.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP87": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E87.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP88": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E88.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP89": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E89.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP90": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E90.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP91": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E91.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP92": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E92.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP93": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E93.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP94": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E94.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP95": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E95.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP96": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E96.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP97": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E97.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP98": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E98.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP99": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E99.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP100": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E100.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP101": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E101.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP102": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E102.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP103": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E103.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S2EP104": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%202/S02E104.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E01.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E02.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E03.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E04.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E05.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E06.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E07.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E08.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E09.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E10.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E11.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E12.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E13.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E14.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E15.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E16.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E17.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E18.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E19.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E20.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E21.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E22.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E23.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E24.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E25.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E26.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP27": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E27.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP28": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E28.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP29": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E29.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP30": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E30.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP31": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E31.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP32": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E32.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP33": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E33.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP34": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E34.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP35": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E35.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP36": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E36.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP37": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E37.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP38": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E38.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP39": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E39.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP40": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E40.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP41": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E41.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP42": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E42.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP43": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E43.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP44": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E44.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP45": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E45.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP46": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E46.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP47": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E47.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP48": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E48.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP49": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E49.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP50": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E50.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP51": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E51.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S3EP52": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%203/S03E52.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E01.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E02.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E03.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E04.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E05.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E06.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E07.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E08.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E09.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E10.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E11.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E12.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E13.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E14.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E15.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E16.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E17.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E18.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E19.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E20.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E21.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E22.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E23.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E24.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E25.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E26.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP27": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E27.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP28": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E28.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP29": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E29.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP30": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E30.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP31": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E31.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP32": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E32.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP33": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E33.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP34": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E34.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP35": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E35.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP36": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E36.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP37": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E37.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP38": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E38.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP39": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E39.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP40": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E40.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP41": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E41.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP42": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E42.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP43": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E43.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP44": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E44.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP45": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E45.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP46": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E46.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP47": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E47.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP48": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E48.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP49": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E49.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP50": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E50.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP51": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E51.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S4EP52": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%204/S04E52.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E01.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E02.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E03.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E04.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E05.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E06.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E07.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E08.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E09.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E10.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E11.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E12.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E13.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E14.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E15.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E16.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E17.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E18.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E19.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E20.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E21.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E22.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E23.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E24.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E25.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E26.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP27": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E27.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP28": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E28.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP29": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E29.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP30": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E30.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP31": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E31.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP32": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E32.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP33": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E33.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP34": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E34.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP35": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E35.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP36": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E36.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP37": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E37.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP38": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E38.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP39": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E39.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP40": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E40.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP41": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E41.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP42": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E42.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP43": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E43.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP44": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E44.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP45": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E45.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP46": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E46.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP47": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E47.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP48": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E48.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP49": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E49.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP50": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E50.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP51": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E51.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S5EP52": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%205/S05E52.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E01.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E02.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E03.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E04.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E05.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E06.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E07.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E08.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E09.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E10.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E11.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E12.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E13.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E14.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E15.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E16.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E17.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E18.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E19.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E20.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E21.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E22.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E23.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E24.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E25.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E26.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP27": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E27.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP28": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E28.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP29": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E29.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP30": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E30.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP31": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E31.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP32": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E32.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP33": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E33.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP34": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E34.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP35": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E35.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP36": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E36.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP37": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E37.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP38": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E38.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP39": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E39.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP40": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E40.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP41": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E41.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP42": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E42.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP43": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E43.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP45": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E45.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP46": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E46.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP47": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E47.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP48": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E48.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP49": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E49.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP50": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E50.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP51": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E51.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S6EP52": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%206/S06E52.mkv",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E01B.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E01A.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E02.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E03.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E04.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E05.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E06.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E07.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E08.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E09.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E10.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E11.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E12.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E13.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E14.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E15.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S7EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%207/S7E16.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E01.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E02.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E03.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E04.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E05.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E06.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E07.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E08.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E09.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E10.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E11.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E12.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E13.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E14.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E15.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E16.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E17.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E18.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E19.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E20.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E21.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E22.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E23.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E24.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E25.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E26.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP27": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E27.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP28": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E28.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP29": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E29.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP30": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E30.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP31": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E31.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP32": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E32.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP33": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E33.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP34": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E34.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP35": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E35.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP36": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E36.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP37": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E37.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP38": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E38.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP39": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E39.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP40": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E40.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP41": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E41.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP42": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E42.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP43": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E43.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP44": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E44.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP45": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E45.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP46": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E46.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP47": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E47.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP48": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E48.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP49": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E49.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP50": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E50.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S14EP51": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2014/S14E51.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E01.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E02.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E03.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E04.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E05.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E06.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E07.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E08.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E09.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E10.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E11.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E12.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E13.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E14.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E15.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E16.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E17.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E18.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E19.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E20.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E21.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E22.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E23.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E24.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E25.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E26.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP27": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E27.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP28": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E28.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP29": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E29.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP30": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E30.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP31": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E31.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP32": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E32.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP33": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E33.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP34": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E34.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP35": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E35.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP36": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E36.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP37": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E37.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP38": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E38.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP39": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E39.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP40": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E40.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP41": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E41.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP42": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E42.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP43": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E43.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP44": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E44.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP45": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E45.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP46": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E46.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP47": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E47.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP48": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E48.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP49": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E49.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP50": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E50.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP51": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E51.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S15EP52": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2015/S15E52.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E01.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E02.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E03.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E04.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E05.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E06.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E07.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E08.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E09.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E10.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E11.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E12.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E13.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E14.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E15.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E16.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E17.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E18.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E19.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E20.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E21.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E22.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E23.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E24.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E25.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E26.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP27": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E27.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP28": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E28.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP29": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E29.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP30": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E30.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP31": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E31.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP32": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E32.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP33": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E33.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP34": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E34.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP35": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E35.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP36": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E36.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP37": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E37.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP38": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E38.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP39": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E39.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP40": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E40.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP41": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E41.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP42": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E42.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP43": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E43.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP44": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E44.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP45": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E45.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP46": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E46.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP47": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E47.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP48": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E48.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP49": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E49.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP50": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E50.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S16EP51": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2016/S16E51.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP1": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E01.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP2": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E02.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP3": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E03.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP4": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E04.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP5": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E05.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP6": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E06.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP7": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E07.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP8": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E08.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP9": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E09.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP10": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E10.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP11": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E11.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP12": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E12.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP13": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E13.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP14": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E14.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP15": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E15.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP16": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E16.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP17": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E17.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP18": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E18.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP19": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E19.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP20": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E20.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP21": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E21.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP22": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E22.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP23": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E23.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP24": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E24.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP25": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E25.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP26": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E26.mp4",
+        "server2": ",",
+        "server3": ","
+      },
+      "S17EP27": {
+        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Doraemon%20(1979)/Season%2017/S17E27.mp4",
+        "server2": ",",
+        "server3": ","
+      }
+    }
+  },
+  {
     "name": "Aoashi",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/637/1592578.jpg",
     "category": "ANIMATION",
