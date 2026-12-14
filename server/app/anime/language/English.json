@@ -4,7 +4,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/396/991619.jpg",
     "category": "ANIMATION",
     "country": "japan",
-    "language": "hindi",
+    "language": "English",
     "episodes": {
       "S1EP1": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Berserk%20(1997)/[AnimeRG]%20Berserk%20-%2001%20[Dual%20Audio]%20[1080p]%20[x265]%20[pseudo].mkv",
@@ -1290,7 +1290,7 @@
       }
     }
   },
-    {
+  {
     "name": "Barakamon",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/80/201816.jpg",
     "category": "ANIMATION",
@@ -3856,7 +3856,7 @@
       }
     }
   },
-    {
+  {
     "name": "American Dad!",
     "image": "https://m.media-amazon.com/images/M/MV5BZDI4ZWYwMGUtZGE1Yi00OTc5LWI3NDctMGY4ZWE4NzI4NWUwXkEyXkFqcGc@._V1_QL75_UX190_CR0,2,190,281_.jpg",
     "category": "ANIMATION",
