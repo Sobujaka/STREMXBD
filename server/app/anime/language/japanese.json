@@ -1,10 +1,10 @@
- [
+[
   {
     "name": "Bananya",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161415.jpg",
     "category": "ANIMATION",
     "country": "japan",
-    "language": "hindi",
+    "language": "japaness",
     "episodes": {
       "S1EP1": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bananya%20(2016)/Season%201/[&]%20Bananya%20-%2001%20[720p][7C90E53B].mkv",
@@ -1900,7 +1900,7 @@
       }
     }
   },
-   {
+  {
     "name": "Bai Yao Pu",
     "image": "https://tse3.mm.bing.net/th/id/OIP.sjMWs0onAKaFJPTFp1ZbpwAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     "category": "ANIMATION",
@@ -2089,7 +2089,7 @@
       }
     }
   },
-    {
+  {
     "name": "Baki",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/160/401566.jpg",
     "category": "ANIMATION",
