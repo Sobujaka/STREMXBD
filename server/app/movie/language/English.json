@@ -1008,12 +1008,12 @@
     "Movie link": "https://movierulz.babuperumana.workers.dev/proxy?url=https%3A%2F%2Fhls2.vcdnx.com%2Fhls%2FV2RlNEVxZTBzZWRZSnExZmFtRXVIQT09%2FxfgdYshjhYhj%3D%21sdsHsyG"
   },
   {
-  "title": "Red Right Hand",
-  "image": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282024%29/Red%20Right%20Hand%20%282024%29%20720p%20WEBRip/a_AL_.jpg",
-  "category": "Action, Crime, Thriller",
-  "country": "United States",
-  "Movie link": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282024%29/Red%20Right%20Hand%20%282024%29%20720p%20WEBRip/Red.Right.Hand.2024.720p.AMZN.WEBRip.800MB.x264-GalaxyRG.mkv"
- },
+    "title": "Red Right Hand",
+    "image": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282024%29/Red%20Right%20Hand%20%282024%29%20720p%20WEBRip/a_AL_.jpg",
+    "category": "Action, Crime, Thriller",
+    "country": "United States",
+    "Movie link": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282024%29/Red%20Right%20Hand%20%282024%29%20720p%20WEBRip/Red.Right.Hand.2024.720p.AMZN.WEBRip.800MB.x264-GalaxyRG.mkv"
+  },
   {
     "title": "The Rose of Versailles",
     "image": "https://image.tmdb.org/t/p/w500/vsidzuUbJPvYevMT48wfpvgqzHd.jpg",
@@ -3504,7 +3504,9 @@
     "image": "https://image.tmdb.org/t/p/w500/gxCv6kUdywxYzIXX6xYcmX5APUV.jpg",
     "category": "Comedy",
     "country": "United States",
-    "Movie link": "http://ftp.ctgfun.com/English/Splitsville.2025.1080p.WEBRip.x264%20%5BDDN%5D/Splitsville.2025.1080p.WEBRip.x264%20%5BDDN%5D.mp4"
+    "Movie link": "http://ftp.ctgfun.com/English/Splitsville.2025.1080p.WEBRip.x264%20%5BDDN%5D/Splitsville.2025.1080p.WEBRip.x264%20%5BDDN%5D.mp4",
+    "name": "Splitsville",
+    "language": "English"
   },
   {
     "title": "",
