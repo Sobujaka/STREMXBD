@@ -181,12 +181,11 @@
         "url-server3": ","
       },
       {
-        "name": "Zee Bangla",
-        "tvglogo": "https://tse1.mm.bing.net/th/id/OIP.ksnD5W5tbRfqTNQuTLg9WAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
-        "group": "TV SHOW",
-        "url-server1": "https://tvsen6.aynaott.com/ZeeBangla/index.m3u8",
-        "url-server2": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8",
-        "url-server3": ","
+        "name": "Zee Bangla hd",
+        "tvglogo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png",
+        "group": "Tv show",
+        "url-server1": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8",
+        "url-server2": ""
       },
       {
         "name": "Thikana",
