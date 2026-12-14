@@ -60280,11 +60280,6 @@
     "country": "japan",
     "language": "unkown",
     "episodes": {
-      "S1EP1": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Junjou%20Romantica%20(2008)/Season%201/[B-G]%20Junjou%20Romantica%20-%20S01E01%20[720p%20BluRay].mkv",
-        "server2": ",",
-        "server3": ","
-      },
       "S1EP2": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Junjou%20Romantica%20(2008)/OAD/[Kamigami]%20Junjou%20Romantica%20OAD%20[BD%201920x1080%20x264%20Hi10p%20AAC.mkv",
         "server2": ",",
