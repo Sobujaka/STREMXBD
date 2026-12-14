@@ -6,6 +6,8 @@
     <title>WEB-XBD STREAM Streaming App</title>
     <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
     <script src="https://cdn.jsdelivr.net/npm/artplayer/dist/artplayer.js"></script>
+    <!-- EmailJS SDK for Sending OTP -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
     <style>
         * {
@@ -198,135 +200,283 @@
 
         .select-link option { background-color: #0f172a; color: #ffffff; }
 
-        .profile-container { 
-            position: relative; 
-            z-index: 1000; 
+        .profile-container {
+            position: relative;
+            z-index: 1000;
             flex-shrink: 0;
         }
-        .profile-icon { 
-            width: 38px; height: 38px; 
-            border-radius: 50%; 
-            background-color: #1f2937; 
-            border: 2px solid #fbbf24; 
-            cursor: pointer; 
-            display: flex; 
-            align-items: center; 
-            justify-content: center; 
-            overflow: hidden; 
+
+        .profile-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background-color: #1f2937;
+            border: 2px solid #3b82f6;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
         }
-        .user-dropdown { 
-            position: absolute; 
-            top: 48px; right: 0; 
-            background-color: #161e2e; 
-            border: 1px solid #1f2937; 
-            border-radius: 8px; 
-            width: 240px; 
-            display: none; 
-            flex-direction: column; 
-            box-shadow: 0 10px 15px rgba(0,0,0,0.5); 
-            overflow: hidden; 
+
+        .user-dropdown {
+            position: absolute;
+            top: 48px;
+            right: 0;
+            background-color: #161e2e;
+            border: 1px solid #1f2937;
+            border-radius: 10px;
+            width: 240px;
+            display: none;
+            flex-direction: column;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.65);
+            overflow: hidden;
         }
+
         .user-dropdown.show { display: flex; }
-        .dropdown-item { 
-            padding: 12px 16px; 
-            font-size: 14px; 
-            color: #fff; 
-            cursor: pointer; 
-            border-bottom: 1px solid #1f2937; 
+
+        .dropdown-user-header {
+            padding: 12px 14px;
+            background: #0f172a;
+            border-bottom: 1px solid #1f2937;
+            font-size: 12px;
+            color: #94a3b8;
+            word-break: break-all;
         }
+
+        .dropdown-user-header b {
+            color: #10b981;
+            display: block;
+            font-size: 13px;
+            margin-bottom: 2px;
+        }
+
+        .dropdown-item {
+            padding: 12px 16px;
+            font-size: 14px;
+            color: #fff;
+            cursor: pointer;
+            border-bottom: 1px solid #1f2937;
+            transition: background 0.2s;
+        }
+
+        .dropdown-item:last-child { border-bottom: none; }
         .dropdown-item:hover { background-color: #1f2937; }
 
-        .modal-ad-btn {
-            background: linear-gradient(135deg, #374151, #1f2937);
-            color: #ffffff;
-            font-weight: bold;
-            padding: 8px;
-            border-radius: 8px;
-            text-align: center;
+        /* ================= AUTH MODAL ================= */
+        #auth-modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(5, 10, 22, 0.88);
+            backdrop-filter: blur(6px);
+            z-index: 10050;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            overflow-y: auto;
+        }
+
+        #auth-modal.show { display: flex; }
+
+        .auth-box {
+            background: #161e2e;
+            border: 1.5px solid #3b82f6;
+            border-radius: 14px;
+            width: 100%;
+            max-width: 400px;
+            padding: 22px;
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7);
+            position: relative;
+        }
+
+        .auth-close-btn {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            background: #0f172a;
+            border: 1px solid #334155;
+            color: #94a3b8;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
             cursor: pointer;
-            margin-bottom: 10px;
-            border: 1px solid #4b5563;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            font-weight: bold;
             font-size: 14px;
         }
-        .modal-ad-btn:hover {
-            background: linear-gradient(135deg, #4b5563, #374151);
-            transform: translateY(-2px);
+
+        .auth-close-btn:hover {
+            color: #fff;
+            border-color: #ef4444;
+            background: #ef4444;
         }
 
-        .dropdown-code-box {
-            padding: 10px 12px;
-            background-color: #0f172a;
-            border-bottom: 1px solid #1f2937;
+        .auth-tabs {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 18px;
+            background: #0f172a;
+            padding: 5px;
+            border-radius: 8px;
+            border: 1px solid #1f2937;
+        }
+
+        .auth-tab-btn {
+            flex: 1;
+            padding: 9px;
+            border: none;
+            border-radius: 6px;
+            background: transparent;
+            color: #94a3b8;
+            font-weight: 700;
+            font-size: 13px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .auth-tab-btn.active {
+            background: #3b82f6;
+            color: #ffffff;
+        }
+
+        .auth-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #f8fafc;
+            margin-bottom: 4px;
+        }
+
+        .auth-subtitle {
+            font-size: 12px;
+            color: #94a3b8;
+            margin-bottom: 14px;
+            line-height: 1.4;
+        }
+
+        .auth-field {
             display: flex;
             flex-direction: column;
-            gap: 8px;
+            gap: 5px;
+            margin-bottom: 12px;
         }
 
-        .code-input-wrapper {
-            display: flex;
-            gap: 6px;
-            align-items: center;
-        }
-
-        .premium-input {
-            flex: 1;
-            min-width: 0;
-            background-color: #161e2e;
-            border: 1px solid #334155;
-            color: #fff;
-            padding: 6px 8px;
+        .auth-field label {
             font-size: 12px;
-            border-radius: 4px;
+            color: #cbd5e1;
+            font-weight: 600;
+        }
+
+        .auth-input {
+            width: 100%;
+            background: #0f172a;
+            border: 1px solid #334155;
+            color: #ffffff;
+            padding: 10px 12px;
+            border-radius: 8px;
+            font-size: 13px;
             outline: none;
             transition: border-color 0.2s;
         }
 
-        .premium-input:focus {
-            border-color: #fbbf24;
+        .auth-input:focus {
+            border-color: #3b82f6;
         }
 
-        .premium-btn {
-            background-color: #fbbf24;
-            color: #000;
-            border: none;
-            padding: 6px 12px;
+        .otp-code-input {
+            letter-spacing: 6px;
+            font-size: 18px;
+            font-weight: 700;
+            text-align: center;
+            color: #fbbf24;
+        }
+
+        .otp-info-badge {
+            background: rgba(59, 130, 246, 0.14);
+            border: 1px solid rgba(59, 130, 246, 0.38);
+            color: #93c5fd;
+            padding: 9px 11px;
+            border-radius: 8px;
             font-size: 12px;
-            font-weight: bold;
-            border-radius: 4px;
+            margin-bottom: 12px;
+            line-height: 1.45;
+        }
+
+        .auth-submit-btn {
+            width: 100%;
+            background: #3b82f6;
+            color: #ffffff;
+            border: none;
+            padding: 11px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 700;
             cursor: pointer;
-            white-space: nowrap;
-            flex-shrink: 0;
+            margin-top: 4px;
             transition: background 0.2s;
         }
 
-        .premium-btn:hover {
-            background-color: #f59e0b;
+        .auth-submit-btn:hover { background: #2563eb; }
+        .auth-submit-btn:disabled {
+            background: #475569;
+            cursor: not-allowed;
         }
 
-        #payment-modal { 
-            display: none; 
-            position: fixed; 
-            top: 0; left: 0; 
-            width: 100%; height: 100%; 
-            background: rgba(0,0,0,0.9); 
-            z-index: 10005; 
-            overflow-y: auto; 
-            padding: 20px; 
+        .auth-submit-btn.verify-green {
+            background: #10b981;
         }
-        .payment-box { 
-            background: #161e2e; 
-            max-width: 400px; 
-            margin: 20px auto; 
-            padding: 15px 20px; 
-            border-radius: 12px; 
-            border: 2px solid #fbbf24; 
+        .auth-submit-btn.verify-green:hover {
+            background: #059669;
         }
-        .contact-icons { display: flex; justify-content: center; gap: 20px; margin-top: 10px; }
-        .contact-icon { width: 35px; height: 35px; cursor: pointer; transition: 0.3s; }
-        .contact-icon:hover { transform: scale(1.1); }
-        .price-item { display: flex; justify-content: space-between; padding: 8px 12px; background: #0f172a; margin-bottom: 6px; border-radius: 6px; border: 1px solid #1e293b; }
+
+        .auth-link-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 12px;
+            font-size: 12px;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .auth-text-btn {
+            background: none;
+            border: none;
+            color: #38bdf8;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+            text-decoration: underline;
+        }
+
+        .auth-text-btn:disabled {
+            color: #64748b;
+            text-decoration: none;
+            cursor: not-allowed;
+        }
+
+        .auth-msg {
+            margin-top: 12px;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            line-height: 1.45;
+            display: none;
+            word-break: break-word;
+        }
+
+        .auth-msg.error {
+            display: block;
+            background: rgba(239, 68, 68, 0.14);
+            border: 1px solid rgba(239, 68, 68, 0.45);
+            color: #fca5a5;
+        }
+
+        .auth-msg.success {
+            display: block;
+            background: rgba(16, 185, 129, 0.14);
+            border: 1px solid rgba(16, 185, 129, 0.45);
+            color: #6ee7b7;
+        }
 
         .media-grid {
             display: grid;
@@ -346,9 +496,9 @@
             contain: content;
         }
 
-        .card:hover { 
-            transform: translateY(-5px); 
-            border-color: #059669; 
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #059669;
             box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
         }
 
@@ -364,7 +514,7 @@
         .card-lang-badge {
             position: absolute;
             top: 6px;
-            right: 6px;
+            left: 6px;
             background: rgba(59, 130, 246, 0.9);
             color: #ffffff;
             font-size: 10px;
@@ -378,10 +528,10 @@
             pointer-events: none;
         }
 
-        .card img { 
-            width: 100%; 
-            height: 100%; 
-            object-fit: cover; 
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
             display: block;
             content-visibility: auto;
         }
@@ -390,8 +540,8 @@
             position: absolute;
             top: 6px;
             right: 6px;
-            background: rgba(15, 23, 42, 0.85);
-            border: none;
+            background: rgba(15, 23, 42, 0.88);
+            border: 1px solid rgba(255, 255, 255, 0.12);
             border-radius: 50%;
             width: 28px;
             height: 28px;
@@ -453,7 +603,10 @@
         #player-view {
             display: none;
             position: fixed;
-            top: 0; left: 0; width: 100%; height: 100%;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
             background-color: #0b1120;
             z-index: 9999;
             padding: 20px;
@@ -737,9 +890,9 @@
             transition: all 0.2s ease;
         }
 
-        .ep-btn:hover, .ep-btn.active, .music-ep-btn:hover, .music-ep-btn.active { 
-            background: #3b82f6; 
-            border-color: #3b82f6; 
+        .ep-btn:hover, .ep-btn.active, .music-ep-btn:hover, .music-ep-btn.active {
+            background: #3b82f6;
+            border-color: #3b82f6;
         }
 
         .channel-list { display: flex; flex-direction: column; gap: 8px; }
@@ -759,38 +912,13 @@
         .channel-item img { width: 35px; height: 35px; object-fit: contain; border-radius: 4px; }
         .channel-item span { font-size: 13px; font-weight: 500; }
 
-        #adblock-overlay {
-            display: none;
-            position: fixed;
-            top: 0; left: 0;
-            width: 100vw; height: 100vh;
-            background-color: rgba(11, 17, 32, 0.98);
-            z-index: 999999;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 20px;
-        }
-
-        .adblock-box {
-            background-color: #161e2e;
-            border: 2px solid #ef4444;
-            padding: 30px;
-            border-radius: 12px;
-            max-width: 450px;
-        }
-
-        .adblock-box h2 { color: #ef4444; font-size: 22px; margin-bottom: 12px; }
-        .adblock-box p { color: #94a3b8; font-size: 14px; line-height: 1.6; margin-bottom: 20px; }
-        .adblock-box button { background: #3b82f6; color: #fff; border: none; padding: 10px 20px; font-weight: bold; border-radius: 6px; cursor: pointer; }
-
         @media (max-width: 1024px) {
             .player-container { flex-direction: column; }
             .player-sidebar-wrapper { width: 100%; }
             .media-grid { grid-template-columns: repeat(4, 1fr); }
         }
 
-        @media (max-width: 600px) { 
+        @media (max-width: 600px) {
             body { padding: 10px; }
             .media-grid { grid-template-columns: repeat(3, 1fr); }
             #player-view { padding: 0; background-color: #0f172a; }
@@ -800,7 +928,7 @@
             .player-sidebar { max-height: none; padding: 10px; }
             .episodes-grid { grid-template-columns: repeat(4, 1fr); }
             .brand-title { font-size: 22px; }
-            
+
             .nav-top-row {
                 flex-wrap: wrap;
             }
@@ -821,41 +949,16 @@
 </head>
 <body>
 
-    <div id="adblock-overlay">
-        <div class="adblock-box">
-            <h2>AdBlocker Detected!</h2>
-            <p>আপনার ব্রাউজারে অ্যাড ব্লকার চালু রয়েছে। দয়া করে অ্যাড ব্লকার ডিজেবল করুন এবং রিফ্রেশ দিন।</p>
-            <button onclick="window.location.reload()">Refresh Page</button>
-        </div>
-    </div>
-
     <div id="home-view">
         <div class="navbar">
             <div class="nav-top-row">
                 <span class="brand-title" onclick="filterTab('All', document.querySelector('[data-tab=All]'))">WEB-XBD STREAM</span>
-                
+
                 <div class="profile-container">
-                    <div class="profile-icon" id="profileIcon" onclick="toggleDropdown(event)">
+                    <div class="profile-icon" id="profileIcon" onclick="toggleDropdown(event)" title="User Profile">
                         <svg style="width:24px; height:24px; fill:#94a3b8" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
                     </div>
-                    <div class="user-dropdown" id="userDropdown" onclick="event.stopPropagation()">
-                        <div class="dropdown-item" id="status-tag" style="color: #fbbf24; font-weight: bold;">Status: Free User</div>
-                        <div class="dropdown-item" id="sub-days-tag" style="font-size: 12px; color: #10b981; font-weight: 600; display:none;"></div>
-                        
-                        <div class="dropdown-item" onclick="showFavorites()" style="color: #ef4444; font-weight: bold;">❤️ Favorites</div>
-
-                        <div class="dropdown-item" onclick="openPayment()" style="background: #fbbf24; color: #000; font-weight: bold;">💎 Buy Premium</div>
-                        
-                        <div class="dropdown-code-box">
-                            <label style="font-size: 11px; color: #94a3b8; font-weight: 600;">🔑 Premium Code</label>
-                            <div class="code-input-wrapper">
-                                <input type="text" id="premiumCodeInput" class="premium-input" placeholder="Enter code...">
-                                <button class="premium-btn" onclick="applyPremiumCode()">Apply</button>
-                            </div>
-                        </div>
-
-                        <div class="dropdown-item" style="color: #ef4444;" onclick="localStorage.clear(); location.reload();">Reset App</div>
-                    </div>
+                    <div class="user-dropdown" id="userDropdown" onclick="event.stopPropagation()"></div>
                 </div>
             </div>
 
@@ -911,31 +1014,110 @@
         <div id="main-content"></div>
     </div>
 
-    <div id="payment-modal">
-        <div class="payment-box" style="text-align: center;">
-            <h2 style="color: #3b82f6; margin-bottom: 8px; font-size: 18px;">Unlock 1 Day Free Premium</h2>
-            <p style="font-size: 12px; color: #94a3b8; margin-bottom: 12px;">Watch an ad for 10 seconds to activate your 1-day pass instantly without any code!</p>
-            
-            <div class="modal-ad-btn" onclick="openAdForPremium()">
-                Premium Active
-            </div>
-            
-            <p style="font-size: 11px; color: #10b981; margin-bottom: 15px;" id="ad-status-msg">Your 1-Day Premium is currently active!</p>
+    <!-- LOGIN / SIGNUP (WITH GMAIL OTP) / FORGOT PASSWORD MODAL -->
+    <div id="auth-modal" onclick="closeAuthModal()">
+        <div class="auth-box" onclick="event.stopPropagation()">
+            <button class="auth-close-btn" onclick="closeAuthModal()" title="Close">✕</button>
 
-            <h2 style="text-align: center; color: #fbbf24; font-size: 16px;">💎 Subscribe Now</h2>
-            <div style="margin: 10px 0;">
-                <div class="price-item"><span>1 Month</span> <b>50 TK</b></div>
-                <div class="price-item"><span>2 Months</span> <b>80 TK</b></div>
-                <div class="price-item"><span>3 Months</span> <b>100 TK</b></div>
-                <div class="price-item"><span>1 Year (Special)</span> <b>250 TK</b></div>
+            <div class="auth-tabs" id="authTabsRow">
+                <button class="auth-tab-btn active" id="tabLoginBtn" onclick="switchAuthTab('login')">Login</button>
+                <button class="auth-tab-btn" id="tabSignupBtn" onclick="switchAuthTab('signup')">Sign Up</button>
             </div>
-            <p style="text-align: center; font-size: 12px; color: #94a3b8; margin-bottom: 5px;">Contact Admin to purchase code:</p>
-            <div class="contact-icons">
-                <img class="contact-icon" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" onclick="window.open('https://wa.me/8801795226250')">
-                <img class="contact-icon" src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" onclick="window.open('https://www.facebook.com/sobuj.akash.764212')">
-                <img class="contact-icon" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" onclick="window.open('mailto:mel471081@gmail.com')">
-            </div>
-            <button onclick="closePayment()" style="width:100%; padding:10px; margin-top:15px; background:#ef4444; border:none; color:#fff; border-radius:6px; cursor:pointer; font-weight:bold;">CLOSE</button>
+
+            <!-- LOGIN FORM -->
+            <form id="loginForm" onsubmit="handleLogin(event)">
+                <div class="auth-title">Welcome Back</div>
+                <div class="auth-subtitle">Player open korte apnar Gmail o Password diye Login korun.</div>
+
+                <div class="auth-field">
+                    <label>Gmail</label>
+                    <input type="email" id="loginGmail" class="auth-input" placeholder="example@gmail.com" required>
+                </div>
+
+                <div class="auth-field">
+                    <label>Password</label>
+                    <input type="password" id="loginPassword" class="auth-input" placeholder="Enter your password" required>
+                </div>
+
+                <button type="submit" id="loginSubmitBtn" class="auth-submit-btn">Login</button>
+
+                <div class="auth-link-row">
+                    <button type="button" class="auth-text-btn" onclick="switchAuthTab('forgot')">Forgot Password?</button>
+                    <button type="button" class="auth-text-btn" onclick="switchAuthTab('signup')">Create Account</button>
+                </div>
+            </form>
+
+            <!-- SIGN UP STEP 1: DETAILS & SEND OTP -->
+            <form id="signupForm" style="display:none;" onsubmit="handleSendSignupOTP(event)">
+                <div class="auth-title">Create New Account</div>
+                <div class="auth-subtitle">Gmail asol ki na check korte apnar Gmail-e 6-digit OTP pathano hobe.</div>
+
+                <div class="auth-field">
+                    <label>Gmail</label>
+                    <input type="email" id="signupGmail" class="auth-input" placeholder="example@gmail.com" required>
+                </div>
+
+                <div class="auth-field">
+                    <label>Password</label>
+                    <input type="password" id="signupPassword" class="auth-input" placeholder="Create password" required>
+                </div>
+
+                <div class="auth-field">
+                    <label>Mobile</label>
+                    <input type="tel" id="signupMobile" class="auth-input" placeholder="01XXXXXXXXX" required>
+                </div>
+
+                <div class="auth-field">
+                    <label>Address</label>
+                    <input type="text" id="signupAddress" class="auth-input" placeholder="Your full address" required>
+                </div>
+
+                <button type="submit" id="sendOtpBtn" class="auth-submit-btn">Send OTP to Gmail</button>
+
+                <div class="auth-link-row">
+                    <span>Already have an account?</span>
+                    <button type="button" class="auth-text-btn" onclick="switchAuthTab('login')">Login Now</button>
+                </div>
+            </form>
+
+            <!-- SIGN UP STEP 2: VERIFY OTP & SAVE TO GITHUB -->
+            <form id="otpVerifyForm" style="display:none;" onsubmit="handleVerifyOtpAndSave(event)">
+                <div class="auth-title">Verify Your Gmail</div>
+                <div class="otp-info-badge" id="otpTargetLabel">
+                    OTP pathano hoyeche...
+                </div>
+
+                <div class="auth-field">
+                    <label>Enter 6-Digit OTP Code</label>
+                    <input type="text" id="otpCodeInput" class="auth-input otp-code-input" maxlength="6" inputmode="numeric" pattern="[0-9]{6}" placeholder="------" required>
+                </div>
+
+                <button type="submit" id="verifyOtpBtn" class="auth-submit-btn verify-green">Verify OTP &amp; Save Account</button>
+
+                <div class="auth-link-row">
+                    <button type="button" class="auth-text-btn" onclick="backToSignupForm()">← Edit Gmail / Info</button>
+                    <button type="button" class="auth-text-btn" id="resendOtpBtn" onclick="resendSignupOTP()">Resend OTP</button>
+                </div>
+            </form>
+
+            <!-- FORGOT PASSWORD FORM -->
+            <form id="forgotForm" style="display:none;" onsubmit="handleForgotPassword(event)">
+                <div class="auth-title">Recover Password</div>
+                <div class="auth-subtitle">Apnar account-er Gmail din, password dekha jabe.</div>
+
+                <div class="auth-field">
+                    <label>Gmail</label>
+                    <input type="email" id="forgotGmail" class="auth-input" placeholder="example@gmail.com" required>
+                </div>
+
+                <button type="submit" id="forgotSubmitBtn" class="auth-submit-btn">Show Password</button>
+
+                <div class="auth-link-row">
+                    <button type="button" class="auth-text-btn" onclick="switchAuthTab('login')">← Back to Login</button>
+                </div>
+            </form>
+
+            <div id="authMsgBox" class="auth-msg"></div>
         </div>
     </div>
 
@@ -958,16 +1140,614 @@
     </div>
 
     <script>
-        let isPremium = localStorage.getItem('isPremiumApp') === 'true';
-        let remainingDays = parseInt(localStorage.getItem('premiumRemainingDays') || '0');
+        /* ================= EMAILJS OTP CONFIG ================= */
+        const EMAILJS_PUBLIC_KEY  = "N8LoxOhxZ3zVGBbup";
+        const EMAILJS_SERVICE_ID  = "service_hp6ydxs";
+        const EMAILJS_TEMPLATE_ID = "template_xplbq4s";
+
+        try {
+            if (window.emailjs && EMAILJS_PUBLIC_KEY) {
+                emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+            }
+        } catch (_) {}
+
+        /* ================= GITHUB USER-DATA CONFIG ================= */
+        const GITHUB_TOKEN = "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";
+        const GITHUB_OWNER = "Sobujaka";
+        const GITHUB_REPO = "STREMXBD";
+        const GITHUB_BRANCH = "main";
+        const GITHUB_USER_FILE_PATH = "server/user-data.json";
+        const GITHUB_RAW_USER_URL = "https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/server/user-data.json";
+        const GITHUB_API_USER_URL = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${GITHUB_USER_FILE_PATH}`;
+
+        const SESSION_USER_KEY = "stremxbd_logged_user";
+        const FAV_STORAGE_KEY = "stremxbd_favorites";
+        const HISTORY_STORAGE_KEY = "stremxbd_history";
+
+        let pendingPlayerItem = null;
+
+        // Pending OTP State (Only saved to GitHub after OTP matches!)
+        let pendingSignupState = null; // { canonicalGmail, rawGmail, password, mobile, address, otpCode, expiresAt }
+        let resendCooldownTimer = null;
+
+        function getLoggedUser() {
+            try {
+                const raw = localStorage.getItem(SESSION_USER_KEY);
+                return raw ? JSON.parse(raw) : null;
+            } catch (_) {
+                return null;
+            }
+        }
+
+        function setLoggedUser(userObj) {
+            if (userObj) {
+                localStorage.setItem(SESSION_USER_KEY, JSON.stringify(userObj));
+            } else {
+                localStorage.removeItem(SESSION_USER_KEY);
+            }
+            renderProfileDropdown();
+        }
+
+        /* ================= STRICT GMAIL NORMALIZER =================
+           Blocks dot tricks (a.b@gmail.com == ab@gmail.com),
+           plus aliases (ab+1@gmail.com == ab@gmail.com),
+           and @googlemail.com == @gmail.com
+        */
+        function normalizeCanonicalGmail(emailInput) {
+            const raw = String(emailInput || "").trim().toLowerCase();
+            const parts = raw.split("@");
+            if (parts.length !== 2) return "";
+
+            let [localPart, domainPart] = parts;
+            if (!localPart || !domainPart) return "";
+
+            if (domainPart === "googlemail.com") {
+                domainPart = "gmail.com";
+            }
+
+            if (domainPart === "gmail.com") {
+                localPart = localPart.split("+")[0].replace(/\./g, "");
+            } else {
+                localPart = localPart.split("+")[0];
+            }
+
+            return `${localPart}@${domainPart}`;
+        }
+
+        function isValidGmailAddress(emailInput) {
+            const raw = String(emailInput || "").trim().toLowerCase();
+            const gmailRegex = /^[a-z0-9._%+-]+@gmail\.com$/;
+            if (!gmailRegex.test(raw)) return false;
+
+            const canonical = normalizeCanonicalGmail(raw);
+            const local = canonical.split("@")[0];
+            return /^[a-z0-9]+$/.test(local) && local.length >= 3;
+        }
+
+        function generateSixDigitOTP() {
+            const array = new Uint32Array(1);
+            if (window.crypto && window.crypto.getRandomValues) {
+                window.crypto.getRandomValues(array);
+                return String(100000 + (array[0] % 900000));
+            }
+            return String(Math.floor(100000 + Math.random() * 900000));
+        }
+
+        async function sendOtpEmailViaEmailJS(targetEmail, otpCode) {
+            if (
+                !window.emailjs ||
+                !EMAILJS_PUBLIC_KEY ||
+                !EMAILJS_SERVICE_ID ||
+                !EMAILJS_TEMPLATE_ID
+            ) {
+                throw new Error(
+                    "EmailJS configure kora hoyni! Code-e EMAILJS_PUBLIC_KEY, EMAILJS_SERVICE_ID ebong EMAILJS_TEMPLATE_ID bosan."
+                );
+            }
+
+            const expiryTime = new Date(Date.now() + 15 * 60 * 1000).toLocaleTimeString([], {
+                hour: "2-digit",
+                minute: "2-digit"
+            });
+
+            return await emailjs.send(
+                EMAILJS_SERVICE_ID,
+                EMAILJS_TEMPLATE_ID,
+                {
+                    to_email: targetEmail,
+                    email: targetEmail,
+                    user_email: targetEmail,
+                    otp_code: otpCode,
+                    passcode: otpCode,
+                    code: otpCode,
+                    time: expiryTime,
+                    app_name: "WEB-XBD STREAM"
+                },
+                { publicKey: EMAILJS_PUBLIC_KEY }
+            );
+        }
+
+        function startResendCooldown(seconds = 45) {
+            const resendBtn = document.getElementById("resendOtpBtn");
+            if (!resendBtn) return;
+            if (resendCooldownTimer) clearInterval(resendCooldownTimer);
+
+            let remaining = seconds;
+            resendBtn.disabled = true;
+            resendBtn.innerText = `Resend OTP (${remaining}s)`;
+
+            resendCooldownTimer = setInterval(() => {
+                remaining--;
+                if (remaining <= 0) {
+                    clearInterval(resendCooldownTimer);
+                    resendCooldownTimer = null;
+                    resendBtn.disabled = false;
+                    resendBtn.innerText = "Resend OTP";
+                } else {
+                    resendBtn.innerText = `Resend OTP (${remaining}s)`;
+                }
+            }, 1000);
+        }
+
+        function utf8ToBase64(str) {
+            const bytes = new TextEncoder().encode(str);
+            let binary = "";
+            for (let i = 0; i < bytes.length; i++) {
+                binary += String.fromCharCode(bytes[i]);
+            }
+            return btoa(binary);
+        }
+
+        function base64ToUtf8(b64) {
+            const binary = atob(b64.replace(/\s/g, ""));
+            const bytes = new Uint8Array(binary.length);
+            for (let i = 0; i < binary.length; i++) {
+                bytes[i] = binary.charCodeAt(i);
+            }
+            return new TextDecoder().decode(bytes);
+        }
+
+        async function fetchGitHubUsers() {
+            try {
+                const apiRes = await fetch(`${GITHUB_API_USER_URL}?ref=${GITHUB_BRANCH}&t=${Date.now()}`, {
+                    headers: {
+                        "Authorization": `Bearer ${GITHUB_TOKEN}`,
+                        "Accept": "application/vnd.github+json"
+                    },
+                    cache: "no-store"
+                });
+
+                if (apiRes.ok) {
+                    const meta = await apiRes.json();
+                    const decodedText = meta.content ? base64ToUtf8(meta.content) : "[]";
+                    let list = [];
+                    try {
+                        const parsed = JSON.parse(decodedText);
+                        list = Array.isArray(parsed) ? parsed : [];
+                    } catch (_) {
+                        list = [];
+                    }
+                    return { users: list, sha: meta.sha || null };
+                } else if (apiRes.status === 404) {
+                    return { users: [], sha: null };
+                }
+            } catch (_) {}
+
+            const rawRes = await fetch(`${GITHUB_RAW_USER_URL}?t=${Date.now()}`, { cache: "no-store" });
+            if (!rawRes.ok) {
+                throw new Error("GitHub user-data.json load korte somossa hoyeche.");
+            }
+            const rawData = await rawRes.json();
+            return { users: Array.isArray(rawData) ? rawData : [], sha: null };
+        }
+
+        async function saveGitHubUsers(usersArray, sha) {
+            const formattedJson = JSON.stringify(usersArray, null, 2);
+            const encodedContent = utf8ToBase64(formattedJson);
+
+            const payload = {
+                message: "Update user-data.json via WEB-XBD STREAM",
+                content: encodedContent,
+                branch: GITHUB_BRANCH
+            };
+            if (sha) {
+                payload.sha = sha;
+            }
+
+            const putRes = await fetch(GITHUB_API_USER_URL, {
+                method: "PUT",
+                headers: {
+                    "Authorization": `Bearer ${GITHUB_TOKEN}`,
+                    "Accept": "application/vnd.github+json",
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(payload)
+            });
+
+            if (!putRes.ok) {
+                const errInfo = await putRes.json().catch(() => ({}));
+                throw new Error(errInfo.message || "GitHub file save failed!");
+            }
+            return await putRes.json();
+        }
+
+        /* ================= AUTH UI & HANDLERS ================= */
+        function showAuthMessage(text, type = "error") {
+            const box = document.getElementById("authMsgBox");
+            box.className = `auth-msg ${type}`;
+            box.innerHTML = text;
+        }
+
+        function clearAuthMessage() {
+            const box = document.getElementById("authMsgBox");
+            box.className = "auth-msg";
+            box.innerHTML = "";
+        }
+
+        function openAuthModal(defaultTab = "login") {
+            document.getElementById("userDropdown").classList.remove("show");
+            switchAuthTab(defaultTab);
+            document.getElementById("auth-modal").classList.add("show");
+        }
+
+        function closeAuthModal() {
+            document.getElementById("auth-modal").classList.remove("show");
+            clearAuthMessage();
+        }
+
+        function switchAuthTab(tab) {
+            clearAuthMessage();
+            const loginForm = document.getElementById("loginForm");
+            const signupForm = document.getElementById("signupForm");
+            const otpVerifyForm = document.getElementById("otpVerifyForm");
+            const forgotForm = document.getElementById("forgotForm");
+            const tabsRow = document.getElementById("authTabsRow");
+            const tabLoginBtn = document.getElementById("tabLoginBtn");
+            const tabSignupBtn = document.getElementById("tabSignupBtn");
+
+            loginForm.style.display = "none";
+            signupForm.style.display = "none";
+            otpVerifyForm.style.display = "none";
+            forgotForm.style.display = "none";
+
+            if (tab === "signup") {
+                tabsRow.style.display = "flex";
+                tabLoginBtn.classList.remove("active");
+                tabSignupBtn.classList.add("active");
+                signupForm.style.display = "block";
+            } else if (tab === "otp") {
+                tabsRow.style.display = "none";
+                otpVerifyForm.style.display = "block";
+            } else if (tab === "forgot") {
+                tabsRow.style.display = "none";
+                forgotForm.style.display = "block";
+            } else {
+                tabsRow.style.display = "flex";
+                tabSignupBtn.classList.remove("active");
+                tabLoginBtn.classList.add("active");
+                loginForm.style.display = "block";
+            }
+        }
+
+        function backToSignupForm() {
+            switchAuthTab("signup");
+        }
+
+        /* STEP 1: Check Duplicate Gmail -> Send OTP to Gmail */
+        async function handleSendSignupOTP(e) {
+            e.preventDefault();
+            clearAuthMessage();
+
+            const rawGmail = document.getElementById("signupGmail").value.trim().toLowerCase();
+            const password = document.getElementById("signupPassword").value.trim();
+            const mobile = document.getElementById("signupMobile").value.trim();
+            const address = document.getElementById("signupAddress").value.trim();
+
+            if (!isValidGmailAddress(rawGmail)) {
+                showAuthMessage("Shudhu valid @gmail.com address bebohar korun!", "error");
+                return;
+            }
+
+            if (password.length < 4) {
+                showAuthMessage("Password kompokkhe 4 okkhorer din.", "error");
+                return;
+            }
+
+            const canonicalNewGmail = normalizeCanonicalGmail(rawGmail);
+            const btn = document.getElementById("sendOtpBtn");
+            btn.disabled = true;
+            btn.innerText = "Checking & Sending OTP...";
+
+            try {
+                // 1. Check if this Gmail (or dot/plus variant) already exists
+                const { users } = await fetchGitHubUsers();
+                const alreadyExists = users.some(u => {
+                    const existingCanonical = normalizeCanonicalGmail(u["user-gmail"] || "");
+                    return existingCanonical && existingCanonical === canonicalNewGmail;
+                });
+
+                if (alreadyExists) {
+                    showAuthMessage(
+                        "Ei Gmail (ba dot/alias poriborton kore) diye agei account khola hoyeche! Ek Gmail diye ekadhik account khola jabe na.",
+                        "error"
+                    );
+                    btn.disabled = false;
+                    btn.innerText = "Send OTP to Gmail";
+                    return;
+                }
+
+                // 2. Generate 6-digit OTP & send to the exact Gmail entered
+                const otpCode = generateSixDigitOTP();
+                await sendOtpEmailViaEmailJS(rawGmail, otpCode);
+
+                // Store temporarily in memory (NOT saved to GitHub yet!)
+                pendingSignupState = {
+                    canonicalGmail: canonicalNewGmail,
+                    rawGmail: rawGmail,
+                    password: password,
+                    mobile: mobile,
+                    address: address,
+                    otpCode: otpCode,
+                    expiresAt: Date.now() + 5 * 60 * 1000 // 5 minutes validity
+                };
+
+                document.getElementById("otpTargetLabel").innerHTML =
+                    `Apnar <b>${rawGmail}</b> thikanay ekta 6-digit OTP pathano hoyeche (5 minute meyad). Spam/Junk folder-o check korun.`;
+                document.getElementById("otpCodeInput").value = "";
+
+                switchAuthTab("otp");
+                showAuthMessage("OTP pathano hoyeche! Gmail check kore code-ti bosan.", "success");
+                startResendCooldown(45);
+
+            } catch (err) {
+                showAuthMessage("OTP Pathano Jayni: " + (err?.text || err?.message || "Unknown Error"), "error");
+            } finally {
+                btn.disabled = false;
+                btn.innerText = "Send OTP to Gmail";
+            }
+        }
+
+        async function resendSignupOTP() {
+            if (!pendingSignupState) {
+                backToSignupForm();
+                return;
+            }
+            clearAuthMessage();
+            const resendBtn = document.getElementById("resendOtpBtn");
+            resendBtn.disabled = true;
+            resendBtn.innerText = "Sending...";
+
+            try {
+                const newOtp = generateSixDigitOTP();
+                await sendOtpEmailViaEmailJS(pendingSignupState.rawGmail, newOtp);
+                pendingSignupState.otpCode = newOtp;
+                pendingSignupState.expiresAt = Date.now() + 5 * 60 * 1000;
+
+                showAuthMessage(`Notun OTP abar <b>${pendingSignupState.rawGmail}</b>-e pathano hoyeche!`, "success");
+                startResendCooldown(45);
+            } catch (err) {
+                showAuthMessage("Resend Failed: " + (err?.text || err?.message || "Error"), "error");
+                resendBtn.disabled = false;
+                resendBtn.innerText = "Resend OTP";
+            }
+        }
+
+        /* STEP 2: Verify OTP -> Only if valid, save user to GitHub */
+        async function handleVerifyOtpAndSave(e) {
+            e.preventDefault();
+            clearAuthMessage();
+
+            if (!pendingSignupState) {
+                showAuthMessage("Session expire hoye geche. Abar Sign Up korun.", "error");
+                backToSignupForm();
+                return;
+            }
+
+            if (Date.now() > pendingSignupState.expiresAt) {
+                showAuthMessage("OTP-er meyad shesh hoye geche! 'Resend OTP' click korun.", "error");
+                return;
+            }
+
+            const enteredOtp = document.getElementById("otpCodeInput").value.trim();
+            if (enteredOtp !== pendingSignupState.otpCode) {
+                showAuthMessage("Bhul OTP code! Apnar Gmail-e asha sothik 6-digit code din.", "error");
+                return;
+            }
+
+            const verifyBtn = document.getElementById("verifyOtpBtn");
+            verifyBtn.disabled = true;
+            verifyBtn.innerText = "Verified! Saving to GitHub...";
+
+            try {
+                // Re-fetch latest user-data.json right before writing to avoid race conditions
+                const { users, sha } = await fetchGitHubUsers();
+
+                const alreadyExists = users.some(u => {
+                    const existingCanonical = normalizeCanonicalGmail(u["user-gmail"] || "");
+                    return existingCanonical && existingCanonical === pendingSignupState.canonicalGmail;
+                });
+
+                if (alreadyExists) {
+                    showAuthMessage("Ei Gmail diye agei account save hoye geche!", "error");
+                    verifyBtn.disabled = false;
+                    verifyBtn.innerText = "Verify OTP & Save Account";
+                    return;
+                }
+
+                const newUserRecord = {
+                    "user-gmail": pendingSignupState.canonicalGmail,
+                    "user-password": pendingSignupState.password,
+                    "user-mobile": pendingSignupState.mobile,
+                    "user-address": pendingSignupState.address
+                };
+
+                users.push(newUserRecord);
+                await saveGitHubUsers(users, sha);
+
+                pendingSignupState = null;
+                setLoggedUser(newUserRecord);
+                showAuthMessage("Gmail Verified & Account Saved Successfully!", "success");
+
+                setTimeout(() => {
+                    closeAuthModal();
+                    if (pendingPlayerItem) {
+                        const toOpen = pendingPlayerItem;
+                        pendingPlayerItem = null;
+                        openPlayerPage(toOpen);
+                    }
+                }, 750);
+
+            } catch (err) {
+                showAuthMessage("GitHub Save Error: " + err.message, "error");
+            } finally {
+                verifyBtn.disabled = false;
+                verifyBtn.innerText = "Verify OTP & Save Account";
+            }
+        }
+
+        async function handleLogin(e) {
+            e.preventDefault();
+            clearAuthMessage();
+
+            const rawGmail = document.getElementById("loginGmail").value.trim().toLowerCase();
+            const password = document.getElementById("loginPassword").value.trim();
+
+            if (!rawGmail || !password) {
+                showAuthMessage("Gmail ebong Password din.", "error");
+                return;
+            }
+
+            const canonicalLoginGmail = normalizeCanonicalGmail(rawGmail);
+            const btn = document.getElementById("loginSubmitBtn");
+            btn.disabled = true;
+            btn.innerText = "Checking Account...";
+
+            try {
+                const { users } = await fetchGitHubUsers();
+
+                const matchedUser = users.find(u => {
+                    const storedCanonical = normalizeCanonicalGmail(u["user-gmail"] || "");
+                    return storedCanonical === canonicalLoginGmail;
+                });
+
+                if (!matchedUser) {
+                    showAuthMessage("Ei Gmail diye kono account pawa jayni! Age Sign Up korun.", "error");
+                    btn.disabled = false;
+                    btn.innerText = "Login";
+                    return;
+                }
+
+                if (String(matchedUser["user-password"] || "") !== password) {
+                    showAuthMessage("Password bhul hoyeche! Abar try korun ba Forgot Password dekhun.", "error");
+                    btn.disabled = false;
+                    btn.innerText = "Login";
+                    return;
+                }
+
+                setLoggedUser(matchedUser);
+                showAuthMessage("Login Successful!", "success");
+
+                setTimeout(() => {
+                    closeAuthModal();
+                    if (pendingPlayerItem) {
+                        const toOpen = pendingPlayerItem;
+                        pendingPlayerItem = null;
+                        openPlayerPage(toOpen);
+                    }
+                }, 600);
+
+            } catch (err) {
+                showAuthMessage("Error: " + err.message, "error");
+            } finally {
+                btn.disabled = false;
+                btn.innerText = "Login";
+            }
+        }
+
+        async function handleForgotPassword(e) {
+            e.preventDefault();
+            clearAuthMessage();
+
+            const rawGmail = document.getElementById("forgotGmail").value.trim().toLowerCase();
+            if (!rawGmail) {
+                showAuthMessage("Apnar Gmail address din.", "error");
+                return;
+            }
+
+            const canonicalGmail = normalizeCanonicalGmail(rawGmail);
+            const btn = document.getElementById("forgotSubmitBtn");
+            btn.disabled = true;
+            btn.innerText = "Searching...";
+
+            try {
+                const { users } = await fetchGitHubUsers();
+
+                const matchedUser = users.find(u => {
+                    const storedCanonical = normalizeCanonicalGmail(u["user-gmail"] || "");
+                    return storedCanonical === canonicalGmail;
+                });
+
+                if (!matchedUser) {
+                    showAuthMessage("Ei Gmail-er kono account pawa jayni!", "error");
+                } else {
+                    showAuthMessage(
+                        `Account Found!<br><b>Gmail:</b> ${matchedUser["user-gmail"]}<br><b>Password:</b> <span style="color:#fbbf24; font-size:14px; font-weight:bold;">${matchedUser["user-password"]}</span>`,
+                        "success"
+                    );
+                }
+            } catch (err) {
+                showAuthMessage("Error: " + err.message, "error");
+            } finally {
+                btn.disabled = false;
+                btn.innerText = "Show Password";
+            }
+        }
+
+        function logoutUser() {
+            setLoggedUser(null);
+            document.getElementById("userDropdown").classList.remove("show");
+            if (document.getElementById("player-view").style.display === "block") {
+                closePlayerPage();
+            }
+        }
+
+        function renderProfileDropdown() {
+            const dropdown = document.getElementById("userDropdown");
+            const profileIcon = document.getElementById("profileIcon");
+            if (!dropdown) return;
+
+            const user = getLoggedUser();
+
+            if (user) {
+                if (profileIcon) profileIcon.style.borderColor = "#10b981";
+                dropdown.innerHTML = `
+                    <div class="dropdown-user-header">
+                        <b>Logged In ✓</b>
+                        <span>${user["user-gmail"]}</span>
+                    </div>
+                    <div class="dropdown-item" onclick="showFavorites()" style="color: #ef4444; font-weight: bold;">❤️ Favorites</div>
+                    <div class="dropdown-item" onclick="showHistory()" style="color: #38bdf8; font-weight: bold;">🕒 History</div>
+                    <div class="dropdown-item" onclick="logoutUser()" style="color: #fbbf24; font-weight: bold;">🚪 Logout</div>
+                `;
+            } else {
+                if (profileIcon) profileIcon.style.borderColor = "#3b82f6";
+                dropdown.innerHTML = `
+                    <div class="dropdown-item" onclick="openAuthModal('login')" style="color: #3b82f6; font-weight: bold;">🔐 Login / Sign Up</div>
+                    <div class="dropdown-item" onclick="showFavorites()" style="color: #ef4444; font-weight: bold;">❤️ Favorites</div>
+                    <div class="dropdown-item" onclick="showHistory()" style="color: #38bdf8; font-weight: bold;">🕒 History</div>
+                `;
+            }
+        }
+
+        /* ================= STREAMING APP CORE ================= */
         let playbackTimer = null;
         let currentPlayingItem = null;
 
         let currentPage = 1;
         const itemsPerPage = 32;
         let currentRenderItems = [];
-        let isFavoritesView = false;
-        
+        let listMode = 'normal'; // 'normal' | 'favorites' | 'history'
+
         let currentPlaylistEpisodes = [];
         let currentEpisodeIndex = 0;
 
@@ -1018,7 +1798,7 @@
             function parseAny(input, labelHint = null) {
                 if (!input) return;
                 if (Array.isArray(input)) {
-                    input.forEach((entry, idx) => {
+                    input.forEach((entry) => {
                         if (typeof entry === 'string') {
                             addUrl(entry, `Server ${servers.length + 1}`);
                         } else if (entry && typeof entry === 'object') {
@@ -1267,62 +2047,50 @@
             }
         };
 
-        if(!localStorage.getItem('deviceId')) {
-            localStorage.setItem('deviceId', 'DEV-' + Math.random().toString(36).substr(2, 9).toUpperCase());
-        }
-        const myDeviceId = localStorage.getItem('deviceId');
-
-        function openAdForPremium() {
-            const adLink = "https://www.profitableratecpmnetwork.com/kysef0cy?key=899c3e306436d2a84d7b185f398f16bf"; 
-            const openTime = Date.now();
-            
-            window.open(adLink, '_blank');
-            
-            const checkInterval = setInterval(() => {
-                if (document.hasFocus()) {
-                    const elapsedTime = (Date.now() - openTime) / 1000;
-                    clearInterval(checkInterval);
-                    
-                    if (elapsedTime >= 10) {
-                        isPremium = true;
-                        remainingDays = 1;
-                        localStorage.setItem('isPremiumApp', 'true');
-                        localStorage.setItem('premiumRemainingDays', '1');
-                        
-                        alert("Success! 1 Day Premium Activated successfully!");
-                        updateUI();
-                        closePayment();
-                        location.reload();
-                    } else {
-                        alert("wait 10 secound");
-                    }
-                }
-            }, 1000);
+        function getItemKey(item) {
+            if (!item) return '';
+            if (item.idKey) return item.idKey;
+            const isSquare = item.type === "tv-channel" || item.sourceCategory === "Live TV";
+            const displayTitle = isSquare ? item.country : (item.title || item.name || "Untitled");
+            return isSquare ? "tv_" + String(item.country || '').toLowerCase() : String(displayTitle).trim().toLowerCase();
         }
 
+        function sanitizeItemForStorage(item) {
+            const copy = { ...item };
+            delete copy.languagesMap;
+            return copy;
+        }
+
+        /* ================= FAVORITES ================= */
         function getFavorites() {
-            return JSON.parse(localStorage.getItem('stremxbd_favorites') || '[]');
+            try {
+                return JSON.parse(localStorage.getItem(FAV_STORAGE_KEY) || '[]');
+            } catch (_) {
+                return [];
+            }
         }
 
         function isFavorite(idKey) {
-            const favs = getFavorites();
-            return favs.some(item => item.idKey === idKey);
+            return getFavorites().some(item => item.idKey === idKey);
         }
 
         function toggleFavorite(e, item, idKey) {
-            if(e) e.stopPropagation();
+            if (e) e.stopPropagation();
+            const key = idKey || getItemKey(item);
             let favs = getFavorites();
-            const index = favs.findIndex(i => i.idKey === idKey);
+            const index = favs.findIndex(i => i.idKey === key);
 
             if (index > -1) {
                 favs.splice(index, 1);
             } else {
-                favs.push({ ...item, idKey: idKey });
+                favs.unshift({ ...sanitizeItemForStorage(item), idKey: key });
             }
-            localStorage.setItem('stremxbd_favorites', JSON.stringify(favs));
-            
-            if (currentTab === 'Favorites') {
+            localStorage.setItem(FAV_STORAGE_KEY, JSON.stringify(favs));
+
+            if (listMode === 'favorites') {
                 showFavorites();
+            } else if (listMode === 'history') {
+                showHistory();
             } else {
                 applyFilters();
             }
@@ -1330,13 +2098,14 @@
         }
 
         function removeFavorite(e, idKey) {
-            if(e) e.stopPropagation();
-            let favs = getFavorites();
-            favs = favs.filter(i => i.idKey !== idKey);
-            localStorage.setItem('stremxbd_favorites', JSON.stringify(favs));
-            
-            if (currentTab === 'Favorites') {
+            if (e) e.stopPropagation();
+            const favs = getFavorites().filter(i => i.idKey !== idKey);
+            localStorage.setItem(FAV_STORAGE_KEY, JSON.stringify(favs));
+
+            if (listMode === 'favorites') {
                 showFavorites();
+            } else if (listMode === 'history') {
+                showHistory();
             } else {
                 applyFilters();
             }
@@ -1346,140 +2115,96 @@
         function showFavorites() {
             document.getElementById('userDropdown').classList.remove('show');
             currentTab = 'Favorites';
+            listMode = 'favorites';
             document.querySelectorAll('.nav-link').forEach(btn => btn.classList.remove('active'));
 
             document.getElementById('countrySelect').disabled = true;
             document.getElementById('categorySelect').disabled = true;
             document.getElementById('languageSelect').disabled = true;
 
-            const searchVal = document.getElementById('searchInput').value.toLowerCase();
+            const searchVal = (document.getElementById('searchInput').value || '').toLowerCase();
             const favs = getFavorites();
             const filtered = favs.filter(item => {
-                const title = item.type === "tv-channel" ? item.country : (item.title || item.name || "");
+                const title = item.type === "tv-channel" ? (item.country || '') : (item.title || item.name || "");
                 return title.toLowerCase().includes(searchVal);
             });
 
-            setupInfiniteScroll(filtered, true);
+            setupInfiniteScroll(filtered, 'favorites');
         }
 
-        async function applyPremiumCode() {
-            const codeInput = document.getElementById('premiumCodeInput');
-            const enteredCode = codeInput ? codeInput.value.trim() : "";
-            
-            if (!enteredCode) {
-                alert("Please enter a code!");
-                return;
-            }
+        /* ================= HISTORY (NO LIVE TV) ================= */
+        function isLiveTVItem(item) {
+            if (!item) return false;
+            return item.type === 'tv-channel' || item.sourceCategory === 'Live TV';
+        }
 
+        function getHistory() {
             try {
-                const res = await fetch('https://raw.githubusercontent.com/Sobujaka/STREMXBD/refs/heads/main/pemiumcode.json');
-                const codes = await res.json();
-                
-                const found = codes.find(c => c.code.includes(enteredCode));
-
-                if (found) {
-                    let usedDevices = found.usedDevices || [];
-
-                    if (!usedDevices.includes(myDeviceId) && usedDevices.length >= 3) {
-                        alert("Error: Limit reached! This code is already active on 3 devices.");
-                        return;
-                    }
-
-                    if (found.code.includes('date=')) {
-                        const dateStr = found.code.split('date="')[1].split('"')[0];
-                        const [d, m, y] = dateStr.split('/').map(Number);
-                        const expDate = new Date(y, m - 1, d);
-                        const today = new Date();
-
-                        if (today > expDate) {
-                            alert("Error: This code has expired!");
-                            return;
-                        }
-
-                        const diffTime = expDate - today;
-                        remainingDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
-                    } else {
-                        remainingDays = null;
-                    }
-
-                    isPremium = true;
-                    localStorage.setItem('isPremiumApp', 'true');
-                    localStorage.setItem('premiumRemainingDays', remainingDays !== null ? remainingDays : '');
-                    localStorage.setItem('appliedPremiumCode', enteredCode);
-                    
-                    alert("Success! Premium Activated on this device.");
-                    updateUI();
-                    location.reload();
-                } else {
-                    alert("Invalid Premium Code!");
-                }
-            } catch(e) { alert("Server Error! Try again later."); }
-        }
-
-        function updateUI() {
-            const statusTag = document.getElementById('status-tag');
-            const subDaysTag = document.getElementById('sub-days-tag');
-
-            if (statusTag) {
-                statusTag.innerText = isPremium ? "Premium Active 💎" : "Status: Free User";
-                statusTag.style.color = isPremium ? "#fbbf24" : "#94a3b8";
-            }
-
-            if (subDaysTag) {
-                if (isPremium && remainingDays > 0) {
-                    subDaysTag.style.display = "block";
-                    subDaysTag.innerText = `⏳ Expiry: ${remainingDays} days remaining`;
-                } else if (isPremium) {
-                    subDaysTag.style.display = "block";
-                    subDaysTag.innerText = `⏳ Lifetime / Unlimited`;
-                } else {
-                    subDaysTag.style.display = "none";
-                }
+                const raw = JSON.parse(localStorage.getItem(HISTORY_STORAGE_KEY) || '[]');
+                return Array.isArray(raw) ? raw.filter(item => !isLiveTVItem(item)) : [];
+            } catch (_) {
+                return [];
             }
         }
 
-        function openPayment() { document.getElementById('payment-modal').style.display = 'block'; }
-        function closePayment() { document.getElementById('payment-modal').style.display = 'none'; }
-        
-        function toggleDropdown(e) { 
-            e.stopPropagation(); 
-            document.getElementById('userDropdown').classList.toggle('show'); 
+        function addToHistory(item) {
+            if (!item || isLiveTVItem(item)) return;
+            const key = getItemKey(item);
+            if (!key) return;
+
+            let hist = getHistory().filter(entry => entry.idKey !== key);
+            hist.unshift({
+                ...sanitizeItemForStorage(item),
+                idKey: key,
+                watchedAt: Date.now()
+            });
+
+            if (hist.length > 100) {
+                hist = hist.slice(0, 100);
+            }
+            localStorage.setItem(HISTORY_STORAGE_KEY, JSON.stringify(hist));
+        }
+
+        function removeHistoryItem(e, idKey) {
+            if (e) e.stopPropagation();
+            const hist = getHistory().filter(entry => entry.idKey !== idKey);
+            localStorage.setItem(HISTORY_STORAGE_KEY, JSON.stringify(hist));
+
+            if (listMode === 'history') {
+                showHistory();
+            }
+        }
+
+        function showHistory() {
+            document.getElementById('userDropdown').classList.remove('show');
+            currentTab = 'History';
+            listMode = 'history';
+            document.querySelectorAll('.nav-link').forEach(btn => btn.classList.remove('active'));
+
+            document.getElementById('countrySelect').disabled = true;
+            document.getElementById('categorySelect').disabled = true;
+            document.getElementById('languageSelect').disabled = true;
+
+            const searchVal = (document.getElementById('searchInput').value || '').toLowerCase();
+            const hist = getHistory();
+            const filtered = hist.filter(item => {
+                const title = item.title || item.name || "";
+                return title.toLowerCase().includes(searchVal);
+            });
+
+            setupInfiniteScroll(filtered, 'history');
+        }
+
+        function toggleDropdown(e) {
+            e.stopPropagation();
+            renderProfileDropdown();
+            document.getElementById('userDropdown').classList.toggle('show');
         }
 
         window.onclick = () => {
             const dropdown = document.getElementById('userDropdown');
             if (dropdown) dropdown.classList.remove('show');
         };
-
-        async function checkAdBlocker() {
-            setTimeout(async () => {
-                if (isPremium) return;
-
-                const googleAdUrl = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js';
-                try {
-                    await fetch(googleAdUrl, { method: 'HEAD', mode: 'no-cors' });
-                    const fakeAd = document.createElement('div');
-                    fakeAd.innerHTML = '&nbsp;';
-                    fakeAd.className = 'adsbox ads-box ad-zone ad-space google-ad';
-                    document.body.appendChild(fakeAd);
-                    
-                    setTimeout(() => {
-                        if (fakeAd.offsetHeight === 0 && !isPremium) showAdBlockWarning();
-                        fakeAd.remove();
-                    }, 100);
-                } catch (error) {
-                    if (!isPremium) showAdBlockWarning();
-                }
-            }, 5000);
-        }
-
-        function showAdBlockWarning() {
-            document.getElementById('adblock-overlay').style.display = 'flex';
-            document.getElementById('home-view').style.display = 'none';
-            document.getElementById('player-view').style.display = 'none';
-        }
-
-        window.addEventListener('load', checkAdBlocker);
 
         const jsonSources = {
             "Movie": [
@@ -1570,6 +2295,7 @@
         }
 
         async function loadAllJSON() {
+            renderProfileDropdown();
             const fetchPromises = [];
 
             Object.keys(jsonSources).forEach(category => {
@@ -1597,7 +2323,7 @@
                                     }
                                     return { category: category, data: parsed };
                                 })
-                                .catch(err => ({ category: category, data: [] }))
+                                .catch(() => ({ category: category, data: [] }))
                         );
                     });
                 });
@@ -1627,12 +2353,11 @@
             populateDropdowns();
             applyFilters();
             checkAndRestorePlayerFromHash();
-            updateUI();
         }
 
         function restoreState() {
             const savedTab = localStorage.getItem('selectedTab');
-            if (savedTab && savedTab !== 'Favorites') {
+            if (savedTab && savedTab !== 'Favorites' && savedTab !== 'History') {
                 currentTab = savedTab;
                 document.querySelectorAll('.nav-link').forEach(btn => {
                     if (btn.getAttribute('data-tab') === currentTab) {
@@ -1659,7 +2384,7 @@
 
         function populateDropdowns() {
             const countries = new Map(), categories = new Map(), languages = new Map();
-            
+
             let targetCategories = [];
             if (currentTab === 'All') {
                 targetCategories = ['Anime', 'Movie', 'TV Series', 'Music', 'Sports', 'Kids', 'Education'];
@@ -1680,7 +2405,7 @@
                                 }
                             });
                         }
-                        
+
                         if (item.category) {
                             const catList = item.category.split(/[,/]+/).map(c => c.trim());
                             catList.forEach(c => {
@@ -1690,7 +2415,7 @@
                                 }
                             });
                         }
-                        
+
                         if (item.type !== 'tv-channel') {
                             const itemLangs = extractItemLanguages(item);
                             itemLangs.forEach(l => {
@@ -1710,7 +2435,7 @@
         function fillSelect(id, label, options, storageKey) {
             const select = document.getElementById(id);
             select.innerHTML = `<option value="all">${label}: All</option>`;
-            
+
             options.sort((a, b) => a[1].localeCompare(b[1]));
 
             options.forEach(([key, displayValue]) => {
@@ -1719,7 +2444,7 @@
                 opt.textContent = displayValue;
                 select.appendChild(opt);
             });
-            
+
             const savedVal = localStorage.getItem(storageKey);
             if (savedVal && options.some(o => o[0] === savedVal)) {
                 select.value = savedVal;
@@ -1729,8 +2454,9 @@
         }
 
         function filterTab(tabName, element) {
+            listMode = 'normal';
             document.querySelectorAll('.nav-link').forEach(btn => btn.classList.remove('active'));
-            if(element) element.classList.add('active');
+            if (element) element.classList.add('active');
             currentTab = tabName;
             localStorage.setItem('selectedTab', tabName);
 
@@ -1748,8 +2474,12 @@
         }
 
         function applyFilters() {
-            if (currentTab === 'Favorites') {
+            if (listMode === 'favorites') {
                 showFavorites();
+                return;
+            }
+            if (listMode === 'history') {
+                showHistory();
                 return;
             }
 
@@ -1778,7 +2508,7 @@
                     return (item.country || '').toLowerCase().includes(searchVal);
                 }
                 const title = (item.name || item.title || '').toLowerCase();
-                
+
                 const itemCategories = item.category ? item.category.split(/[,/]+/).map(c => c.trim().toLowerCase()) : [];
                 const matchesCategory = categoryVal === 'all' || itemCategories.includes(categoryVal);
 
@@ -1799,17 +2529,11 @@
 
             let sortedItems = grouped;
             if (currentTab !== 'Live TV') {
-                sortedItems.sort((a, b) => {
-                    const dateA = new Date(a.Date || a.date || 0);
-                    const dateB = new Date(b.Date || b.date || 0);
-                    return dateB - dateA;
-                });
-
                 let remainingPart = shuffleArray(sortedItems);
                 sortedItems = remainingPart.sort((a, b) => new Date(b.Date || b.date || 0) - new Date(a.Date || a.date || 0));
             }
 
-            setupInfiniteScroll(sortedItems, false);
+            setupInfiniteScroll(sortedItems, 'normal');
         }
 
         function groupItemsByName(items) {
@@ -1853,16 +2577,19 @@
             return Array.from(map.values());
         }
 
-        function setupInfiniteScroll(items, isFavoritesPage = false) {
+        function setupInfiniteScroll(items, mode = 'normal') {
             currentPage = 1;
             currentRenderItems = items;
-            isFavoritesView = isFavoritesPage;
-            
+            listMode = mode;
+
             const mainContent = document.getElementById('main-content');
             mainContent.innerHTML = '';
 
             if (items.length === 0) {
-                mainContent.innerHTML = `<div style="text-align:center; padding: 50px 0; color: #94a3b8; font-size: 16px;">${isFavoritesPage ? 'No Favorite Items Found ❤' : 'No Items Found'}</div>`;
+                let emptyMsg = 'No Items Found';
+                if (mode === 'favorites') emptyMsg = 'No Favorite Items Found ❤';
+                if (mode === 'history') emptyMsg = 'No History Found 🕒';
+                mainContent.innerHTML = `<div style="text-align:center; padding: 50px 0; color: #94a3b8; font-size: 16px;">${emptyMsg}</div>`;
                 return;
             }
 
@@ -1889,7 +2616,7 @@
             chunk.forEach(item => {
                 const isSquare = item.type === "tv-channel";
                 const displayTitle = isSquare ? item.country : (item.title || item.name || "Untitled");
-                const idKey = isSquare ? "tv_" + item.country : displayTitle.toLowerCase();
+                const idKey = getItemKey(item);
 
                 let langText = '';
                 if (!isSquare) {
@@ -1913,9 +2640,18 @@
                 card.onclick = () => openPlayerPage(item);
 
                 let actionBtnHTML = '';
-                if (isFavoritesView) {
+                if (listMode === 'favorites') {
                     actionBtnHTML = `
                         <button class="card-action-btn" onclick="removeFavorite(event, '${idKey}')" title="Remove from Favorites">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="3 6 5 6 21 6"></polyline>
+                                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                            </svg>
+                        </button>
+                    `;
+                } else if (listMode === 'history') {
+                    actionBtnHTML = `
+                        <button class="card-action-btn" onclick="removeHistoryItem(event, '${idKey}')" title="Delete from History">
                             <svg viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <polyline points="3 6 5 6 21 6"></polyline>
                                 <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
@@ -1945,7 +2681,7 @@
 
         window.addEventListener('scroll', () => {
             if (document.getElementById('home-view').style.display === 'none') return;
-            
+
             if ((window.innerHeight + window.scrollY) >= document.body.offsetHeight - 500) {
                 renderNextChunk();
             }
@@ -1973,18 +2709,22 @@
                     if (matchedItem) {
                         openPlayerPage(matchedItem, false);
                     }
-                } catch(e) {}
+                } catch (_) {}
             }
         }
 
         function openPlayerPage(item, updateHash = true) {
-            if (!isPremium) {
-                openPayment();
+            if (!getLoggedUser()) {
+                pendingPlayerItem = item;
+                openAuthModal('login');
+                showAuthMessage("Video play korte age Login ba Sign Up korun!", "error");
                 return;
             }
 
             playerSessionToken++;
             currentPlayingItem = item;
+            addToHistory(item);
+
             previousScrollPosition = window.scrollY || document.documentElement.scrollTop;
             document.getElementById('home-view').style.display = 'none';
             document.getElementById('player-view').style.display = 'block';
@@ -2014,9 +2754,7 @@
             const favBtn = document.getElementById('playerFavBtn');
             if (!favBtn || !currentPlayingItem) return;
 
-            const isSquare = currentPlayingItem.type === "tv-channel";
-            const displayTitle = isSquare ? currentPlayingItem.country : (currentPlayingItem.title || currentPlayingItem.name || "Untitled");
-            const idKey = isSquare ? "tv_" + currentPlayingItem.country : displayTitle.toLowerCase();
+            const idKey = getItemKey(currentPlayingItem);
             const favStatus = isFavorite(idKey);
 
             const heartFill = favStatus ? '#ef4444' : 'none';
@@ -2081,12 +2819,12 @@
                     <span class="ai-meta-chip">Country: ${fixedMeta.country}</span>
                     <span class="ai-meta-chip">Lang: ${fixedMeta.language}</span>
                 `;
-                
+
                 const servers = extractMovieServers(currentItem);
                 const titleText = `${currentItem.title || currentItem.name} (${fixedMeta.language})`;
                 playWithServers(servers, titleText, 0);
             }
-            
+
             langSelect.onchange = (e) => playSelectedLanguage(e.target.value);
             if (langKeys.length > 0) playSelectedLanguage(langKeys[0]);
         }
@@ -2391,7 +3129,7 @@
             }
 
             titleContainer.innerHTML = `
-                <span>${title}</span> 
+                <span>${title}</span>
                 ${buttonsHTML}
                 <button id="playerFavBtn" class="player-fav-btn" onclick="togglePlayerFavorite()"></button>
             `;
@@ -2407,9 +3145,7 @@
 
         function togglePlayerFavorite() {
             if (!currentPlayingItem) return;
-            const isSquare = currentPlayingItem.type === "tv-channel";
-            const displayTitle = isSquare ? currentPlayingItem.country : (currentPlayingItem.title || currentPlayingItem.name || "Untitled");
-            const idKey = isSquare ? "tv_" + currentPlayingItem.country : displayTitle.toLowerCase();
+            const idKey = getItemKey(currentPlayingItem);
             toggleFavorite(null, currentPlayingItem, idKey);
         }
 
@@ -2436,7 +3172,7 @@
         function loadVideo(url, title) {
             const iframe = document.getElementById('iframePlayer');
             const artContainer = document.getElementById('artPlayerContainer');
-            
+
             const videoTitleEl = document.getElementById('videoTitle');
             if (!videoTitleEl.querySelector('.server-buttons')) {
                 videoTitleEl.innerHTML = `
