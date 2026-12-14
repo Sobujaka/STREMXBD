@@ -1014,7 +1014,7 @@
         <div id="main-content"></div>
     </div>
 
-    <!-- LOGIN / SIGNUP (WITH GMAIL OTP) / FORGOT PASSWORD MODAL -->
+    <!-- LOGIN / SIGNUP (WITH GMAIL OTP) / FORGOT PASSWORD (WITH GMAIL OTP) MODAL -->
     <div id="auth-modal" onclick="closeAuthModal()">
         <div class="auth-box" onclick="event.stopPropagation()">
             <button class="auth-close-btn" onclick="closeAuthModal()" title="Close">✕</button>
@@ -1100,20 +1100,40 @@
                 </div>
             </form>
 
-            <!-- FORGOT PASSWORD FORM -->
-            <form id="forgotForm" style="display:none;" onsubmit="handleForgotPassword(event)">
+            <!-- FORGOT PASSWORD STEP 1: SEND OTP TO GMAIL -->
+            <form id="forgotForm" style="display:none;" onsubmit="handleSendForgotOTP(event)">
                 <div class="auth-title">Recover Password</div>
-                <div class="auth-subtitle">Apnar account-er Gmail din, password dekha jabe.</div>
+                <div class="auth-subtitle">Apnar account-er Gmail din; OTP pathano hobe, confirm korle password dekha jabe.</div>
 
                 <div class="auth-field">
                     <label>Gmail</label>
                     <input type="email" id="forgotGmail" class="auth-input" placeholder="example@gmail.com" required>
                 </div>
 
-                <button type="submit" id="forgotSubmitBtn" class="auth-submit-btn">Show Password</button>
+                <button type="submit" id="forgotSubmitBtn" class="auth-submit-btn">Send OTP to Gmail</button>
 
                 <div class="auth-link-row">
                     <button type="button" class="auth-text-btn" onclick="switchAuthTab('login')">← Back to Login</button>
+                </div>
+            </form>
+
+            <!-- FORGOT PASSWORD STEP 2: CONFIRM OTP & SHOW PASSWORD -->
+            <form id="forgotOtpForm" style="display:none;" onsubmit="handleConfirmForgotOTP(event)">
+                <div class="auth-title">Confirm OTP for Password</div>
+                <div class="otp-info-badge" id="forgotOtpTargetLabel">
+                    OTP pathano hoyeche...
+                </div>
+
+                <div class="auth-field">
+                    <label>Enter 6-Digit OTP Code</label>
+                    <input type="text" id="forgotOtpCodeInput" class="auth-input otp-code-input" maxlength="6" inputmode="numeric" pattern="[0-9]{6}" placeholder="------" required>
+                </div>
+
+                <button type="submit" id="confirmForgotOtpBtn" class="auth-submit-btn verify-green">Confirm OTP &amp; Show Password</button>
+
+                <div class="auth-link-row">
+                    <button type="button" class="auth-text-btn" onclick="backToForgotForm()">← Change Gmail</button>
+                    <button type="button" class="auth-text-btn" id="resendForgotOtpBtn" onclick="resendForgotOTP()">Resend OTP</button>
                 </div>
             </form>
 
@@ -1166,9 +1186,11 @@
 
         let pendingPlayerItem = null;
 
-        // Pending OTP State (Only saved to GitHub after OTP matches!)
+        // Pending OTP States
         let pendingSignupState = null; // { canonicalGmail, rawGmail, password, mobile, address, otpCode, expiresAt }
+        let pendingForgotState = null; // { canonicalGmail, rawGmail, recoveredPassword, otpCode, expiresAt }
         let resendCooldownTimer = null;
+        let forgotResendCooldownTimer = null;
 
         function getLoggedUser() {
             try {
@@ -1289,6 +1311,28 @@
             }, 1000);
         }
 
+        function startForgotResendCooldown(seconds = 45) {
+            const resendBtn = document.getElementById("resendForgotOtpBtn");
+            if (!resendBtn) return;
+            if (forgotResendCooldownTimer) clearInterval(forgotResendCooldownTimer);
+
+            let remaining = seconds;
+            resendBtn.disabled = true;
+            resendBtn.innerText = `Resend OTP (${remaining}s)`;
+
+            forgotResendCooldownTimer = setInterval(() => {
+                remaining--;
+                if (remaining <= 0) {
+                    clearInterval(forgotResendCooldownTimer);
+                    forgotResendCooldownTimer = null;
+                    resendBtn.disabled = false;
+                    resendBtn.innerText = "Resend OTP";
+                } else {
+                    resendBtn.innerText = `Resend OTP (${remaining}s)`;
+                }
+            }, 1000);
+        }
+
         function utf8ToBase64(str) {
             const bytes = new TextEncoder().encode(str);
             let binary = "";
@@ -1401,6 +1445,7 @@
             const signupForm = document.getElementById("signupForm");
             const otpVerifyForm = document.getElementById("otpVerifyForm");
             const forgotForm = document.getElementById("forgotForm");
+            const forgotOtpForm = document.getElementById("forgotOtpForm");
             const tabsRow = document.getElementById("authTabsRow");
             const tabLoginBtn = document.getElementById("tabLoginBtn");
             const tabSignupBtn = document.getElementById("tabSignupBtn");
@@ -1409,6 +1454,7 @@
             signupForm.style.display = "none";
             otpVerifyForm.style.display = "none";
             forgotForm.style.display = "none";
+            forgotOtpForm.style.display = "none";
 
             if (tab === "signup") {
                 tabsRow.style.display = "flex";
@@ -1421,6 +1467,9 @@
             } else if (tab === "forgot") {
                 tabsRow.style.display = "none";
                 forgotForm.style.display = "block";
+            } else if (tab === "forgot-otp") {
+                tabsRow.style.display = "none";
+                forgotOtpForm.style.display = "block";
             } else {
                 tabsRow.style.display = "flex";
                 tabSignupBtn.classList.remove("active");
@@ -1431,6 +1480,10 @@
 
         function backToSignupForm() {
             switchAuthTab("signup");
+        }
+
+        function backToForgotForm() {
+            switchAuthTab("forgot");
         }
 
         /* STEP 1: Check Duplicate Gmail -> Send OTP to Gmail */
@@ -1664,7 +1717,8 @@
             }
         }
 
-        async function handleForgotPassword(e) {
+        /* FORGOT PASSWORD STEP 1: Check Account -> Send 6-Digit OTP to Gmail */
+        async function handleSendForgotOTP(e) {
             e.preventDefault();
             clearAuthMessage();
 
@@ -1677,7 +1731,7 @@
             const canonicalGmail = normalizeCanonicalGmail(rawGmail);
             const btn = document.getElementById("forgotSubmitBtn");
             btn.disabled = true;
-            btn.innerText = "Searching...";
+            btn.innerText = "Checking & Sending OTP...";
 
             try {
                 const { users } = await fetchGitHubUsers();
@@ -1689,18 +1743,93 @@
 
                 if (!matchedUser) {
                     showAuthMessage("Ei Gmail-er kono account pawa jayni!", "error");
-                } else {
-                    showAuthMessage(
-                        `Account Found!<br><b>Gmail:</b> ${matchedUser["user-gmail"]}<br><b>Password:</b> <span style="color:#fbbf24; font-size:14px; font-weight:bold;">${matchedUser["user-password"]}</span>`,
-                        "success"
-                    );
+                    btn.disabled = false;
+                    btn.innerText = "Send OTP to Gmail";
+                    return;
                 }
+
+                const otpCode = generateSixDigitOTP();
+                await sendOtpEmailViaEmailJS(rawGmail, otpCode);
+
+                pendingForgotState = {
+                    canonicalGmail: canonicalGmail,
+                    rawGmail: rawGmail,
+                    recoveredPassword: String(matchedUser["user-password"] || ""),
+                    otpCode: otpCode,
+                    expiresAt: Date.now() + 5 * 60 * 1000
+                };
+
+                document.getElementById("forgotOtpTargetLabel").innerHTML =
+                    `Password dekhte apnar <b>${rawGmail}</b> thikanay 6-digit OTP pathano hoyeche (5 minute meyad).`;
+                document.getElementById("forgotOtpCodeInput").value = "";
+
+                switchAuthTab("forgot-otp");
+                showAuthMessage("OTP pathano hoyeche! Gmail check kore code-ti confirm korun.", "success");
+                startForgotResendCooldown(45);
+
             } catch (err) {
-                showAuthMessage("Error: " + err.message, "error");
+                showAuthMessage("OTP Pathano Jayni: " + (err?.text || err?.message || "Error"), "error");
             } finally {
                 btn.disabled = false;
-                btn.innerText = "Show Password";
+                btn.innerText = "Send OTP to Gmail";
             }
+        }
+
+        async function resendForgotOTP() {
+            if (!pendingForgotState) {
+                backToForgotForm();
+                return;
+            }
+            clearAuthMessage();
+            const resendBtn = document.getElementById("resendForgotOtpBtn");
+            resendBtn.disabled = true;
+            resendBtn.innerText = "Sending...";
+
+            try {
+                const newOtp = generateSixDigitOTP();
+                await sendOtpEmailViaEmailJS(pendingForgotState.rawGmail, newOtp);
+                pendingForgotState.otpCode = newOtp;
+                pendingForgotState.expiresAt = Date.now() + 5 * 60 * 1000;
+
+                showAuthMessage(`Notun OTP abar <b>${pendingForgotState.rawGmail}</b>-e pathano hoyeche!`, "success");
+                startForgotResendCooldown(45);
+            } catch (err) {
+                showAuthMessage("Resend Failed: " + (err?.text || err?.message || "Error"), "error");
+                resendBtn.disabled = false;
+                resendBtn.innerText = "Resend OTP";
+            }
+        }
+
+        /* FORGOT PASSWORD STEP 2: Confirm OTP -> Reveal Password */
+        function handleConfirmForgotOTP(e) {
+            e.preventDefault();
+            clearAuthMessage();
+
+            if (!pendingForgotState) {
+                showAuthMessage("Session expire hoye geche. Abar Forgot Password try korun.", "error");
+                backToForgotForm();
+                return;
+            }
+
+            if (Date.now() > pendingForgotState.expiresAt) {
+                showAuthMessage("OTP-er meyad shesh hoye geche! 'Resend OTP' click korun.", "error");
+                return;
+            }
+
+            const enteredOtp = document.getElementById("forgotOtpCodeInput").value.trim();
+            if (enteredOtp !== pendingForgotState.otpCode) {
+                showAuthMessage("Bhul OTP code! Gmail-e asha sothik 6-digit OTP din.", "error");
+                return;
+            }
+
+            const shownGmail = pendingForgotState.canonicalGmail;
+            const shownPassword = pendingForgotState.recoveredPassword;
+            pendingForgotState = null;
+
+            showAuthMessage(
+                `OTP Confirmed!<br><b>Gmail:</b> ${shownGmail}<br><b>Password:</b> <span style="color:#fbbf24; font-size:15px; font-weight:bold;">${shownPassword}</span>`,
+                "success"
+            );
         }
 
         function logoutUser() {
