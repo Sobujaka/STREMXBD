@@ -377567,16 +377567,6 @@
     "country": "japan",
     "language": "unkown",
     "episodes": {
-      "S2EP2": {
-        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Upright%20Citizens%20Brigade%20(1998-2000)/Season%202/UCB_SEASON%202%20disc%201.avi",
-        "server2": ",",
-        "server3": ","
-      },
-      "S2EP3": {
-        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Upright%20Citizens%20Brigade%20(1998-2000)/Season%202/UCB_SEASON%202%20disc%202.avi",
-        "server2": ",",
-        "server3": ","
-      },
       "S3EP1": {
         "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Upright%20Citizens%20Brigade%20(1998-2000)/Season%203/aaf-upright.citizens.brigade.s03e01.dvdrip.x264.mkv",
         "server2": ",",
