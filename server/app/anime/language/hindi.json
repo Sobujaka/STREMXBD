@@ -1,5 +1,19 @@
 [
   {
+    "name": "I Became A Legend After My 10 Year Long Last Stand",
+    "image": "https://i0.wp.com/hindiflix.cc/wp-content/uploads/2026/08/1788121436-3750-154308.jpg",
+    "category": "animation",
+    "country": "Japan",
+    "language": "Hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/I.Became.a.Legend.after.My.10.Year.Long.Last.Stand-S01/I_Became_a_Legend_after_My_10_Year_Long_Last_Stand-S01E01.720p.HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "Doraemon",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/321/803650.jpg",
     "category": "Anime",
