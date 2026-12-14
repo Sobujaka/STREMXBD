@@ -220482,35 +220482,6 @@
     }
   },
   {
-    "name": "Jonestown - Terror In The Jungle",
-    "image": "https://media.kitsu.app/anime/poster_images/4848/large.jpg",
-    "category": "Anime",
-    "country": "japan",
-    "language": "unkown",
-    "episodes": {
-      "S1EP1": {
-        "server1": "http://cdn2.discoveryftp.net/Documentry/Jonestown%20-%20Terror%20In%20The%20Jungle%20(2018)/Jonestown%20-%20Terror%20In%20The%20Jungle%20(2018)%20-%20S01E01%20-%20Making%20of%20a%20Madman%20(1080p%20AMZN%20WEB-DL%20x265%20Silence).mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP2": {
-        "server1": "http://cdn2.discoveryftp.net/Documentry/Jonestown%20-%20Terror%20In%20The%20Jungle%20(2018)/Jonestown%20-%20Terror%20In%20The%20Jungle%20(2018)%20-%20S01E02%20-%20On%20The%20Run%20(1080p%20AMZN%20WEB-DL%20x265%20Silence).mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP3": {
-        "server1": "http://cdn2.discoveryftp.net/Documentry/Jonestown%20-%20Terror%20In%20The%20Jungle%20(2018)/Jonestown%20-%20Terror%20In%20The%20Jungle%20(2018)%20-%20S01E03%20-%20Under%20Siege%20(1080p%20AMZN%20WEB-DL%20x265%20Silence).mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP4": {
-        "server1": "http://cdn2.discoveryftp.net/Documentry/Jonestown%20-%20Terror%20In%20The%20Jungle%20(2018)/Jonestown%20-%20Terror%20In%20The%20Jungle%20(2018)%20-%20S01E04%20-%20Death%20In%20The%20Promised%20Land%20(1080p%20AMZN%20WEB-DL%20x265%20Silence).mkv",
-        "server2": ",",
-        "server3": ","
-      }
-    }
-  },
-  {
     "name": "La Leyenda Blanca",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/558/1396190.jpg",
     "category": "Anime",
