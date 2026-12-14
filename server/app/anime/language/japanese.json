@@ -1465,11 +1465,11 @@
     }
   },
   {
-    "name": "Bem",
+    "name": "BEM",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/200/500824.jpg",
     "category": "ANIMATION",
     "country": "japan",
-    "language": "hindi",
+    "language": "Japanese",
     "episodes": {
       "S1EP1": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Bem/[Judas]%20Bem%20-%2001.mkv",
@@ -3096,7 +3096,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/200/500824.jpg",
     "category": "ANIMATION",
     "country": "japan",
-    "language": "hindi",
+    "language": "Japanese",
     "episodes": {
       "S1EP1": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/BEM%20(2019)/Season%201/[Judas]%20Bem%20-%2001.mkv",
