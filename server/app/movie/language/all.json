@@ -76197,7 +76197,9 @@
     "image": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282024%29/The%20Cut%20%282024%29%20720p%20%5BDual%20Audio%5D/a_AL_.jpg",
     "category": "",
     "country": "",
-    "Movie link": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282024%29/The%20Cut%20%282024%29%20720p%20%5BDual%20Audio%5D/The%20Cut%20%282024%29%20720p%20BluRay%20x264%20ESub%20%5BDual%20Audio%5D%5BHindi%202.0%2BEnglish%205.1%5D%20-MsMod.mkv"
+    "Movie link": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282024%29/The%20Cut%20%282024%29%20720p%20%5BDual%20Audio%5D/The%20Cut%20%282024%29%20720p%20BluRay%20x264%20ESub%20%5BDual%20Audio%5D%5BHindi%202.0%2BEnglish%205.1%5D%20-MsMod.mkv",
+    "name": "The Cut",
+    "language": "Hindi"
   },
   {
     "title": "The Deliverance",
@@ -94130,7 +94132,9 @@
     "image": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282024%29/The%20Cut%20%282024%29%20720p%20%5BDual%20Audio%5D/a_AL_.jpg",
     "category": "",
     "country": "",
-    "Movie link": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282024%29/The%20Cut%20%282024%29%20720p%20%5BDual%20Audio%5D/The%20Cut%20%282024%29%20720p%20BluRay%20x264%20ESub%20%5BDual%20Audio%5D%5BHindi%202.0%2BEnglish%205.1%5D%20-MsMod.mkv"
+    "Movie link": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282024%29/The%20Cut%20%282024%29%20720p%20%5BDual%20Audio%5D/The%20Cut%20%282024%29%20720p%20BluRay%20x264%20ESub%20%5BDual%20Audio%5D%5BHindi%202.0%2BEnglish%205.1%5D%20-MsMod.mkv",
+    "name": "The Cut",
+    "language": "Hindi"
   },
   {
     "title": "The Deliverance",
@@ -126784,11 +126788,12 @@
   },
   {
     "title": "The Cut",
-    "image": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282014%29/The%20Cut%20%282014%29%20720p/a014.jpg",
+    "image": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282024%29/The%20Cut%20%282024%29%20720p%20%5BDual%20Audio%5D/a_AL_.jpg",
     "category": "",
     "country": "",
-    "language": "",
-    "Movie link": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282014%29/The%20Cut%20%282014%29%20720p/The.Cut.2014.720p.BRRip.1.2GB.MkvCage.mkv"
+    "language": "Hindi",
+    "Movie link": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282014%29/The%20Cut%20%282014%29%20720p/The.Cut.2014.720p.BRRip.1.2GB.MkvCage.mkv",
+    "name": "The Cut"
   },
   {
     "title": "The Dark Horse",
