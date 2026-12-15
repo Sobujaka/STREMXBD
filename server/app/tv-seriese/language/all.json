@@ -413602,40 +413602,6 @@
     }
   },
   {
-    "name": "Mathagam",
-    "image": "https://static.tvmaze.com/uploads/images/original_untouched/582/1456246.jpg",
-    "category": "",
-    "country": "",
-    "language": "",
-    "episodes": {
-      "S1EP1": {
-        "server1": "http://cdn2.discoveryftp.net/South%20Indian%20Tv%20Series/Mathagam%20(2023)/Season%201/Mathagam.2023.Hindi.S01E01.Part.1.1080p.DSNP.WEB-DL.DDP5.1.H.265.HEVC.ESUB-[Hasan].Dual.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP2": {
-        "server1": "http://cdn2.discoveryftp.net/South%20Indian%20Tv%20Series/Mathagam%20(2023)/Season%201/Mathagam.2023.Hindi.S01E02.Part.1.1080p.DSNP.WEB-DL.DDP5.1.H.265.HEVC.ESUB-[Hasan].Dual.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP3": {
-        "server1": "http://cdn2.discoveryftp.net/South%20Indian%20Tv%20Series/Mathagam%20(2023)/Season%201/Mathagam.2023.Hindi.S01E03.Part.1.1080p.DSNP.WEB-DL.DDP5.1.H.265.HEVC.ESUB-[Hasan].Dual.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP4": {
-        "server1": "http://cdn2.discoveryftp.net/South%20Indian%20Tv%20Series/Mathagam%20(2023)/Season%201/Mathagam.2023.Hindi.S01E04.Part.1.1080p.DSNP.WEB-DL.DDP5.1.H.265.HEVC.ESUB-[Hasan].Dual.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP5": {
-        "server1": "http://cdn2.discoveryftp.net/South%20Indian%20Tv%20Series/Mathagam%20(2023)/Season%201/Mathagam.2023.Hindi.S01E05.Part.1.1080p.DSNP.WEB-DL.DDP5.1.H.265.HEVC.ESUB-[Hasan].Dual.mkv",
-        "server2": ",",
-        "server3": ","
-      }
-    }
-  },
-  {
     "name": "Guns & Gulaabs",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/471/1178000.jpg",
     "category": "",
