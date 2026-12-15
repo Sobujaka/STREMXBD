@@ -1,5 +1,18 @@
 [
   {
+    "name": "Dragon Ball Super Beerus",
+    "image": "https://i0.wp.com/hindiflix.cc/wp-content/uploads/2026/12/dr.webp",
+    "country": "Japan",
+    "language": "Hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Dragon.Ball.Super.Beerus.S01/Dragon.Ball.Super.Beerus.S01E01.720p.WEB-DL.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "I Became A Legend After My 10 Year Long Last Stand",
     "image": "https://i0.wp.com/hindiflix.cc/wp-content/uploads/2026/08/1788121436-3750-154308.jpg",
     "category": "animation",
