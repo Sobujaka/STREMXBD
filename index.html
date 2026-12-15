@@ -21,17 +21,23 @@
             background-color: #0b1120;
             color: #ffffff;
             padding: 20px;
+            min-height: 100vh;
         }
 
         #home-view { display: block; }
 
+        /* ================= NAVBAR (EXACT SCREENSHOT STYLE) ================= */
         .navbar {
             display: flex;
             flex-direction: column;
-            gap: 15px;
-            padding: 10px 0;
-            margin-bottom: 25px;
+            gap: 14px;
+            padding: 6px 4px 18px 4px;
+            margin-bottom: 18px;
             position: relative;
+            z-index: 2000;
+            background: transparent;
+            border: none;
+            box-shadow: none;
         }
 
         .nav-top-row {
@@ -40,169 +46,139 @@
             justify-content: space-between;
             width: 100%;
             gap: 15px;
-            flex-wrap: nowrap;
+            position: relative;
+            z-index: 2005;
         }
 
         .brand-title {
-            color: #3b82f6;
-            font-size: 26px;
-            font-weight: 800;
-            letter-spacing: 1px;
+            background: linear-gradient(90deg, #3b82f6 0%, #2dd4bf 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 25px;
+            font-weight: 900;
+            letter-spacing: 0.8px;
             cursor: pointer;
-            text-shadow: 0 2px 10px rgba(59, 130, 246, 0.3);
             text-transform: uppercase;
             flex-shrink: 0;
         }
 
-        .download-cards-container {
+        .nav-right-actions {
             display: flex;
             align-items: center;
-            gap: 10px;
-            margin-left: auto;
+            gap: 12px;
         }
 
-        .download-card {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            background: #111827;
-            border: 1px solid #1f2937;
-            padding: 6px 12px;
-            border-radius: 8px;
-            text-decoration: none;
-            color: #ffffff;
-            transition: all 0.3s ease;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
-        }
-
-        .download-card:hover {
-            border-color: #3b82f6;
-            transform: translateY(-2px);
-            background: #162032;
-            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.25);
-        }
-
-        .download-card svg {
-            width: 20px;
-            height: 20px;
-            flex-shrink: 0;
-        }
-
-        .download-info {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .download-info .app-title {
-            font-size: 11px;
-            font-weight: 700;
-            color: #3b82f6;
-            line-height: 1.2;
-        }
-
-        .download-info .app-sub {
-            font-size: 9px;
-            color: #94a3b8;
-            font-weight: 500;
-        }
-
+        /* ================= SEARCH BAR DIRECTLY UNDER BRAND TITLE ================= */
         .search-section-wrapper {
             display: flex;
-            flex-direction: column;
-            gap: 12px;
+            justify-content: flex-start;
             width: 100%;
+            margin-top: -8px;
         }
 
         .search-container {
             position: relative;
             width: 100%;
+            max-width: 340px;
         }
 
         .search-icon {
             position: absolute;
-            left: 16px;
+            right: 16px;
+            left: auto;
             top: 50%;
             transform: translateY(-50%);
-            width: 18px;
-            height: 18px;
-            fill: #64748b;
+            width: 16px;
+            height: 16px;
+            fill: #94a3b8;
             pointer-events: none;
             transition: fill 0.3s ease;
         }
 
         .search-box {
             width: 100%;
-            background: #111827;
-            border: 1.5px solid #1f2937;
-            padding: 12px 18px 12px 48px;
-            border-radius: 30px;
+            background: #0d1323;
+            border: 1px solid #263248;
+            padding: 10px 42px 10px 16px;
+            border-radius: 6px;
             color: #ffffff;
-            font-size: 15px;
+            font-size: 13px;
             outline: none;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            transition: all 0.25s ease;
         }
 
         .search-box::placeholder {
             color: #64748b;
-            font-size: 14px;
+            font-size: 12.5px;
         }
 
         .search-box:focus {
             border-color: #3b82f6;
-            background: #162032;
-            box-shadow: 0 0 20px rgba(59, 130, 246, 0.25);
+            background: #11192e;
+            box-shadow: 0 0 14px rgba(59, 130, 246, 0.25);
         }
 
         .search-box:focus + .search-icon {
             fill: #3b82f6;
         }
 
+        /* ================= NAV TABS & FILTERS ================= */
         .nav-links-row {
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 8px;
             flex-wrap: wrap;
-            margin-top: 5px;
         }
 
         .nav-link {
-            background: none;
-            border: none;
+            background: #111827;
+            border: 1px solid #1f2937;
             color: #94a3b8;
-            font-size: 15px;
+            font-size: 12.5px;
             font-weight: 500;
             cursor: pointer;
-            padding: 6px 12px;
+            padding: 6px 13px;
             border-radius: 6px;
-            transition: all 0.2s;
+            transition: all 0.2s ease;
         }
 
-        .nav-link:hover { color: #ffffff; }
+        .nav-link:hover {
+            color: #ffffff;
+            background: #1e293b;
+        }
 
         .nav-link.active {
-            color: #3b82f6;
+            color: #ffffff;
             font-weight: 600;
-            background: rgba(59, 130, 246, 0.1);
+            background: #3b82f6;
+            border-color: #3b82f6;
+            box-shadow: 0 2px 10px rgba(59, 130, 246, 0.35);
         }
 
         .select-link {
-            background: #111827;
-            border: 1px solid #1f2937;
-            color: #3b82f6;
-            font-size: 13px;
-            font-weight: 600;
+            background: #0d1323;
+            border: 1px solid #263248;
+            color: #cbd5e1;
+            font-size: 12.5px;
+            font-weight: 500;
             padding: 6px 12px;
-            border-radius: 8px;
+            border-radius: 6px;
             cursor: pointer;
             outline: none;
+            min-width: 110px;
+            transition: border-color 0.2s;
+        }
+
+        .select-link:hover, .select-link:focus {
+            border-color: #3b82f6;
         }
 
         .select-link option { background-color: #0f172a; color: #ffffff; }
 
+        /* ================= PROFILE & DROPDOWN (FIXED ABOVE CARDS!) ================= */
         .profile-container {
             position: relative;
-            z-index: 1000;
+            z-index: 3000;
             flex-shrink: 0;
         }
 
@@ -210,35 +186,48 @@
             width: 38px;
             height: 38px;
             border-radius: 50%;
-            background-color: #1f2937;
+            background: #0f172a;
             border: 2px solid #3b82f6;
             cursor: pointer;
             display: flex;
             align-items: center;
             justify-content: center;
             overflow: hidden;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .profile-icon:hover {
+            transform: scale(1.06);
+            box-shadow: 0 0 14px rgba(59, 130, 246, 0.5);
         }
 
         .user-dropdown {
             position: absolute;
             top: 48px;
             right: 0;
-            background-color: #161e2e;
-            border: 1px solid #1f2937;
-            border-radius: 10px;
-            width: 240px;
+            background: #131c31;
+            border: 1.5px solid #3b82f6;
+            border-radius: 12px;
+            width: 265px;
             display: none;
             flex-direction: column;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.65);
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.85);
             overflow: hidden;
+            z-index: 9999;
+            animation: dropdownFade 0.18s ease-out;
+        }
+
+        @keyframes dropdownFade {
+            from { opacity: 0; transform: translateY(-6px); }
+            to { opacity: 1; transform: translateY(0); }
         }
 
         .user-dropdown.show { display: flex; }
 
         .dropdown-user-header {
-            padding: 12px 14px;
+            padding: 12px 15px;
             background: #0f172a;
-            border-bottom: 1px solid #1f2937;
+            border-bottom: 1px solid #1e293b;
             font-size: 12px;
             color: #94a3b8;
             word-break: break-all;
@@ -252,16 +241,112 @@
         }
 
         .dropdown-item {
-            padding: 12px 16px;
-            font-size: 14px;
-            color: #fff;
+            padding: 11px 15px;
+            font-size: 13.5px;
+            color: #f1f5f9;
             cursor: pointer;
-            border-bottom: 1px solid #1f2937;
-            transition: background 0.2s;
+            border-bottom: 1px solid #1e293b;
+            transition: background 0.2s, padding-left 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
         }
 
         .dropdown-item:last-child { border-bottom: none; }
-        .dropdown-item:hover { background-color: #1f2937; }
+        .dropdown-item:hover {
+            background-color: #1e293b;
+            padding-left: 19px;
+        }
+
+        /* App Download Section inside Profile Menu (Directly Above Logout) */
+        .dropdown-apps-section {
+            padding: 10px 12px;
+            background: #0b1120;
+            border-bottom: 1px solid #1e293b;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+
+        .dropdown-apps-label {
+            font-size: 10.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            color: #64748b;
+            padding-left: 2px;
+        }
+
+        .dropdown-app-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 10px;
+            border-radius: 8px;
+            background: #162036;
+            border: 1px solid #23304d;
+            text-decoration: none;
+            color: #f8fafc;
+            transition: all 0.2s ease;
+        }
+
+        .dropdown-app-link:hover {
+            background: #1d2b47;
+            border-color: #3b82f6;
+            transform: translateX(3px);
+        }
+
+        .dropdown-app-left {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+        }
+
+        .dropdown-app-left svg {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+        }
+
+        .dropdown-app-name {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #f1f5f9;
+            display: block;
+            line-height: 1.2;
+        }
+
+        .dropdown-app-sub {
+            font-size: 10px;
+            color: #94a3b8;
+            display: block;
+        }
+
+        .dropdown-app-badge {
+            font-size: 10px;
+            font-weight: 800;
+            padding: 3px 7px;
+            border-radius: 5px;
+            letter-spacing: 0.4px;
+        }
+
+        .badge-apk-green {
+            background: rgba(16, 185, 129, 0.16);
+            color: #34d399;
+            border: 1px solid rgba(16, 185, 129, 0.35);
+        }
+
+        .badge-apk-blue {
+            background: rgba(59, 130, 246, 0.16);
+            color: #60a5fa;
+            border: 1px solid rgba(59, 130, 246, 0.35);
+        }
+
+        .badge-exe-amber {
+            background: rgba(251, 191, 36, 0.16);
+            color: #fbbf24;
+            border: 1px solid rgba(251, 191, 36, 0.35);
+        }
 
         /* ================= AUTH MODAL ================= */
         #auth-modal {
@@ -478,28 +563,37 @@
             color: #6ee7b7;
         }
 
+        /* ================= MEDIA CARDS GRID (EXACT SCREENSHOT CARDS) ================= */
+        #main-content {
+            position: relative;
+            z-index: 1;
+        }
+
         .media-grid {
             display: grid;
             grid-template-columns: repeat(8, minmax(0, 1fr));
             gap: 10px;
             margin-bottom: 30px;
+            position: relative;
+            z-index: 1;
         }
 
         .card {
-            background-color: #161e2e;
-            border-radius: 6px;
+            background: #131b2e;
+            border-radius: 8px;
             overflow: hidden;
             position: relative;
+            z-index: 1;
             cursor: pointer;
-            border: 1.5px solid #10b981;
-            transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+            border: 1px solid #1e293b;
+            transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
             contain: content;
         }
 
         .card:hover {
-            transform: translateY(-5px);
-            border-color: #059669;
-            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+            transform: translateY(-4px);
+            border-color: #3b82f6;
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
         }
 
         .card-image-wrapper {
@@ -507,6 +601,7 @@
             width: 100%;
             aspect-ratio: 2 / 3;
             background-color: #0f172a;
+            overflow: hidden;
         }
 
         .card-image-wrapper.square-box { aspect-ratio: 1 / 1; }
@@ -514,18 +609,59 @@
         .card-lang-badge {
             position: absolute;
             top: 6px;
-            left: 6px;
-            background: rgba(59, 130, 246, 0.9);
+            right: 6px;
+            left: auto;
+            background: #3b82f6;
             color: #ffffff;
-            font-size: 10px;
-            font-weight: 700;
-            padding: 3px 7px;
+            font-size: 9px;
+            font-weight: 800;
+            padding: 2px 6px;
             border-radius: 4px;
-            z-index: 9;
+            z-index: 5;
             text-transform: uppercase;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.4);
-            backdrop-filter: blur(4px);
+            letter-spacing: 0.3px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
             pointer-events: none;
+        }
+
+        @keyframes cardShimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+
+        @keyframes cardImageReveal {
+            0% {
+                opacity: 0;
+                transform: scale(1.08) translateY(6px);
+                filter: blur(6px);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+                filter: blur(0);
+            }
+        }
+
+        .card-image-wrapper::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                110deg,
+                rgba(15, 23, 42, 0.9) 25%,
+                rgba(59, 130, 246, 0.16) 50%,
+                rgba(15, 23, 42, 0.9) 75%
+            );
+            background-size: 200% 100%;
+            animation: cardShimmer 1.4s infinite linear;
+            z-index: 2;
+            opacity: 1;
+            transition: opacity 0.35s ease;
+            pointer-events: none;
+        }
+
+        .card-image-wrapper.loaded::before {
+            opacity: 0;
         }
 
         .card img {
@@ -533,25 +669,42 @@
             height: 100%;
             object-fit: cover;
             display: block;
+            opacity: 0;
+            transform: scale(1.08) translateY(6px);
+            filter: blur(6px);
+            transition: transform 0.32s ease, opacity 0.4s ease, filter 0.4s ease;
             content-visibility: auto;
+            position: relative;
+            z-index: 3;
+        }
+
+        .card img.img-loaded {
+            opacity: 1;
+            transform: scale(1) translateY(0);
+            filter: blur(0);
+            animation: cardImageReveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        .card:hover img.img-loaded {
+            transform: scale(1.05);
         }
 
         .card-action-btn {
             position: absolute;
             top: 6px;
-            right: 6px;
+            left: 6px;
+            right: auto;
             background: rgba(15, 23, 42, 0.88);
-            border: 1px solid rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.15);
             border-radius: 50%;
-            width: 28px;
-            height: 28px;
+            width: 26px;
+            height: 26px;
             display: flex;
             align-items: center;
             justify-content: center;
             cursor: pointer;
-            z-index: 10;
+            z-index: 6;
             transition: transform 0.2s, background 0.2s;
-            backdrop-filter: blur(4px);
         }
 
         .card-action-btn:hover {
@@ -560,8 +713,8 @@
         }
 
         .card-action-btn svg {
-            width: 16px;
-            height: 16px;
+            width: 14px;
+            height: 14px;
         }
 
         .player-fav-btn {
@@ -588,62 +741,82 @@
             height: 18px;
         }
 
-        .card-info { padding: 6px 8px; }
+        .card-info {
+            padding: 7px 8px;
+            background: #131b2e;
+        }
 
         .card-title {
             font-size: 11px;
             font-weight: 600;
-            color: #f8fafc;
+            color: #e2e8f0;
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
             text-transform: capitalize;
         }
 
+        /* ================= PLAYER VIEW ================= */
         #player-view {
             display: none;
             position: fixed;
-            top: 0;
-            left: 0;
+            inset: 0;
             width: 100%;
             height: 100%;
-            background-color: #0b1120;
+            background-color: #000000;
             z-index: 9999;
-            padding: 20px;
+            padding: 0;
+            margin: 0;
             overflow-y: auto;
         }
 
         .player-container {
             display: flex;
-            gap: 20px;
-            max-width: 1600px;
-            margin: 0 auto;
-            background: #0f172a;
-            padding: 20px;
-            border-radius: 12px;
-            border: 1px solid #1f2937;
+            gap: 0;
+            width: 100%;
+            max-width: none;
+            min-height: 100vh;
+            margin: 0;
+            background: #0b1120;
+            padding: 0;
+            border-radius: 0;
+            border: none;
+            box-shadow: none;
         }
 
         .player-main {
             flex: 1;
             display: flex;
             flex-direction: column;
-            gap: 12px;
+            justify-content: space-between;
+            gap: 0;
             min-width: 0;
+            background: #000000;
         }
 
         .player-title {
-            font-size: 20px;
+            font-size: 18px;
             font-weight: 600;
             color: #3b82f6;
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
-            padding-bottom: 2px;
+            padding: 10px 14px;
+            margin: 0;
+            background: #0f172a;
+            border-bottom: 1px solid #1e293b;
             display: flex;
             align-items: center;
             flex-wrap: wrap;
             gap: 10px;
+        }
+
+        .player-title-text {
+            display: inline-block;
+            max-width: 100%;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
         }
 
         .server-buttons {
@@ -672,15 +845,17 @@
 
         .video-wrapper {
             width: 100%;
-            aspect-ratio: 16 / 9;
+            flex: 1;
+            min-height: calc(100vh - 52px);
+            aspect-ratio: auto;
             background-color: #000;
-            border-radius: 8px;
+            border-radius: 0;
             overflow: hidden;
             position: relative;
             display: flex;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+            box-shadow: none;
         }
 
         .drive-icon-blocker {
@@ -701,29 +876,35 @@
         }
 
         .player-sidebar-wrapper {
-            width: 300px;
+            width: 310px;
             flex-shrink: 0;
             display: flex;
             flex-direction: column;
             gap: 12px;
+            padding: 12px;
+            background: #0f172a;
+            border-left: 1px solid #1e293b;
         }
 
         .back-btn {
-            background: #ef4444;
+            background: linear-gradient(135deg, #ef4444, #dc2626);
             color: #fff;
             border: none;
             padding: 10px 18px;
-            border-radius: 6px;
+            border-radius: 8px;
             cursor: pointer;
             font-weight: bold;
             font-size: 14px;
             width: 100%;
             text-align: center;
             align-self: flex-end;
-            transition: background 0.2s;
+            transition: transform 0.15s, box-shadow 0.2s;
         }
 
-        .back-btn:hover { background: #dc2626; }
+        .back-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(239, 68, 68, 0.35);
+        }
 
         .player-sidebar {
             display: flex;
@@ -731,9 +912,9 @@
             gap: 15px;
             background: #161e2e;
             padding: 15px;
-            border-radius: 8px;
+            border-radius: 10px;
             border: 1px solid #1f2937;
-            max-height: 78vh;
+            max-height: calc(100vh - 80px);
             overflow-y: auto;
         }
 
@@ -920,30 +1101,16 @@
 
         @media (max-width: 600px) {
             body { padding: 10px; }
-            .media-grid { grid-template-columns: repeat(3, 1fr); }
-            #player-view { padding: 0; background-color: #0f172a; }
-            .player-container { border-radius: 0; border: none; padding: 10px; gap: 12px; }
-            .player-title { font-size: 15px; }
-            .video-wrapper { border-radius: 6px; box-shadow: none; }
+            .navbar { padding: 12px 14px; border-radius: 12px; }
+            .media-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+            #player-view { padding: 0; background-color: #000000; }
+            .player-container { border-radius: 0; border: none; padding: 0; gap: 0; }
+            .player-title { font-size: 15px; padding: 8px 10px; }
+            .video-wrapper { min-height: 56vw; border-radius: 0; box-shadow: none; }
+            .player-sidebar-wrapper { border-left: none; border-top: 1px solid #1e293b; }
             .player-sidebar { max-height: none; padding: 10px; }
             .episodes-grid { grid-template-columns: repeat(4, 1fr); }
-            .brand-title { font-size: 22px; }
-
-            .nav-top-row {
-                flex-wrap: wrap;
-            }
-            .download-cards-container {
-                width: 100%;
-                justify-content: space-between;
-                margin-left: 0;
-            }
-            .download-card {
-                flex: 1;
-                justify-content: center;
-                padding: 6px 4px;
-            }
-            .download-info .app-title { font-size: 10px; }
-            .download-info .app-sub { font-size: 8px; }
+            .brand-title { font-size: 20px; }
         }
     </style>
 </head>
@@ -954,43 +1121,19 @@
             <div class="nav-top-row">
                 <span class="brand-title" onclick="filterTab('All', document.querySelector('[data-tab=All]'))">WEB-XBD STREAM</span>
 
-                <div class="profile-container">
-                    <div class="profile-icon" id="profileIcon" onclick="toggleDropdown(event)" title="User Profile">
-                        <svg style="width:24px; height:24px; fill:#94a3b8" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+                <div class="nav-right-actions">
+                    <div class="profile-container">
+                        <div class="profile-icon" id="profileIcon" onclick="toggleDropdown(event)" title="User Profile & App Downloads">
+                            <svg style="width:24px; height:24px; fill:#cbd5e1" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+                        </div>
+                        <div class="user-dropdown" id="userDropdown" onclick="event.stopPropagation()"></div>
                     </div>
-                    <div class="user-dropdown" id="userDropdown" onclick="event.stopPropagation()"></div>
                 </div>
-            </div>
-
-            <div class="download-cards-container" style="width: 100%; margin-left: 0;">
-                <a href="https://your-domain.com/downloads/stremxbd-tv.apk" class="download-card" title="Download Android TV App" style="flex: 1; justify-content: center;">
-                    <svg viewBox="0 0 24 24" fill="#3b82f6"><path d="M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 1.99-.9 1.99-2L23 5c0-1.1-.9-2-2-2zm0 14H3V5h18v12z"/></svg>
-                    <div class="download-info">
-                        <span class="app-title">TV App</span>
-                        <span class="app-sub">Download APK</span>
-                    </div>
-                </a>
-
-                <a href="https://your-domain.com/downloads/stremxbd-mobile.apk" class="download-card" title="Download Android Mobile App" style="flex: 1; justify-content: center;">
-                    <svg viewBox="0 0 24 24" fill="#10b981"><path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></svg>
-                    <div class="download-info">
-                        <span class="app-title">Mobile App</span>
-                        <span class="app-sub">Download APK</span>
-                    </div>
-                </a>
-
-                <a href="https://your-domain.com/downloads/stremxbd-pc.exe" class="download-card" title="Download PC App" style="flex: 1; justify-content: center;">
-                    <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-13.051-1.801"/></svg>
-                    <div class="download-info">
-                        <span class="app-title">PC App</span>
-                        <span class="app-sub">Download EXE</span>
-                    </div>
-                </a>
             </div>
 
             <div class="search-section-wrapper">
                 <div class="search-container">
-                    <input type="text" id="searchInput" class="search-box" placeholder="Search movies, series, channels..." oninput="applyFilters()">
+                    <input type="text" id="searchInput" class="search-box" placeholder="Search movies, series, anime, channels..." oninput="applyFilters()">
                     <svg class="search-icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
                 </div>
             </div>
@@ -1186,9 +1329,8 @@
 
         let pendingPlayerItem = null;
 
-        // Pending OTP States
-        let pendingSignupState = null; // { canonicalGmail, rawGmail, password, mobile, address, otpCode, expiresAt }
-        let pendingForgotState = null; // { canonicalGmail, rawGmail, recoveredPassword, otpCode, expiresAt }
+        let pendingSignupState = null;
+        let pendingForgotState = null;
         let resendCooldownTimer = null;
         let forgotResendCooldownTimer = null;
 
@@ -1210,11 +1352,6 @@
             renderProfileDropdown();
         }
 
-        /* ================= STRICT GMAIL NORMALIZER =================
-           Blocks dot tricks (a.b@gmail.com == ab@gmail.com),
-           plus aliases (ab+1@gmail.com == ab@gmail.com),
-           and @googlemail.com == @gmail.com
-        */
         function normalizeCanonicalGmail(emailInput) {
             const raw = String(emailInput || "").trim().toLowerCase();
             const parts = raw.split("@");
@@ -1486,7 +1623,6 @@
             switchAuthTab("forgot");
         }
 
-        /* STEP 1: Check Duplicate Gmail -> Send OTP to Gmail */
         async function handleSendSignupOTP(e) {
             e.preventDefault();
             clearAuthMessage();
@@ -1512,7 +1648,6 @@
             btn.innerText = "Checking & Sending OTP...";
 
             try {
-                // 1. Check if this Gmail (or dot/plus variant) already exists
                 const { users } = await fetchGitHubUsers();
                 const alreadyExists = users.some(u => {
                     const existingCanonical = normalizeCanonicalGmail(u["user-gmail"] || "");
@@ -1529,11 +1664,9 @@
                     return;
                 }
 
-                // 2. Generate 6-digit OTP & send to the exact Gmail entered
                 const otpCode = generateSixDigitOTP();
                 await sendOtpEmailViaEmailJS(rawGmail, otpCode);
 
-                // Store temporarily in memory (NOT saved to GitHub yet!)
                 pendingSignupState = {
                     canonicalGmail: canonicalNewGmail,
                     rawGmail: rawGmail,
@@ -1541,7 +1674,7 @@
                     mobile: mobile,
                     address: address,
                     otpCode: otpCode,
-                    expiresAt: Date.now() + 5 * 60 * 1000 // 5 minutes validity
+                    expiresAt: Date.now() + 5 * 60 * 1000
                 };
 
                 document.getElementById("otpTargetLabel").innerHTML =
@@ -1585,7 +1718,6 @@
             }
         }
 
-        /* STEP 2: Verify OTP -> Only if valid, save user to GitHub */
         async function handleVerifyOtpAndSave(e) {
             e.preventDefault();
             clearAuthMessage();
@@ -1612,7 +1744,6 @@
             verifyBtn.innerText = "Verified! Saving to GitHub...";
 
             try {
-                // Re-fetch latest user-data.json right before writing to avoid race conditions
                 const { users, sha } = await fetchGitHubUsers();
 
                 const alreadyExists = users.some(u => {
@@ -1717,7 +1848,6 @@
             }
         }
 
-        /* FORGOT PASSWORD STEP 1: Check Account -> Send 6-Digit OTP to Gmail */
         async function handleSendForgotOTP(e) {
             e.preventDefault();
             clearAuthMessage();
@@ -1800,7 +1930,6 @@
             }
         }
 
-        /* FORGOT PASSWORD STEP 2: Confirm OTP -> Reveal Password */
         function handleConfirmForgotOTP(e) {
             e.preventDefault();
             clearAuthMessage();
@@ -1840,12 +1969,55 @@
             }
         }
 
+        /* ================= PROFILE DROPDOWN WITH APP DOWNLOADS ABOVE LOGOUT ================= */
+        function getAppDownloadsHTML() {
+            return `
+                <div class="dropdown-apps-section">
+                    <div class="dropdown-apps-label">Download Official Apps</div>
+
+                    <a href="https://your-domain.com/downloads/stremxbd-mobile.apk" class="dropdown-app-link" title="Download Mobile APK">
+                        <div class="dropdown-app-left">
+                            <svg viewBox="0 0 24 24" fill="#10b981"><path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></svg>
+                            <div>
+                                <span class="dropdown-app-name">Mobile App</span>
+                                <span class="dropdown-app-sub">Android Phone</span>
+                            </div>
+                        </div>
+                        <span class="dropdown-app-badge badge-apk-green">APK</span>
+                    </a>
+
+                    <a href="https://your-domain.com/downloads/stremxbd-tv.apk" class="dropdown-app-link" title="Download Android TV APK">
+                        <div class="dropdown-app-left">
+                            <svg viewBox="0 0 24 24" fill="#3b82f6"><path d="M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 1.99-.9 1.99-2L23 5c0-1.1-.9-2-2-2zm0 14H3V5h18v12z"/></svg>
+                            <div>
+                                <span class="dropdown-app-name">Android TV App</span>
+                                <span class="dropdown-app-sub">Smart TV & Box</span>
+                            </div>
+                        </div>
+                        <span class="dropdown-app-badge badge-apk-blue">APK</span>
+                    </a>
+
+                    <a href="https://your-domain.com/downloads/stremxbd-pc.exe" class="dropdown-app-link" title="Download Windows PC EXE">
+                        <div class="dropdown-app-left">
+                            <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-13.051-1.801"/></svg>
+                            <div>
+                                <span class="dropdown-app-name">Windows PC App</span>
+                                <span class="dropdown-app-sub">Desktop Software</span>
+                            </div>
+                        </div>
+                        <span class="dropdown-app-badge badge-exe-amber">EXE</span>
+                    </a>
+                </div>
+            `;
+        }
+
         function renderProfileDropdown() {
             const dropdown = document.getElementById("userDropdown");
             const profileIcon = document.getElementById("profileIcon");
             if (!dropdown) return;
 
             const user = getLoggedUser();
+            const appsBlock = getAppDownloadsHTML();
 
             if (user) {
                 if (profileIcon) profileIcon.style.borderColor = "#10b981";
@@ -1854,16 +2026,18 @@
                         <b>Logged In ✓</b>
                         <span>${user["user-gmail"]}</span>
                     </div>
-                    <div class="dropdown-item" onclick="showFavorites()" style="color: #ef4444; font-weight: bold;">❤️ Favorites</div>
-                    <div class="dropdown-item" onclick="showHistory()" style="color: #38bdf8; font-weight: bold;">🕒 History</div>
-                    <div class="dropdown-item" onclick="logoutUser()" style="color: #fbbf24; font-weight: bold;">🚪 Logout</div>
+                    <div class="dropdown-item" onclick="showFavorites()" style="color: #f87171; font-weight: 600;">❤️ Favorites</div>
+                    <div class="dropdown-item" onclick="showHistory()" style="color: #38bdf8; font-weight: 600;">🕒 Watch History</div>
+                    ${appsBlock}
+                    <div class="dropdown-item" onclick="logoutUser()" style="color: #fbbf24; font-weight: 700;">🚪 Logout</div>
                 `;
             } else {
                 if (profileIcon) profileIcon.style.borderColor = "#3b82f6";
                 dropdown.innerHTML = `
-                    <div class="dropdown-item" onclick="openAuthModal('login')" style="color: #3b82f6; font-weight: bold;">🔐 Login / Sign Up</div>
-                    <div class="dropdown-item" onclick="showFavorites()" style="color: #ef4444; font-weight: bold;">❤️ Favorites</div>
-                    <div class="dropdown-item" onclick="showHistory()" style="color: #38bdf8; font-weight: bold;">🕒 History</div>
+                    <div class="dropdown-item" onclick="openAuthModal('login')" style="color: #60a5fa; font-weight: 700;">🔐 Login / Sign Up</div>
+                    <div class="dropdown-item" onclick="showFavorites()" style="color: #f87171; font-weight: 600;">❤️ Favorites</div>
+                    <div class="dropdown-item" onclick="showHistory()" style="color: #38bdf8; font-weight: 600;">🕒 Watch History</div>
+                    ${appsBlock}
                 `;
             }
         }
@@ -1873,9 +2047,10 @@
         let currentPlayingItem = null;
 
         let currentPage = 1;
-        const itemsPerPage = 32;
+        const itemsPerPage = 16;
+        let isAppendingChunk = false;
         let currentRenderItems = [];
-        let listMode = 'normal'; // 'normal' | 'favorites' | 'history'
+        let listMode = 'normal';
 
         let currentPlaylistEpisodes = [];
         let currentEpisodeIndex = 0;
@@ -2445,7 +2620,41 @@
                         loadedData[cat] = [];
                     }
                     if (Array.isArray(result.value.data)) {
-                        loadedData[cat].push(...result.value.data);
+                        result.value.data.forEach(entry => {
+                            if (entry && Array.isArray(entry.countries)) {
+                                entry.countries.forEach(cObj => {
+                                    const cName = cObj.country || cObj.name || cObj.title;
+                                    loadedData[cat].push({
+                                        ...cObj,
+                                        type: 'tv-channel',
+                                        country: cName,
+                                        sourceCategory: cat
+                                    });
+                                });
+                            } else if (entry && Array.isArray(entry.data)) {
+                                entry.data.forEach(cObj => {
+                                    const cName = cObj.country || cObj.name || cObj.title;
+                                    loadedData[cat].push({
+                                        ...cObj,
+                                        type: 'tv-channel',
+                                        country: cName,
+                                        sourceCategory: cat
+                                    });
+                                });
+                            } else {
+                                loadedData[cat].push(entry);
+                            }
+                        });
+                    } else if (result.value.data && Array.isArray(result.value.data.countries)) {
+                        result.value.data.countries.forEach(cObj => {
+                            const cName = cObj.country || cObj.name || cObj.title;
+                            loadedData[cat].push({
+                                ...cObj,
+                                type: 'tv-channel',
+                                country: cName,
+                                sourceCategory: cat
+                            });
+                        });
                     } else {
                         const single = result.value.data;
                         if (single && typeof single === 'object') {
@@ -2686,6 +2895,8 @@
         }
 
         function setupInfiniteScroll(items, mode = 'normal') {
+            if (cardImageObserver) cardImageObserver.disconnect();
+            isAppendingChunk = false;
             currentPage = 1;
             currentRenderItems = items;
             listMode = mode;
@@ -2709,19 +2920,34 @@
             renderNextChunk();
         }
 
+        const cardImageObserver = ('IntersectionObserver' in window)
+            ? new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) return;
+                    const img = entry.target;
+                    const realSrc = img.getAttribute('data-src');
+                    if (realSrc && !img.getAttribute('src')) {
+                        img.src = realSrc;
+                    }
+                    obs.unobserve(img);
+                });
+            }, { rootMargin: '250px 0px', threshold: 0.01 })
+            : null;
+
         function renderNextChunk() {
             const grid = document.getElementById('active-media-grid');
-            if (!grid) return;
+            if (!grid || isAppendingChunk) return;
 
             const start = (currentPage - 1) * itemsPerPage;
-            const end = currentPage * itemsPerPage;
-            const chunk = currentRenderItems.slice(start, end);
+            if (start >= currentRenderItems.length) return;
 
-            if (chunk.length === 0) return;
+            isAppendingChunk = true;
+            const end = Math.min(start + itemsPerPage, currentRenderItems.length);
+            const chunk = currentRenderItems.slice(start, end);
 
             const fragment = document.createDocumentFragment();
 
-            chunk.forEach(item => {
+            chunk.forEach((item, idxInChunk) => {
                 const isSquare = item.type === "tv-channel";
                 const displayTitle = isSquare ? item.country : (item.title || item.name || "Untitled");
                 const idKey = getItemKey(item);
@@ -2774,26 +3000,61 @@
                     <div class="card-image-wrapper ${isSquare ? 'square-box' : ''}">
                         ${actionBtnHTML}
                         ${langBadgeHTML}
-                        <img src="${item.image || ''}" alt="${displayTitle}" loading="lazy" decoding="async">
+                        <img data-src="${item.image || ''}" alt="${displayTitle}" loading="lazy" decoding="async" style="animation-delay: ${Math.min(idxInChunk * 25, 250)}ms;">
                     </div>
                     <div class="card-info">
                         <div class="card-title">${displayTitle}</div>
                     </div>
                 `;
+
+                const wrapperEl = card.querySelector('.card-image-wrapper');
+                const imgEl = card.querySelector('img');
+                const markImgLoaded = () => {
+                    if (wrapperEl) wrapperEl.classList.add('loaded');
+                    if (imgEl) imgEl.classList.add('img-loaded');
+                };
+
+                if (imgEl) {
+                    imgEl.addEventListener('load', markImgLoaded, { once: true });
+                    imgEl.addEventListener('error', markImgLoaded, { once: true });
+
+                    const shouldLoadImmediately = currentPage === 1 && idxInChunk < 8;
+                    if (shouldLoadImmediately) {
+                        const realSrc = imgEl.getAttribute('data-src');
+                        if (realSrc) imgEl.src = realSrc;
+                    } else if (cardImageObserver) {
+                        cardImageObserver.observe(imgEl);
+                    } else {
+                        const realSrc = imgEl.getAttribute('data-src');
+                        if (realSrc) imgEl.src = realSrc;
+                    }
+
+                    if (imgEl.complete && imgEl.naturalWidth > 0) {
+                        requestAnimationFrame(markImgLoaded);
+                    }
+                }
+
                 fragment.appendChild(card);
             });
 
-            grid.appendChild(fragment);
-            currentPage++;
+            requestAnimationFrame(() => {
+                grid.appendChild(fragment);
+                currentPage++;
+                isAppendingChunk = false;
+            });
         }
 
+        let scrollDebounceTimer = null;
         window.addEventListener('scroll', () => {
             if (document.getElementById('home-view').style.display === 'none') return;
-
-            if ((window.innerHeight + window.scrollY) >= document.body.offsetHeight - 500) {
-                renderNextChunk();
-            }
-        });
+            if (scrollDebounceTimer) return;
+            scrollDebounceTimer = setTimeout(() => {
+                scrollDebounceTimer = null;
+                if ((window.innerHeight + window.scrollY) >= document.body.offsetHeight - 700) {
+                    renderNextChunk();
+                }
+            }, 90);
+        }, { passive: true });
 
         function checkAndRestorePlayerFromHash() {
             if (window.location.hash.startsWith('#player')) {
@@ -2876,6 +3137,21 @@
             favBtn.title = favStatus ? "Remove from Favorites" : "Add to Favorites";
         }
 
+        function formatCleanTitleMax30Chars(rawTitle) {
+            let cleaned = String(rawTitle || 'Untitled')
+                .replace(/\s*-\s*S\d+\s*EP\d+.*$/i, '')
+                .replace(/\s*S\d+\s*EP\d+.*$/i, '')
+                .replace(/\s*\([^)]*\)\s*$/g, '')
+                .replace(/\s+/g, ' ')
+                .trim();
+
+            if (!cleaned) cleaned = 'Untitled';
+            if (cleaned.length > 30) {
+                return cleaned.slice(0, 30).trimEnd() + '...';
+            }
+            return cleaned;
+        }
+
         function setupMoviePlayer(item, sidebar) {
             let rawLangs = [];
             if (item.languagesMap) {
@@ -2929,7 +3205,7 @@
                 `;
 
                 const servers = extractMovieServers(currentItem);
-                const titleText = `${currentItem.title || currentItem.name} (${fixedMeta.language})`;
+                const titleText = formatCleanTitleMax30Chars(currentItem.title || currentItem.name);
                 playWithServers(servers, titleText, 0);
             }
 
@@ -2976,7 +3252,7 @@
                         else b.classList.remove('active');
                     });
                     const servers = extractServersFromValue(songs[songName]);
-                    playWithServers(servers, `${item.name || item.title} - ${songName.trim()}`, 0);
+                    playWithServers(servers, formatCleanTitleMax30Chars(item.name || item.title), 0);
                 };
                 epGrid.appendChild(btn);
                 if (index === 0) btn.click();
@@ -3118,7 +3394,7 @@
                         btn.onclick = () => {
                             currentEpisodeIndex = index;
                             document.querySelectorAll('.ep-btn').forEach((b, idx) => b.classList.toggle('active', idx === index));
-                            const title = `${activeItem.title || activeItem.name} - ${selectedSeason} ${epData.epName} (${fixedMeta.language})`;
+                            const title = formatCleanTitleMax30Chars(activeItem.title || activeItem.name);
                             playWithServers(epData.servers, title, 0);
                         };
                         epGrid.appendChild(btn);
@@ -3136,54 +3412,144 @@
             if (langKeys.length > 0) loadSeriesContent(langKeys[0]);
         }
 
-        function setupLiveTVPlayer(item, sidebar) {
-            const groups = new Set();
-            const uniqueChannels = {};
+        function getDynamicLiveTVCountries(clickedItem) {
+            const countryMap = new Map();
+            const allLiveItems = Array.isArray(loadedData['Live TV']) ? loadedData['Live TV'] : [];
 
-            if (Array.isArray(item.CN)) {
-                item.CN.forEach(ch => {
-                    if (ch.group) groups.add(ch.group);
-                    const chNameKey = (ch.name || '').trim().toLowerCase();
-
-                    const serverList = [];
-                    Object.keys(ch).forEach(key => {
-                        if (key.startsWith('url-server') && ch[key] && ch[key].trim() !== "") {
-                            const numMatch = key.match(/\d+/);
-                            const label = numMatch ? `Server ${numMatch[0]}` : `Server ${serverList.length + 1}`;
-                            serverList.push({ label: label, url: ch[key].trim() });
-                        }
-                    });
-                    if (ch.url && ch.url.trim() !== "" && !serverList.some(s => s.url === ch.url.trim())) {
-                        serverList.push({ label: `Server ${serverList.length + 1}`, url: ch.url.trim() });
-                    }
-
-                    if (!uniqueChannels[chNameKey]) {
-                        uniqueChannels[chNameKey] = {
-                            name: ch.name,
-                            tvglogo: ch.tvglogo,
-                            group: ch.group,
-                            servers: serverList
-                        };
-                    } else {
-                        serverList.forEach(s => {
-                            if (!uniqueChannels[chNameKey].servers.some(existing => existing.url === s.url)) {
-                                uniqueChannels[chNameKey].servers.push({
-                                    label: `Server ${uniqueChannels[chNameKey].servers.length + 1}`,
-                                    url: s.url
-                                });
-                            }
-                        });
-                    }
-                });
+            function registerCountry(countryName, sourceObj) {
+                const clean = capitalizeText(String(countryName || '').trim());
+                if (!clean || clean.toLowerCase() === 'unknown') return;
+                const key = clean.toLowerCase();
+                if (!countryMap.has(key)) {
+                    countryMap.set(key, { name: clean, channels: [] });
+                }
+                const entry = countryMap.get(key);
+                if (Array.isArray(sourceObj?.CN)) {
+                    entry.channels.push(...sourceObj.CN);
+                } else if (Array.isArray(sourceObj?.channels)) {
+                    entry.channels.push(...sourceObj.channels);
+                } else if (sourceObj && (sourceObj.url || sourceObj.name)) {
+                    entry.channels.push(sourceObj);
+                }
             }
 
-            let groupOptions = '<option value="all">Group: All</option>';
-            groups.forEach(g => groupOptions += `<option value="${g}">${g}</option>`);
+            allLiveItems.forEach(entry => {
+                if (!entry) return;
+                if (Array.isArray(entry.countries)) {
+                    entry.countries.forEach(cObj => {
+                        const cName = cObj.country || cObj.name || cObj.title;
+                        registerCountry(cName, cObj);
+                    });
+                } else if (Array.isArray(entry.data)) {
+                    entry.data.forEach(cObj => {
+                        const cName = cObj.country || cObj.name || cObj.title;
+                        registerCountry(cName, cObj);
+                    });
+                } else if (entry.country) {
+                    registerCountry(entry.country, entry);
+                }
+            });
+
+            if (clickedItem?.country) {
+                registerCountry(clickedItem.country, clickedItem);
+            }
+
+            return Array.from(countryMap.values()).sort((a, b) => a.name.localeCompare(b.name));
+        }
+
+        function setupLiveTVPlayer(item, sidebar) {
+            const dynamicCountries = getDynamicLiveTVCountries(item);
+            const defaultCountryName = capitalizeText(String(item.country || (dynamicCountries[0]?.name || 'All')).trim());
+
+            let countryOptions = '';
+            if (dynamicCountries.length > 0) {
+                countryOptions = dynamicCountries
+                    .map(c => `<option value="${c.name.toLowerCase()}">${c.name}</option>`)
+                    .join('');
+            } else {
+                countryOptions = `<option value="${defaultCountryName.toLowerCase()}">${defaultCountryName}</option>`;
+            }
 
             sidebar.innerHTML = `
-                <div class="filter-group"><label>Group Filter</label><select id="groupSelect" onchange="filterChannels()">${groupOptions}</select></div>
+                <div class="filter-group"><label>Country (From JSON)</label><select id="liveTvCountrySelect" onchange="onLiveTvCountryChange()">${countryOptions}</select></div>
+                <div class="filter-group"><label>Group Filter</label><select id="groupSelect" onchange="filterChannels()"><option value="all">Group: All</option></select></div>
                 <div id="channelList" class="channel-list"></div>
             `;
+
+            window.liveTvCountryBuckets = dynamicCountries;
+            const countrySelectEl = document.getElementById('liveTvCountrySelect');
+            const initialKey = defaultCountryName.toLowerCase();
+            if (dynamicCountries.some(c => c.name.toLowerCase() === initialKey)) {
+                countrySelectEl.value = initialKey;
+            }
+            loadChannelsForSelectedCountry(countrySelectEl.value, item);
+        }
+
+        function onLiveTvCountryChange() {
+            const selectedCountryKey = document.getElementById('liveTvCountrySelect').value;
+            loadChannelsForSelectedCountry(selectedCountryKey);
+        }
+
+        function loadChannelsForSelectedCountry(selectedCountryKey, fallbackItem = null) {
+            const groups = new Set();
+            const uniqueChannels = {};
+            const buckets = window.liveTvCountryBuckets || [];
+            const matchedBucket = buckets.find(c => c.name.toLowerCase() === String(selectedCountryKey || '').toLowerCase());
+
+            let rawChannelList = [];
+            if (matchedBucket && Array.isArray(matchedBucket.channels)) {
+                rawChannelList = matchedBucket.channels;
+            } else if (fallbackItem && Array.isArray(fallbackItem.CN)) {
+                rawChannelList = fallbackItem.CN;
+            }
+
+            rawChannelList.forEach(ch => {
+                if (!ch) return;
+                if (ch.group) groups.add(ch.group);
+                const chNameKey = (ch.name || ch.title || '').trim().toLowerCase();
+                if (!chNameKey) return;
+
+                const serverList = [];
+                Object.keys(ch).forEach(key => {
+                    if (key.startsWith('url-server') && ch[key] && String(ch[key]).trim() !== "") {
+                        const numMatch = key.match(/\d+/);
+                        const label = numMatch ? `Server ${numMatch[0]}` : `Server ${serverList.length + 1}`;
+                        serverList.push({ label: label, url: String(ch[key]).trim() });
+                    }
+                });
+                if (ch.url && String(ch.url).trim() !== "" && !serverList.some(s => s.url === String(ch.url).trim())) {
+                    serverList.push({ label: `Server ${serverList.length + 1}`, url: String(ch.url).trim() });
+                }
+
+                if (!uniqueChannels[chNameKey]) {
+                    uniqueChannels[chNameKey] = {
+                        name: ch.name || ch.title || 'Channel',
+                        tvglogo: ch.tvglogo || ch.logo || ch.image || '',
+                        group: ch.group || '',
+                        servers: serverList
+                    };
+                } else {
+                    serverList.forEach(s => {
+                        if (!uniqueChannels[chNameKey].servers.some(existing => existing.url === s.url)) {
+                            uniqueChannels[chNameKey].servers.push({
+                                label: `Server ${uniqueChannels[chNameKey].servers.length + 1}`,
+                                url: s.url
+                            });
+                        }
+                    });
+                }
+            });
+
+            const groupSelectEl = document.getElementById('groupSelect');
+            if (groupSelectEl) {
+                let groupOptions = '<option value="all">Group: All</option>';
+                Array.from(groups).sort().forEach(g => {
+                    groupOptions += `<option value="${g}">${g}</option>`;
+                });
+                groupSelectEl.innerHTML = groupOptions;
+                groupSelectEl.value = 'all';
+            }
+
             window.currentChannels = uniqueChannels;
             renderChannels('all');
         }
@@ -3204,7 +3570,7 @@
                     div.onclick = () => {
                         document.querySelectorAll('.channel-item').forEach(c => c.classList.remove('active'));
                         div.classList.add('active');
-                        playWithServers(ch.servers, ch.name, 0);
+                        playWithServers(ch.servers, formatCleanTitleMax30Chars(ch.name), 0);
                     };
                     div.innerHTML = `<img src="${ch.tvglogo}" alt="${ch.name}" loading="lazy"><span>${ch.name}</span>`;
                     container.appendChild(div);
@@ -3215,10 +3581,11 @@
 
         function playWithServers(servers, title, activeIndex = 0) {
             const titleContainer = document.getElementById('videoTitle');
+            const cleanShortTitle = formatCleanTitleMax30Chars(title);
 
             if (!servers || servers.length === 0) {
                 titleContainer.innerHTML = `
-                    <span>${title} (No Link Available)</span>
+                    <span class="player-title-text">${cleanShortTitle} (No Link Available)</span>
                     <button id="playerFavBtn" class="player-fav-btn" onclick="togglePlayerFavorite()"></button>
                 `;
                 updatePlayerFavIcon();
@@ -3237,18 +3604,18 @@
             }
 
             titleContainer.innerHTML = `
-                <span>${title}</span>
+                <span class="player-title-text">${cleanShortTitle}</span>
                 ${buttonsHTML}
                 <button id="playerFavBtn" class="player-fav-btn" onclick="togglePlayerFavorite()"></button>
             `;
             updatePlayerFavIcon();
 
             window.switchServer = (index) => {
-                playWithServers(servers, title, index);
+                playWithServers(servers, cleanShortTitle, index);
             };
 
             const currentServer = servers[activeIndex];
-            loadVideo(currentServer.url, `${title} (${currentServer.label})`);
+            loadVideo(currentServer.url, cleanShortTitle);
         }
 
         function togglePlayerFavorite() {
@@ -3282,9 +3649,10 @@
             const artContainer = document.getElementById('artPlayerContainer');
 
             const videoTitleEl = document.getElementById('videoTitle');
+            const shortTitle = formatCleanTitleMax30Chars(title || '');
             if (!videoTitleEl.querySelector('.server-buttons')) {
                 videoTitleEl.innerHTML = `
-                    <span>${title || ''}</span>
+                    <span class="player-title-text">${shortTitle}</span>
                     <button id="playerFavBtn" class="player-fav-btn" onclick="togglePlayerFavorite()"></button>
                 `;
                 updatePlayerFavIcon();
