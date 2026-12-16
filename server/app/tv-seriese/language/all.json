@@ -11050,11 +11050,6 @@
     "country": "",
     "language": "",
     "episodes": {
-      "S1EP1": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Hit-Monkey%20(2021)/Season%201/Marvel's%20Hit-Monkey_S01E01_Pilot.mp4",
-        "server2": ",",
-        "server3": ","
-      },
       "S1EP2": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/Hit-Monkey%20(2021)/Season%201/Marvels.Hit-Monkey.S01E01.720p.HULU.WEBRip.x264-GalaxyTV.mkv",
         "server2": ",",
