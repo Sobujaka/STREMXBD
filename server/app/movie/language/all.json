@@ -139157,8 +139157,9 @@
     "image": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282017%29/Snowbound%20%282017%29%20720p/a_AL_.jpg",
     "category": "",
     "country": "",
-    "language": "",
-    "Movie link": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282017%29/Snowbound%20%282017%29%20720p/Snowbound.2017.720p.BluRay.800MB.x264-GalaxyRG.mkv"
+    "language": "English",
+    "Movie link": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282017%29/Snowbound%20%282017%29%20720p/Snowbound.2017.720p.BluRay.800MB.x264-GalaxyRG.mkv",
+    "name": "Snowbound"
   },
   {
     "title": "Song to Song",
