@@ -1614,7 +1614,9 @@
     "image": "https://image.tmdb.org/t/p/w500/gUREuXCnJLVHsvKXDH9fgIcfM6e.jpg",
     "category": "",
     "country": "",
-    "Movie link": "http://ftp.ctgfun.com/English/Afraid.2024.1080p.WEBRip.x264/Afraid.2024.1080p.WEBRip.x264%20%5BDDN%5D.mp4"
+    "Movie link": "http://ftp.ctgfun.com/English/Afraid.2024.1080p.WEBRip.x264/Afraid.2024.1080p.WEBRip.x264%20%5BDDN%5D.mp4",
+    "name": "Afraid",
+    "language": "English"
   },
   {
     "title": "Afterburn",
@@ -74869,10 +74871,12 @@
   },
   {
     "title": "Afraid",
-    "image": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282024%29%201080p/Afraid%20%282024%29%201080p%20%5BDual%20Audio%5D/a_AL_.jpg",
+    "image": "https://image.tmdb.org/t/p/w500/gUREuXCnJLVHsvKXDH9fgIcfM6e.jpg",
     "category": "",
     "country": "",
-    "Movie link": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282024%29%201080p/Afraid%20%282024%29%201080p%20%5BDual%20Audio%5D/Afraid%20%282024%29%201080p%20BluRay%20x265%20HEVC%20%20ESub%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-mkvC.mkv"
+    "Movie link": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282024%29%201080p/Afraid%20%282024%29%201080p%20%5BDual%20Audio%5D/Afraid%20%282024%29%201080p%20BluRay%20x265%20HEVC%20%20ESub%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-mkvC.mkv",
+    "name": "Afraid",
+    "language": "English"
   },
   {
     "title": "Agent Recon",
@@ -92810,10 +92814,12 @@
   },
   {
     "title": "Afraid",
-    "image": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282024%29%201080p/Afraid%20%282024%29%201080p%20%5BDual%20Audio%5D/a_AL_.jpg",
+    "image": "https://image.tmdb.org/t/p/w500/gUREuXCnJLVHsvKXDH9fgIcfM6e.jpg",
     "category": "",
     "country": "",
-    "Movie link": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282024%29%201080p/Afraid%20%282024%29%201080p%20%5BDual%20Audio%5D/Afraid%20%282024%29%201080p%20BluRay%20x265%20HEVC%20%20ESub%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-mkvC.mkv"
+    "Movie link": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282024%29%201080p/Afraid%20%282024%29%201080p%20%5BDual%20Audio%5D/Afraid%20%282024%29%201080p%20BluRay%20x265%20HEVC%20%20ESub%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-mkvC.mkv",
+    "name": "Afraid",
+    "language": "English"
   },
   {
     "title": "Agent Recon",
