@@ -4,10 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WEB-XBD STREAM Streaming App</title>
-    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
-    <script src="https://cdn.jsdelivr.net/npm/artplayer/dist/artplayer.js"></script>
-    <!-- EmailJS SDK for Sending OTP -->
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <!-- Preconnect & DNS-Prefetch for instant connection -->
+    <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
+    <link rel="dns-prefetch" href="//raw.githubusercontent.com">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="dns-prefetch" href="//cdn.jsdelivr.net">
+    <link rel="preconnect" href="https://api.github.com" crossorigin>
+    <link rel="dns-prefetch" href="//api.github.com">
+
+    <!-- Defer player & OTP scripts so page renders immediately without blocking -->
+    <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/artplayer@5/dist/artplayer.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
     <style>
         * {
@@ -139,7 +147,10 @@
             cursor: pointer;
             padding: 6px 13px;
             border-radius: 6px;
-            transition: all 0.2s ease;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+            touch-action: manipulation;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
         }
 
         .nav-link:hover {
@@ -586,8 +597,10 @@
             z-index: 1;
             cursor: pointer;
             border: 1px solid #1e293b;
-            transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
-            contain: content;
+            transition: transform 0.18s ease, border-color 0.18s ease;
+            contain: layout style paint;
+            touch-action: manipulation;
+            -webkit-tap-highlight-color: transparent;
         }
 
         .card:hover {
@@ -670,19 +683,13 @@
             object-fit: cover;
             display: block;
             opacity: 0;
-            transform: scale(1.08) translateY(6px);
-            filter: blur(6px);
-            transition: transform 0.32s ease, opacity 0.4s ease, filter 0.4s ease;
-            content-visibility: auto;
+            transition: opacity 0.16s ease, transform 0.22s ease;
             position: relative;
             z-index: 3;
         }
 
         .card img.img-loaded {
             opacity: 1;
-            transform: scale(1) translateY(0);
-            filter: blur(0);
-            animation: cardImageReveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
         }
 
         .card:hover img.img-loaded {
@@ -1133,7 +1140,7 @@
 
             <div class="search-section-wrapper">
                 <div class="search-container">
-                    <input type="text" id="searchInput" class="search-box" placeholder="Search movies, series, anime, channels..." oninput="applyFilters()">
+                    <input type="text" id="searchInput" class="search-box" placeholder="Search movies, series, anime, channels..." oninput="onSearchInput()">
                     <svg class="search-icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
                 </div>
             </div>
@@ -1308,11 +1315,13 @@
         const EMAILJS_SERVICE_ID  = "service_hp6ydxs";
         const EMAILJS_TEMPLATE_ID = "template_xplbq4s";
 
-        try {
-            if (window.emailjs && EMAILJS_PUBLIC_KEY) {
-                emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
-            }
-        } catch (_) {}
+        window.addEventListener('DOMContentLoaded', () => {
+            try {
+                if (window.emailjs && EMAILJS_PUBLIC_KEY) {
+                    emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+                }
+            } catch (_) {}
+        });
 
         /* ================= GITHUB USER-DATA CONFIG ================= */
         const GITHUB_TOKEN = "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";
@@ -2047,7 +2056,7 @@
         let currentPlayingItem = null;
 
         let currentPage = 1;
-        const itemsPerPage = 16;
+        const itemsPerPage = 40;
         let isAppendingChunk = false;
         let currentRenderItems = [];
         let listMode = 'normal';
@@ -2577,10 +2586,85 @@
             return shuffled;
         }
 
+        const JSON_CACHE_KEY = 'stremxbd_fast_cache_v1';
+
+        function parseFetchedData(results) {
+            const fresh = {};
+            results.forEach(result => {
+                if (result.status === 'fulfilled' && result.value && result.value.data) {
+                    const cat = result.value.category;
+                    if (!fresh[cat]) fresh[cat] = [];
+                    if (Array.isArray(result.value.data)) {
+                        result.value.data.forEach(entry => {
+                            if (entry && Array.isArray(entry.countries)) {
+                                entry.countries.forEach(cObj => {
+                                    const cName = cObj.country || cObj.name || cObj.title;
+                                    fresh[cat].push({ ...cObj, type: 'tv-channel', country: cName, sourceCategory: cat });
+                                });
+                            } else if (entry && Array.isArray(entry.data)) {
+                                entry.data.forEach(cObj => {
+                                    const cName = cObj.country || cObj.name || cObj.title;
+                                    fresh[cat].push({ ...cObj, type: 'tv-channel', country: cName, sourceCategory: cat });
+                                });
+                            } else {
+                                fresh[cat].push(entry);
+                            }
+                        });
+                    } else if (result.value.data && Array.isArray(result.value.data.countries)) {
+                        result.value.data.countries.forEach(cObj => {
+                            const cName = cObj.country || cObj.name || cObj.title;
+                            fresh[cat].push({ ...cObj, type: 'tv-channel', country: cName, sourceCategory: cat });
+                        });
+                    } else {
+                        const single = result.value.data;
+                        if (single && typeof single === 'object') {
+                            single.sourceCategory = cat;
+                            single.language = normalizeLanguageName(single.language);
+                        }
+                        fresh[cat].push(single);
+                    }
+                }
+            });
+            return fresh;
+        }
+
+        function renderSkeletonGrid() {
+            const mainContent = document.getElementById('main-content');
+            if (!mainContent || mainContent.children.length > 0) return;
+            let skel = '<div class="media-grid">';
+            for (let i = 0; i < 16; i++) {
+                skel += `<div class="card" style="pointer-events:none;"><div class="card-image-wrapper"></div><div class="card-info"><div class="card-title" style="opacity:0.35;">Loading...</div></div></div>`;
+            }
+            skel += '</div>';
+            mainContent.innerHTML = skel;
+        }
+
         async function loadAllJSON() {
             renderProfileDropdown();
-            const fetchPromises = [];
+            restoreState();
 
+            // 1. Instant 0ms load from localStorage cache if available
+            let hasCache = false;
+            try {
+                const cached = localStorage.getItem(JSON_CACHE_KEY);
+                if (cached) {
+                    const parsedCache = JSON.parse(cached);
+                    if (parsedCache && Object.keys(parsedCache).length > 0) {
+                        loadedData = parsedCache;
+                        populateDropdowns();
+                        applyFilters();
+                        checkAndRestorePlayerFromHash();
+                        hasCache = true;
+                    }
+                }
+            } catch (_) {}
+
+            if (!hasCache) {
+                renderSkeletonGrid();
+            }
+
+            // 2. Fetch fresh JSON in parallel in background & update cache
+            const fetchPromises = [];
             Object.keys(jsonSources).forEach(category => {
                 const sources = jsonSources[category];
                 sources.forEach(source => {
@@ -2589,7 +2673,7 @@
                     urlList.forEach(singleUrl => {
                         if (!singleUrl || !singleUrl.trim()) return;
                         fetchPromises.push(
-                            fetch(singleUrl.trim())
+                            fetch(singleUrl.trim(), { cache: 'default' })
                                 .then(res => res.text())
                                 .then(textData => {
                                     let parsed = repairAndParseJSON(textData);
@@ -2613,63 +2697,21 @@
             });
 
             const results = await Promise.allSettled(fetchPromises);
-            results.forEach(result => {
-                if (result.status === 'fulfilled' && result.value.data) {
-                    const cat = result.value.category;
-                    if (!loadedData[cat]) {
-                        loadedData[cat] = [];
-                    }
-                    if (Array.isArray(result.value.data)) {
-                        result.value.data.forEach(entry => {
-                            if (entry && Array.isArray(entry.countries)) {
-                                entry.countries.forEach(cObj => {
-                                    const cName = cObj.country || cObj.name || cObj.title;
-                                    loadedData[cat].push({
-                                        ...cObj,
-                                        type: 'tv-channel',
-                                        country: cName,
-                                        sourceCategory: cat
-                                    });
-                                });
-                            } else if (entry && Array.isArray(entry.data)) {
-                                entry.data.forEach(cObj => {
-                                    const cName = cObj.country || cObj.name || cObj.title;
-                                    loadedData[cat].push({
-                                        ...cObj,
-                                        type: 'tv-channel',
-                                        country: cName,
-                                        sourceCategory: cat
-                                    });
-                                });
-                            } else {
-                                loadedData[cat].push(entry);
-                            }
-                        });
-                    } else if (result.value.data && Array.isArray(result.value.data.countries)) {
-                        result.value.data.countries.forEach(cObj => {
-                            const cName = cObj.country || cObj.name || cObj.title;
-                            loadedData[cat].push({
-                                ...cObj,
-                                type: 'tv-channel',
-                                country: cName,
-                                sourceCategory: cat
-                            });
-                        });
-                    } else {
-                        const single = result.value.data;
-                        if (single && typeof single === 'object') {
-                            single.sourceCategory = cat;
-                            single.language = normalizeLanguageName(single.language);
-                        }
-                        loadedData[cat].push(single);
-                    }
-                }
-            });
+            const freshData = parseFetchedData(results);
 
-            restoreState();
-            populateDropdowns();
-            applyFilters();
-            checkAndRestorePlayerFromHash();
+            if (Object.keys(freshData).length > 0) {
+                loadedData = freshData;
+                clearTabCaches();
+                try {
+                    localStorage.setItem(JSON_CACHE_KEY, JSON.stringify(freshData));
+                } catch (_) {}
+
+                if (document.getElementById('player-view').style.display !== 'block') {
+                    populateDropdowns();
+                    applyFilters();
+                    if (!hasCache) checkAndRestorePlayerFromHash();
+                }
+            }
         }
 
         function restoreState() {
@@ -2699,68 +2741,173 @@
             }).join(' ');
         }
 
-        function populateDropdowns() {
-            const countries = new Map(), categories = new Map(), languages = new Map();
+        /* ================= PRE-INDEXED TAB CACHE FOR ZERO-LAG SWITCHING ================= */
+        const tabGroupedCache = new Map();
+        const tabDropdownCache = new Map();
+        let tabSwitchFrameId = null;
+        let searchDebounceTimer = null;
 
-            let targetCategories = [];
-            if (currentTab === 'All') {
-                targetCategories = ['Anime', 'Movie', 'TV Series', 'Music', 'Sports', 'Kids', 'Education'];
-            } else {
-                targetCategories = [currentTab];
+        function clearTabCaches() {
+            tabGroupedCache.clear();
+            tabDropdownCache.clear();
+        }
+
+        function prepareItemSearchMeta(item) {
+            if (!item || item._metaReady) return item;
+            const isTV = item.type === 'tv-channel';
+            const rawTitle = isTV ? (item.country || '') : (item.name || item.title || 'Untitled');
+            item._searchTitle = rawTitle.toLowerCase();
+            item._countriesLower = item.country
+                ? item.country.split(/[,/]+/).map(c => c.trim().toLowerCase()).filter(Boolean)
+                : [];
+            item._categoriesLower = item.category
+                ? item.category.split(/[,/]+/).map(c => c.trim().toLowerCase()).filter(Boolean)
+                : [];
+            const langs = isTV ? [] : extractItemLanguages(item);
+            item._langsDisplay = langs;
+            item._langsLower = langs.map(l => l.toLowerCase());
+            const ts = Date.parse(item.Date || item.date || '');
+            item._sortTs = Number.isFinite(ts) ? ts : 0;
+            item._metaReady = true;
+            return item;
+        }
+
+        function getPrebuiltTabItems(tabName) {
+            if (tabGroupedCache.has(tabName)) {
+                return tabGroupedCache.get(tabName);
             }
 
+            let rawItems = [];
+            if (tabName === 'All') {
+                const cats = ['Anime', 'Movie', 'TV Series', 'Music', 'Sports', 'Kids', 'Education'];
+                for (let c = 0; c < cats.length; c++) {
+                    const arr = loadedData[cats[c]];
+                    if (Array.isArray(arr)) {
+                        for (let i = 0; i < arr.length; i++) {
+                            rawItems.push(prepareItemSearchMeta(arr[i]));
+                        }
+                    }
+                }
+            } else if (Array.isArray(loadedData[tabName])) {
+                const arr = loadedData[tabName];
+                for (let i = 0; i < arr.length; i++) {
+                    rawItems.push(prepareItemSearchMeta(arr[i]));
+                }
+            }
+
+            const grouped = groupItemsByName(rawItems);
+            for (let i = 0; i < grouped.length; i++) {
+                const g = prepareItemSearchMeta(grouped[i]);
+                if (g.languagesMap) {
+                    const allMapLangs = new Set(g._langsLower);
+                    const subs = Object.values(g.languagesMap);
+                    for (let s = 0; s < subs.length; s++) {
+                        prepareItemSearchMeta(subs[s]);
+                        const sLangs = subs[s]._langsLower;
+                        for (let l = 0; l < sLangs.length; l++) {
+                            allMapLangs.add(sLangs[l]);
+                        }
+                    }
+                    g._allLangsLower = Array.from(allMapLangs);
+                } else {
+                    g._allLangsLower = g._langsLower;
+                }
+            }
+
+            let result = grouped;
+            if (tabName !== 'Live TV') {
+                result = shuffleArray(grouped).sort((a, b) => (b._sortTs || 0) - (a._sortTs || 0));
+            }
+
+            tabGroupedCache.set(tabName, result);
+            return result;
+        }
+
+        function populateDropdowns() {
+            const cachedOpts = tabDropdownCache.get(currentTab);
+            if (cachedOpts) {
+                fillSelect('countrySelect', 'Country', cachedOpts.countries, 'selectedCountry');
+                fillSelect('categorySelect', 'Category', cachedOpts.categories, 'selectedCategory');
+                fillSelect('languageSelect', 'Language', cachedOpts.languages, 'selectedLanguage');
+                return;
+            }
+
+            const countries = new Map(), categories = new Map(), languages = new Map();
+            const targetCategories = currentTab === 'All'
+                ? ['Anime', 'Movie', 'TV Series', 'Music', 'Sports', 'Kids', 'Education']
+                : [currentTab];
+
             targetCategories.forEach(cat => {
-                if (loadedData[cat] && Array.isArray(loadedData[cat])) {
-                    loadedData[cat].forEach(item => {
-                        if (!item) return;
-                        if (item.country) {
-                            const countryList = item.country.split(/[,/]+/).map(c => c.trim());
-                            countryList.forEach(c => {
-                                if (c) {
-                                    const key = c.toLowerCase();
-                                    if (!countries.has(key)) countries.set(key, capitalizeText(c));
-                                }
-                            });
-                        }
+                const list = loadedData[cat];
+                if (!Array.isArray(list)) return;
+                for (let i = 0; i < list.length; i++) {
+                    const item = prepareItemSearchMeta(list[i]);
+                    if (!item) continue;
 
-                        if (item.category) {
-                            const catList = item.category.split(/[,/]+/).map(c => c.trim());
-                            catList.forEach(c => {
-                                if (c) {
-                                    const key = c.toLowerCase();
-                                    if (!categories.has(key)) categories.set(key, capitalizeText(c));
-                                }
-                            });
+                    if (item.country) {
+                        const cParts = item.country.split(/[,/]+/);
+                        for (let j = 0; j < cParts.length; j++) {
+                            const c = cParts[j].trim();
+                            if (c) {
+                                const key = c.toLowerCase();
+                                if (!countries.has(key)) countries.set(key, capitalizeText(c));
+                            }
                         }
+                    }
 
-                        if (item.type !== 'tv-channel') {
-                            const itemLangs = extractItemLanguages(item);
-                            itemLangs.forEach(l => {
-                                const key = l.toLowerCase();
-                                if (!languages.has(key)) languages.set(key, l);
-                            });
+                    if (item.category) {
+                        const catParts = item.category.split(/[,/]+/);
+                        for (let j = 0; j < catParts.length; j++) {
+                            const c = catParts[j].trim();
+                            if (c) {
+                                const key = c.toLowerCase();
+                                if (!categories.has(key)) categories.set(key, capitalizeText(c));
+                            }
                         }
-                    });
+                    }
+
+                    if (item.type !== 'tv-channel') {
+                        const langs = item._langsDisplay || [];
+                        for (let j = 0; j < langs.length; j++) {
+                            const l = langs[j];
+                            const key = l.toLowerCase();
+                            if (!languages.has(key)) languages.set(key, l);
+                        }
+                    }
                 }
             });
 
-            fillSelect('countrySelect', 'Country', Array.from(countries.entries()), 'selectedCountry');
-            fillSelect('categorySelect', 'Category', Array.from(categories.entries()), 'selectedCategory');
-            fillSelect('languageSelect', 'Language', Array.from(languages.entries()), 'selectedLanguage');
+            const computed = {
+                countries: Array.from(countries.entries()).sort((a, b) => a[1].localeCompare(b[1])),
+                categories: Array.from(categories.entries()).sort((a, b) => a[1].localeCompare(b[1])),
+                languages: Array.from(languages.entries()).sort((a, b) => a[1].localeCompare(b[1]))
+            };
+            tabDropdownCache.set(currentTab, computed);
+
+            fillSelect('countrySelect', 'Country', computed.countries, 'selectedCountry');
+            fillSelect('categorySelect', 'Category', computed.categories, 'selectedCategory');
+            fillSelect('languageSelect', 'Language', computed.languages, 'selectedLanguage');
         }
 
         function fillSelect(id, label, options, storageKey) {
             const select = document.getElementById(id);
-            select.innerHTML = `<option value="all">${label}: All</option>`;
+            const frag = document.createDocumentFragment();
 
-            options.sort((a, b) => a[1].localeCompare(b[1]));
+            const allOpt = document.createElement('option');
+            allOpt.value = 'all';
+            allOpt.textContent = `${label}: All`;
+            frag.appendChild(allOpt);
 
-            options.forEach(([key, displayValue]) => {
+            for (let i = 0; i < options.length; i++) {
+                const [key, displayValue] = options[i];
                 const opt = document.createElement('option');
                 opt.value = key;
                 opt.textContent = displayValue;
-                select.appendChild(opt);
-            });
+                frag.appendChild(opt);
+            }
+
+            select.innerHTML = '';
+            select.appendChild(frag);
 
             const savedVal = localStorage.getItem(storageKey);
             if (savedVal && options.some(o => o[0] === savedVal)) {
@@ -2770,27 +2917,61 @@
             }
         }
 
+        function onSearchInput() {
+            if (searchDebounceTimer) clearTimeout(searchDebounceTimer);
+            searchDebounceTimer = setTimeout(() => {
+                searchDebounceTimer = null;
+                applyFilters();
+            }, 120);
+        }
+
+        let rowQueueTimers = [];
+
+        function clearRowTimers() {
+            for (let i = 0; i < rowQueueTimers.length; i++) {
+                clearTimeout(rowQueueTimers[i]);
+            }
+            rowQueueTimers = [];
+            if (tabSwitchFrameId) {
+                cancelAnimationFrame(tabSwitchFrameId);
+                tabSwitchFrameId = null;
+            }
+        }
+
         function filterTab(tabName, element) {
+            if (currentTab === tabName && listMode === 'normal') return;
+
+            clearRowTimers();
             listMode = 'normal';
-            document.querySelectorAll('.nav-link').forEach(btn => btn.classList.remove('active'));
-            if (element) element.classList.add('active');
             currentTab = tabName;
-            localStorage.setItem('selectedTab', tabName);
+
+            // 1. Instant visual active highlight right on tap/click
+            const navBtns = document.querySelectorAll('.nav-link');
+            for (let i = 0; i < navBtns.length; i++) {
+                navBtns[i].classList.toggle('active', navBtns[i] === element || navBtns[i].getAttribute('data-tab') === tabName);
+            }
 
             const isLiveTV = tabName === 'Live TV';
             document.getElementById('countrySelect').disabled = isLiveTV;
             document.getElementById('categorySelect').disabled = isLiveTV;
             document.getElementById('languageSelect').disabled = isLiveTV;
 
-            localStorage.setItem('selectedCountry', 'all');
-            localStorage.setItem('selectedCategory', 'all');
-            localStorage.setItem('selectedLanguage', 'all');
+            // 2. Load 3 rows step-by-step after short yield so UI never freezes
+            tabSwitchFrameId = requestAnimationFrame(() => {
+                tabSwitchFrameId = null;
+                try {
+                    localStorage.setItem('selectedTab', tabName);
+                    localStorage.setItem('selectedCountry', 'all');
+                    localStorage.setItem('selectedCategory', 'all');
+                    localStorage.setItem('selectedLanguage', 'all');
+                } catch (_) {}
 
-            populateDropdowns();
-            applyFilters();
+                populateDropdowns();
+                applyFilters(true);
+            });
         }
 
-        function applyFilters() {
+        function applyFilters(skipStorageWrite = false) {
             if (listMode === 'favorites') {
                 showFavorites();
                 return;
@@ -2800,57 +2981,48 @@
                 return;
             }
 
-            const searchVal = document.getElementById('searchInput').value.toLowerCase();
+            const searchVal = document.getElementById('searchInput').value.trim().toLowerCase();
             const countryVal = document.getElementById('countrySelect').value;
             const categoryVal = document.getElementById('categorySelect').value;
             const languageVal = document.getElementById('languageSelect').value;
 
-            localStorage.setItem('searchVal', searchVal);
-            localStorage.setItem('selectedCountry', countryVal);
-            localStorage.setItem('selectedCategory', categoryVal);
-            localStorage.setItem('selectedLanguage', languageVal);
+            if (!skipStorageWrite) {
+                try {
+                    localStorage.setItem('searchVal', searchVal);
+                    localStorage.setItem('selectedCountry', countryVal);
+                    localStorage.setItem('selectedCategory', categoryVal);
+                    localStorage.setItem('selectedLanguage', languageVal);
+                } catch (_) {}
+            }
 
-            let items = [];
+            const baseItems = getPrebuiltTabItems(currentTab);
             if (currentTab === 'All') {
-                ['Anime', 'Movie', 'TV Series', 'Music', 'Sports', 'Kids', 'Education'].forEach(cat => {
-                    if (loadedData[cat]) items.push(...loadedData[cat]);
+                allFlatItems = baseItems;
+            } else if (allFlatItems.length === 0) {
+                allFlatItems = getPrebuiltTabItems('All');
+            }
+
+            const hasSearch = searchVal.length > 0;
+            const hasCountry = countryVal !== 'all';
+            const hasCategory = categoryVal !== 'all';
+            const hasLanguage = languageVal !== 'all';
+
+            let finalItems = baseItems;
+            if (hasSearch || hasCountry || hasCategory || hasLanguage) {
+                finalItems = baseItems.filter(item => {
+                    if (!item) return false;
+                    if (currentTab === 'Live TV' || item.type === 'tv-channel') {
+                        return !hasSearch || (item._searchTitle || '').includes(searchVal);
+                    }
+                    if (hasSearch && !(item._searchTitle || '').includes(searchVal)) return false;
+                    if (hasCountry && !(item._countriesLower || []).includes(countryVal)) return false;
+                    if (hasCategory && !(item._categoriesLower || []).includes(categoryVal)) return false;
+                    if (hasLanguage && !(item._allLangsLower || []).includes(languageVal)) return false;
+                    return true;
                 });
-            } else if (loadedData[currentTab]) {
-                items = loadedData[currentTab];
             }
 
-            let filtered = items.filter(item => {
-                if (!item) return false;
-                if (currentTab === 'Live TV' || item.type === 'tv-channel') {
-                    return (item.country || '').toLowerCase().includes(searchVal);
-                }
-                const title = (item.name || item.title || '').toLowerCase();
-
-                const itemCategories = item.category ? item.category.split(/[,/]+/).map(c => c.trim().toLowerCase()) : [];
-                const matchesCategory = categoryVal === 'all' || itemCategories.includes(categoryVal);
-
-                const itemCountries = item.country ? item.country.split(/[,/]+/).map(c => c.trim().toLowerCase()) : [];
-                const matchesCountry = countryVal === 'all' || itemCountries.includes(countryVal);
-
-                const itemLanguages = extractItemLanguages(item).map(l => l.toLowerCase());
-                const matchesLanguage = languageVal === 'all' || itemLanguages.includes(languageVal);
-
-                return title.includes(searchVal) &&
-                    matchesCountry &&
-                    matchesCategory &&
-                    matchesLanguage;
-            });
-
-            const grouped = groupItemsByName(filtered);
-            allFlatItems = grouped;
-
-            let sortedItems = grouped;
-            if (currentTab !== 'Live TV') {
-                let remainingPart = shuffleArray(sortedItems);
-                sortedItems = remainingPart.sort((a, b) => new Date(b.Date || b.date || 0) - new Date(a.Date || a.date || 0));
-            }
-
-            setupInfiniteScroll(sortedItems, 'normal');
+            setupInfiniteScroll(finalItems, 'normal');
         }
 
         function groupItemsByName(items) {
@@ -2894,7 +3066,13 @@
             return Array.from(map.values());
         }
 
+        /* ================= 3-ROW PROGRESSIVE STEP-BY-STEP LOADER ================= */
+        const ROW_BATCH_SIZE = 8; // 1 row of cards (8 cols on desktop)
+        const ROWS_PER_CHUNK = 5; // Load 5 rows step-by-step per chunk (40 items total)
+        const ROW_STEP_DELAY_MS = 25; // Smooth gentle gap between Row 1 -> Row 2 -> Row 3 -> Row 4 -> Row 5
+
         function setupInfiniteScroll(items, mode = 'normal') {
+            clearRowTimers();
             if (cardImageObserver) cardImageObserver.disconnect();
             isAppendingChunk = false;
             currentPage = 1;
@@ -2902,7 +3080,6 @@
             listMode = mode;
 
             const mainContent = document.getElementById('main-content');
-            mainContent.innerHTML = '';
 
             if (items.length === 0) {
                 let emptyMsg = 'No Items Found';
@@ -2912,12 +3089,18 @@
                 return;
             }
 
-            const grid = document.createElement('div');
-            grid.className = 'media-grid';
-            grid.id = 'active-media-grid';
-            mainContent.appendChild(grid);
+            let grid = document.getElementById('active-media-grid');
+            if (!grid) {
+                mainContent.innerHTML = '';
+                grid = document.createElement('div');
+                grid.className = 'media-grid';
+                grid.id = 'active-media-grid';
+                mainContent.appendChild(grid);
+            } else {
+                grid.textContent = '';
+            }
 
-            renderNextChunk();
+            renderNextChunk(true);
         }
 
         const cardImageObserver = ('IntersectionObserver' in window)
@@ -2931,10 +3114,103 @@
                     }
                     obs.unobserve(img);
                 });
-            }, { rootMargin: '250px 0px', threshold: 0.01 })
+            }, { rootMargin: '500px 0px', threshold: 0.01 })
             : null;
 
-        function renderNextChunk() {
+        function buildCardElement(item, loadImageNow) {
+            const isSquare = item.type === "tv-channel";
+            const displayTitle = isSquare ? item.country : (item.title || item.name || "Untitled");
+            const idKey = getItemKey(item);
+
+            let langText = '';
+            if (!isSquare) {
+                if (item.languagesMap) {
+                    const langs = Object.keys(item.languagesMap).map(l => normalizeLanguageName(l));
+                    const uniqueLangs = Array.from(new Set(langs));
+                    if (uniqueLangs.length > 1) langText = 'Multiple';
+                    else if (uniqueLangs.length === 1) langText = uniqueLangs[0];
+                    else langText = 'Unknown';
+                } else {
+                    langText = normalizeLanguageName(item.language);
+                }
+            }
+
+            const card = document.createElement('div');
+            card.className = 'card';
+            card.onclick = () => openPlayerPage(item);
+
+            let actionBtnHTML = '';
+            if (listMode === 'favorites') {
+                actionBtnHTML = `
+                    <button class="card-action-btn" onclick="removeFavorite(event, '${idKey}')" title="Remove from Favorites">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="3 6 5 6 21 6"></polyline>
+                            <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                        </svg>
+                    </button>
+                `;
+            } else if (listMode === 'history') {
+                actionBtnHTML = `
+                    <button class="card-action-btn" onclick="removeHistoryItem(event, '${idKey}')" title="Delete from History">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="3 6 5 6 21 6"></polyline>
+                            <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                        </svg>
+                    </button>
+                `;
+            }
+
+            const langBadgeHTML = langText ? `<div class="card-lang-badge">${langText}</div>` : '';
+
+            card.innerHTML = `
+                <div class="card-image-wrapper ${isSquare ? 'square-box' : ''}">
+                    ${actionBtnHTML}
+                    ${langBadgeHTML}
+                    <img data-src="${item.image || ''}" alt="${displayTitle}" loading="${loadImageNow ? 'eager' : 'lazy'}" fetchpriority="${loadImageNow ? 'high' : 'auto'}" decoding="async">
+                </div>
+                <div class="card-info">
+                    <div class="card-title">${displayTitle}</div>
+                </div>
+            `;
+
+            const wrapperEl = card.querySelector('.card-image-wrapper');
+            const imgEl = card.querySelector('img');
+            const markImgLoaded = () => {
+                if (wrapperEl) wrapperEl.classList.add('loaded');
+                if (imgEl) imgEl.classList.add('img-loaded');
+            };
+
+            if (imgEl) {
+                imgEl.addEventListener('load', markImgLoaded, { once: true });
+                imgEl.addEventListener('error', markImgLoaded, { once: true });
+
+                const realSrc = imgEl.getAttribute('data-src');
+                if (loadImageNow && realSrc) {
+                    imgEl.src = realSrc;
+                } else if (cardImageObserver) {
+                    cardImageObserver.observe(imgEl);
+                } else if (realSrc) {
+                    imgEl.src = realSrc;
+                }
+
+                if (imgEl.complete && imgEl.naturalWidth > 0) {
+                    requestAnimationFrame(markImgLoaded);
+                }
+            }
+
+            return card;
+        }
+
+        function appendSingleRow(grid, rowItems, loadImagesImmediately) {
+            if (!grid || !rowItems || rowItems.length === 0) return;
+            const frag = document.createDocumentFragment();
+            for (let i = 0; i < rowItems.length; i++) {
+                frag.appendChild(buildCardElement(rowItems[i], loadImagesImmediately));
+            }
+            grid.appendChild(frag);
+        }
+
+        function renderNextChunk(immediateFirstRow = false) {
             const grid = document.getElementById('active-media-grid');
             if (!grid || isAppendingChunk) return;
 
@@ -2945,103 +3221,47 @@
             const end = Math.min(start + itemsPerPage, currentRenderItems.length);
             const chunk = currentRenderItems.slice(start, end);
 
-            const fragment = document.createDocumentFragment();
+            // Split chunk into up to 3 rows (8 items each) and load them gradually one row at a time
+            const rows = [];
+            for (let r = 0; r < ROWS_PER_CHUNK; r++) {
+                const rStart = r * ROW_BATCH_SIZE;
+                if (rStart >= chunk.length) break;
+                rows.push(chunk.slice(rStart, rStart + ROW_BATCH_SIZE));
+            }
 
-            chunk.forEach((item, idxInChunk) => {
-                const isSquare = item.type === "tv-channel";
-                const displayTitle = isSquare ? item.country : (item.title || item.name || "Untitled");
-                const idKey = getItemKey(item);
+            if (rows.length === 0) {
+                isAppendingChunk = false;
+                return;
+            }
 
-                let langText = '';
-                if (!isSquare) {
-                    if (item.languagesMap) {
-                        const langs = Object.keys(item.languagesMap).map(l => normalizeLanguageName(l));
-                        const uniqueLangs = Array.from(new Set(langs));
-                        if (uniqueLangs.length > 1) {
-                            langText = 'Multiple';
-                        } else if (uniqueLangs.length === 1) {
-                            langText = uniqueLangs[0];
-                        } else {
-                            langText = 'Unknown';
+            // Row 1 loads right away
+            if (immediateFirstRow) {
+                appendSingleRow(grid, rows[0], currentPage === 1);
+            } else {
+                requestAnimationFrame(() => appendSingleRow(grid, rows[0], false));
+            }
+
+            // Row 2 and Row 3 load gently step-by-step so UI stays smooth & lag-free
+            for (let idx = 1; idx < rows.length; idx++) {
+                const delay = idx * ROW_STEP_DELAY_MS;
+                const rowSlice = rows[idx];
+                const isLastRow = idx === rows.length - 1;
+                const timerId = setTimeout(() => {
+                    requestAnimationFrame(() => {
+                        appendSingleRow(grid, rowSlice, false);
+                        if (isLastRow) {
+                            currentPage++;
+                            isAppendingChunk = false;
                         }
-                    } else {
-                        langText = normalizeLanguageName(item.language);
-                    }
-                }
+                    });
+                }, delay);
+                rowQueueTimers.push(timerId);
+            }
 
-                const card = document.createElement('div');
-                card.className = 'card';
-                card.onclick = () => openPlayerPage(item);
-
-                let actionBtnHTML = '';
-                if (listMode === 'favorites') {
-                    actionBtnHTML = `
-                        <button class="card-action-btn" onclick="removeFavorite(event, '${idKey}')" title="Remove from Favorites">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <polyline points="3 6 5 6 21 6"></polyline>
-                                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
-                            </svg>
-                        </button>
-                    `;
-                } else if (listMode === 'history') {
-                    actionBtnHTML = `
-                        <button class="card-action-btn" onclick="removeHistoryItem(event, '${idKey}')" title="Delete from History">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <polyline points="3 6 5 6 21 6"></polyline>
-                                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
-                            </svg>
-                        </button>
-                    `;
-                }
-
-                const langBadgeHTML = langText ? `<div class="card-lang-badge">${langText}</div>` : '';
-
-                card.innerHTML = `
-                    <div class="card-image-wrapper ${isSquare ? 'square-box' : ''}">
-                        ${actionBtnHTML}
-                        ${langBadgeHTML}
-                        <img data-src="${item.image || ''}" alt="${displayTitle}" loading="lazy" decoding="async" style="animation-delay: ${Math.min(idxInChunk * 25, 250)}ms;">
-                    </div>
-                    <div class="card-info">
-                        <div class="card-title">${displayTitle}</div>
-                    </div>
-                `;
-
-                const wrapperEl = card.querySelector('.card-image-wrapper');
-                const imgEl = card.querySelector('img');
-                const markImgLoaded = () => {
-                    if (wrapperEl) wrapperEl.classList.add('loaded');
-                    if (imgEl) imgEl.classList.add('img-loaded');
-                };
-
-                if (imgEl) {
-                    imgEl.addEventListener('load', markImgLoaded, { once: true });
-                    imgEl.addEventListener('error', markImgLoaded, { once: true });
-
-                    const shouldLoadImmediately = currentPage === 1 && idxInChunk < 8;
-                    if (shouldLoadImmediately) {
-                        const realSrc = imgEl.getAttribute('data-src');
-                        if (realSrc) imgEl.src = realSrc;
-                    } else if (cardImageObserver) {
-                        cardImageObserver.observe(imgEl);
-                    } else {
-                        const realSrc = imgEl.getAttribute('data-src');
-                        if (realSrc) imgEl.src = realSrc;
-                    }
-
-                    if (imgEl.complete && imgEl.naturalWidth > 0) {
-                        requestAnimationFrame(markImgLoaded);
-                    }
-                }
-
-                fragment.appendChild(card);
-            });
-
-            requestAnimationFrame(() => {
-                grid.appendChild(fragment);
+            if (rows.length === 1) {
                 currentPage++;
                 isAppendingChunk = false;
-            });
+            }
         }
 
         let scrollDebounceTimer = null;
@@ -3689,10 +3909,11 @@
                             if (Hls.isSupported()) {
                                 hlsInstance = new Hls({
                                     enableWorker: true,
-                                    lowLatencyMode: false,
-                                    maxBufferLength: 60,
-                                    maxMaxBufferLength: 120,
-                                    maxBufferSize: 60 * 1024 * 1024,
+                                    lowLatencyMode: true,
+                                    startFragPrefetch: true,
+                                    maxBufferLength: 20,
+                                    maxMaxBufferLength: 60,
+                                    maxBufferSize: 30 * 1024 * 1024,
                                     maxBufferHole: 0.5,
                                     highBufferWatchdogPeriod: 2,
                                     nudgeMaxRetry: 5
