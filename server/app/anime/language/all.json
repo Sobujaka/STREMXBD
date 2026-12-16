@@ -45,6 +45,11 @@
         "server1": "https://storage.hindiflix.cc/all_videos/Rankng-Of-Kngs-01/RNKNGKNG-S01E03-720p-HindiFlix.mp4",
         "server2": "",
         "server3": ""
+      },
+      "S1EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Rankng-Of-Kngs-01/RNKNGKNG-S01E04-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
       }
     }
   },
@@ -182191,9 +182196,9 @@
         "server3": ""
       },
       "S1EP4": {
-        "server1": "http://cdn5.discoveryftp.net/Foreign%20Tv%20Series/Ranking%20of%20Kings%20(2021)/Season%201/Ranking%20of%20Kings%20-%20S01E02.mkv",
-        "server2": ",",
-        "server3": ","
+        "server1": "https://storage.hindiflix.cc/all_videos/Rankng-Of-Kngs-01/RNKNGKNG-S01E04-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
       },
       "S1EP5": {
         "server1": "http://cdn2.discoveryftp.net/Dubbed%20Tv%20Series/Ranking%20of%20Kings%20(2021)/Season%201/Ranking.Of.Kings.S01E03.1080p.10bit.HIN-ENG.x265.ESub-KatmovieHD.tw.mkv",
