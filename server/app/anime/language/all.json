@@ -155538,78 +155538,7 @@
     "category": "",
     "country": "",
     "language": "",
-    "episodes": {
-      "S1EP1": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/The%20Detective%20Is%20Already%20Dead%20(Tantei%20wa%20Mou,%20Shindeiru.)%20(2021)/Season%201/NCED.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP2": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/The%20Detective%20Is%20Already%20Dead%20(Tantei%20wa%20Mou,%20Shindeiru.)%20(2021)/Season%201/[Reza]%20The%20Detective%20is%20Already%20Dead%20-%20S01E01.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP3": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/The%20Detective%20Is%20Already%20Dead%20(Tantei%20wa%20Mou,%20Shindeiru.)%20(2021)/Season%201/NCOP.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP4": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/The%20Detective%20Is%20Already%20Dead%20(Tantei%20wa%20Mou,%20Shindeiru.)%20(2021)/Season%201/[Reza]%20The%20Detective%20is%20Already%20Dead%20-%20S01E02.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP5": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/The%20Detective%20Is%20Already%20Dead%20(Tantei%20wa%20Mou,%20Shindeiru.)%20(2021)/Season%201/[Reza]%20The%20Detective%20is%20Already%20Dead%20-%20S01E03.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP6": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/The%20Detective%20Is%20Already%20Dead%20(Tantei%20wa%20Mou,%20Shindeiru.)%20(2021)/Season%201/[Reza]%20The%20Detective%20is%20Already%20Dead%20-%20S01E04.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP7": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/The%20Detective%20Is%20Already%20Dead%20(Tantei%20wa%20Mou,%20Shindeiru.)%20(2021)/Season%201/[Reza]%20The%20Detective%20is%20Already%20Dead%20-%20S01E05.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP8": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/The%20Detective%20Is%20Already%20Dead%20(Tantei%20wa%20Mou,%20Shindeiru.)%20(2021)/Season%201/[Reza]%20The%20Detective%20is%20Already%20Dead%20-%20S01E06.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP9": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/The%20Detective%20Is%20Already%20Dead%20(Tantei%20wa%20Mou,%20Shindeiru.)%20(2021)/Season%201/[Reza]%20The%20Detective%20is%20Already%20Dead%20-%20S01E07.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP10": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/The%20Detective%20Is%20Already%20Dead%20(Tantei%20wa%20Mou,%20Shindeiru.)%20(2021)/Season%201/[Reza]%20The%20Detective%20is%20Already%20Dead%20-%20S01E08.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP11": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/The%20Detective%20Is%20Already%20Dead%20(Tantei%20wa%20Mou,%20Shindeiru.)%20(2021)/Season%201/[Reza]%20The%20Detective%20is%20Already%20Dead%20-%20S01E09.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP12": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/The%20Detective%20Is%20Already%20Dead%20(Tantei%20wa%20Mou,%20Shindeiru.)%20(2021)/Season%201/[Reza]%20The%20Detective%20is%20Already%20Dead%20-%20S01E10.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP13": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/The%20Detective%20Is%20Already%20Dead%20(Tantei%20wa%20Mou,%20Shindeiru.)%20(2021)/Season%201/[Reza]%20The%20Detective%20is%20Already%20Dead%20-%20S01E11.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP14": {
-        "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/The%20Detective%20Is%20Already%20Dead%20(Tantei%20wa%20Mou,%20Shindeiru.)%20(2021)/Season%201/[Reza]%20The%20Detective%20is%20Already%20Dead%20-%20S01E12.mkv",
-        "server2": ",",
-        "server3": ","
-      }
-    }
+    "episodes": {}
   },
   {
     "name": "The Devil Is a Part-Timer! (Hataraku Maou-sama!)",
