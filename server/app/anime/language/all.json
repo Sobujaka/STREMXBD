@@ -177417,45 +177417,6 @@
     }
   },
   {
-    "name": "Sampurna",
-    "image": "https://image.tmdb.org/t/p/original/5Lt1Z7AhDuNKID0QT5cT4vdB8lK.jpg",
-    "category": "",
-    "country": "kolkata",
-    "language": "Bengali",
-    "episodes": {
-      "S1EP1": {
-        "server1": "http://cdn2.discoveryftp.net/Bangla%20Web%20Series/Sampurna%20(2022)/Season%201/desampurna_ep_01_r1_1080_SHAKAL.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP2": {
-        "server1": "http://cdn2.discoveryftp.net/Bangla%20Web%20Series/Sampurna%20(2022)/Season%201/desampurna_ep_02_1080_SHAKAL.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP3": {
-        "server1": "http://cdn2.discoveryftp.net/Bangla%20Web%20Series/Sampurna%20(2022)/Season%201/desampurna_ep_03_r1_1080_SHAKAL.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP4": {
-        "server1": "http://cdn2.discoveryftp.net/Bangla%20Web%20Series/Sampurna%20(2022)/Season%201/desampurna_ep_04_r1_1080_SHAKAL.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP5": {
-        "server1": "http://cdn2.discoveryftp.net/Bangla%20Web%20Series/Sampurna%20(2022)/Season%201/desampurna_ep_05_r1_1080_SHAKAL.mkv",
-        "server2": ",",
-        "server3": ","
-      },
-      "S1EP6": {
-        "server1": "http://cdn2.discoveryftp.net/Bangla%20Web%20Series/Sampurna%20(2022)/Season%201/desampurna_ep_06_r1_1080_SHAKAL.mkv",
-        "server2": ",",
-        "server3": ","
-      }
-    }
-  },
-  {
     "name": "Shikarpur",
     "image": "https://media.kitsu.app/anime/poster_images/6903/large.jpg",
     "category": "",
