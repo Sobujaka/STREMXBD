@@ -39558,10 +39558,12 @@
     "title": "Bean",
     "image": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%281997%29%201080p/Bean%20%281997%29%201080p/a_AL_.jpg",
     "category": "Movies",
-    "country": "",
+    "country": "USA",
     "url-server1": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%281997%29%201080p/Bean%20%281997%29%201080p/Bean%20%281997%29%201080p%20BluRay%20x265%20HEVC%2010bit%20AAC%205.1%20ESub-pav69.mkv",
     "url-server2": "",
-    "url-server3": ""
+    "url-server3": "",
+    "name": "Bean",
+    "language": "English"
   },
   {
     "title": "Boogie Nights",
