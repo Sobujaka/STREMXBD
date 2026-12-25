@@ -1,5 +1,19 @@
 [
   {
+    "name": "My Hero Academia",
+    "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1790326699-9453-78745.jpg",
+    "category": "Animation",
+    "country": "Japan",
+    "language": "Hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/My-Hero-Academia-S01/HROACDM-S01E01-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "After School Dice Club",
     "image": "https://i0.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1789795566-6911-111624.jpg",
     "country": "Japan",
