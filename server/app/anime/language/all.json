@@ -1,5 +1,18 @@
 [
   {
+    "name": "Cinderella Chef",
+    "image": "https://i0.wp.com/hindiflix.cc/wp-content/uploads/2026/09/56480147.jpg",
+    "country": "Japan",
+    "language": "Hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Cinderella-Chef-S01/CNDRLCHF-S01E01-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "That Time I Got Reincarnated as a Slime",
     "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1788758310-8294-123309.jpg",
     "category": "animation",
