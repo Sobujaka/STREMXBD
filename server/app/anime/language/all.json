@@ -1,5 +1,19 @@
 [
   {
+    "name": "Sparks Of Tomorrow",
+    "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/08/1788121999-9424-158475.jpg",
+    "category": "animation",
+    "country": "Japan",
+    "language": "Hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/0Uncompleted/Sparks.of.Tomorrow-S01/Sparks.of.Tomorrow.S01E01.720p.HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "Cinderella Chef",
     "image": "https://i0.wp.com/hindiflix.cc/wp-content/uploads/2026/09/56480147.jpg",
     "country": "Japan",
