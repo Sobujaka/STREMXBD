@@ -1,5 +1,19 @@
 [
   {
+    "name": "A Couple of Cuckoos",
+    "image": "https://i2.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1788609642-3745-120529.jpg",
+    "category": "animaton",
+    "country": "Japan",
+    "language": "Hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/A-Couple-of-Cuckoos-S01/ACPLOFCUKNS-S01E01-720p-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "Sparks Of Tomorrow",
     "image": "https://tse1.mm.bing.net/th/id/OIP.QqTBPs0X25nIQiMDokD6ugHaJQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     "category": "animation",
