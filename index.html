@@ -2816,7 +2816,16 @@
 
             let result = grouped;
             if (tabName !== 'Live TV') {
-                result = shuffleArray(grouped).sort((a, b) => (b._sortTs || 0) - (a._sortTs || 0));
+                // লেটেস্ট ৯০ দিনের মুভি একসাথে random হয়ে আগে, তারপর পুরোনো মাসগুলো
+                const LATEST_DAYS = 90;
+                const newest = Date.now(); // আজ থেকে হিসাব, সামনের তারিখের মুভিও এই দলে
+                const rankOf = item => {
+                    if (!item._sortTs) return 0; // date না থাকলে শেষে
+                    if (item._sortTs >= newest - LATEST_DAYS * 86400000) return 1e9;
+                    const d = new Date(item._sortTs);
+                    return d.getUTCFullYear() * 12 + d.getUTCMonth();
+                };
+                result = shuffleArray(grouped).sort((a, b) => rankOf(b) - rankOf(a));
             }
 
             tabGroupedCache.set(tabName, result);
@@ -3389,23 +3398,13 @@
             });
             if (langKeys.length === 0) langKeys = ['Unknown'];
 
-            const aiMeta = PlayerAI.detectCountryAndLanguage(item, langKeys[0]);
             let langOptions = langKeys.map(lang => {
                 const fixedOption = normalizeLanguageName(lang);
                 return `<option value="${lang}">${fixedOption}</option>`;
             }).join('');
 
             sidebar.innerHTML = `
-                <div class="player-ai-card">
-                    <div class="player-ai-top">
-                        <span>AI Auto Info</span>
-                        <span class="player-ai-tag">FAST</span>
-                    </div>
-                    <div class="ai-meta-line" id="aiMovieMeta">
-                        <span class="ai-meta-chip">Country: ${aiMeta.country}</span>
-                        <span class="ai-meta-chip">Lang: ${aiMeta.language}</span>
-                    </div>
-                </div>
+                <div class="ai-meta-line" id="movieMeta" style="margin-bottom:12px;"></div>
                 <div class="filter-group"><label>Language</label><select id="movieLangSelect">${langOptions}</select></div>
             `;
             const langSelect = document.getElementById('movieLangSelect');
@@ -3418,10 +3417,10 @@
                     ) || item;
                 }
 
-                const fixedMeta = PlayerAI.detectCountryAndLanguage(currentItem, lang);
-                document.getElementById('aiMovieMeta').innerHTML = `
-                    <span class="ai-meta-chip">Country: ${fixedMeta.country}</span>
-                    <span class="ai-meta-chip">Lang: ${fixedMeta.language}</span>
+                const esc = v => String(v || 'N/A').replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
+                document.getElementById('movieMeta').innerHTML = `
+                    <span class="ai-meta-chip">Country: ${esc(currentItem.country || item.country)}</span>
+                    <span class="ai-meta-chip">Date: ${esc(currentItem.date || currentItem.Date || item.date || item.Date)}</span>
                 `;
 
                 const servers = extractMovieServers(currentItem);
