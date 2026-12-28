@@ -48364,10 +48364,10 @@
     "image": "https://image.tmdb.org/t/p/w500/zgwRTYWEEPivTwjB9S03HtmMcbM.jpg",
     "category": "Action, Adventure, Fantasy",
     "country": "United States",
-    "language": "",
-    "url-server1": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282010%29%201080p/The%20Last%20Airbender%20%282010%29%201080p/The.Last.Airbender.2010.1080p.BluRay.H264.AAC-RARBG.mp4",
-    "url-server2": "",
-    "url-server3": ""
+    "language": "English",
+    "name": "The Last Airbender",
+    "server1": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282010%29%201080p/The%20Last%20Airbender%20%282010%29%201080p/The.Last.Airbender.2010.1080p.BluRay.H264.AAC-RARBG.mp4",
+    "Movie link": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282010%29%201080p/The%20Last%20Airbender%20%282010%29%201080p/The.Last.Airbender.2010.1080p.BluRay.H264.AAC-RARBG.mp4"
   },
   {
     "title": "Edge of Darkness",
@@ -147101,13 +147101,13 @@
   },
   {
     "title": "The Last Airbender",
-    "image": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282010%29/The%20Last%20Airbender%20%282010%29%20720p%20%5BDual%20Audio%5D/alg.jpg",
+    "image": "https://image.tmdb.org/t/p/w500/zgwRTYWEEPivTwjB9S03HtmMcbM.jpg",
     "category": "Action, Adventure, Fantasy",
     "country": "United States",
-    "language": "",
-    "url-server1": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282010%29/The%20Last%20Airbender%20%282010%29%20720p%20%5BDual%20Audio%5D/The%20Last%20Airbender%20%282010%29%20720p%20BluRay%20x264%20ESub%20%5BDual%20Audio%5D%5BHindi%205.1%2BEnglish%205.1%5D%20-%20mkvC.mkv",
-    "url-server2": "",
-    "url-server3": ""
+    "language": "English",
+    "name": "The Last Airbender",
+    "server1": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282010%29%201080p/The%20Last%20Airbender%20%282010%29%201080p/The.Last.Airbender.2010.1080p.BluRay.H264.AAC-RARBG.mp4",
+    "Movie link": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282010%29%201080p/The%20Last%20Airbender%20%282010%29%201080p/The.Last.Airbender.2010.1080p.BluRay.H264.AAC-RARBG.mp4"
   },
   {
     "title": "The Losers",
