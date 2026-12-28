@@ -38,9 +38,7 @@
         "name": "Bijoy TV",
         "tvglogo": "https://tse3.mm.bing.net/th/id/OIP.A4MMLFNJeqBCbORttvHQ3gHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
         "group": "Bangladesh",
-        "url-server1": "https://stream.ottplus.live/live/bijoy_tv_abr/live/bijoy_tv_720/chunks.m3u8",
-        "url-server2": "https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8",
-        "url-server3": ","
+        "url-server1": "https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8"
       },
       {
         "name": "Desh TV",
