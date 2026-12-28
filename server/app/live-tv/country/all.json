@@ -44,9 +44,7 @@
         "name": "Desh TV",
         "tvglogo": "https://images.seeklogo.com/logo-png/60/1/desh-tv-logo-png_seeklogo-606364.png",
         "group": "Bangladesh",
-        "url-server1": "https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8",
-        "url-server2": "https://stream.ottplus.live/live/desh_tv_abr/index.m3u8",
-        "url-server3": ","
+        "url-server1": "https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8"
       },
       {
         "name": "Bangla TV",
