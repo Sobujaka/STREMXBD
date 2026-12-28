@@ -1,5 +1,19 @@
 [
   {
+    "name": "The Worlds Finest Assassin",
+    "image": "https://i2.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1790657186-5333-117620.jpg",
+    "category": "animation",
+    "country": "Japan",
+    "language": "Hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/00000voezipvideos/The-Worlds-Finest-Assassin-S01/The.Worlds.Finest.Assassin-S01E01-720p-HIN-ENG-JAP-HindiFlix.mp4",
+        "server2": "",
+        "server3": ""
+      }
+    }
+  },
+  {
     "name": "A Couple of Cuckoos",
     "image": "https://i2.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1788609642-3745-120529.jpg",
     "category": "animaton",
