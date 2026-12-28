@@ -17,8 +17,7 @@
         "tvglogo": "https://tse4.mm.bing.net/th/id/OIP.3Hmvj3Qx8TktwIIf5YZh6gHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
         "group": "ALL",
         "url-server1": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8",
-        "url-server2": "https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8",
-        "url-server3": ","
+        "url-server2": "https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8"
       },
       {
         "name": "Channel 24",
@@ -72,7 +71,7 @@
         "name": "Asian TV",
         "tvglogo": "https://s3.aynaott.com/storage/5282cec3a2e9349b750540d658cf1b6c",
         "group": "Bangla",
-        "url-server1": "https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8",
+        "url-server1": "https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8",
         "url-server2": "https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/tracks-v1a1/mono.ts.m3u8",
         "url-server3": "https://stream.ottplus.live/live/asian_tv_abr/index.m3u8"
       },
@@ -160,7 +159,7 @@
         "name": "ATN News",
         "tvglogo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-news-e0442addb4.png",
         "group": "News",
-        "url-server1": "https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8",
+        "url-server1": "https://tvsen6.aynaott.com/da6WMXAk/index.m3u8",
         "url-server2": ",",
         "url-server3": ","
       },
@@ -168,7 +167,7 @@
         "name": "ATN Bangla",
         "tvglogo": "https://images.seeklogo.com/logo-png/53/1/atn-bangla-logo-png_seeklogo-537053.png",
         "group": "ALL",
-        "url-server1": "https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8",
+        "url-server1": "https://tvsen5.aynaott.com/atnbangla/index.m3u8",
         "url-server2": ",",
         "url-server3": ","
       },
