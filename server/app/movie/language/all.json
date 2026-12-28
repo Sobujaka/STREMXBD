@@ -371,13 +371,13 @@
   },
   {
     "title": "198 Wild Tales",
-    "image": "",
+    "image": "https://tse1.mm.bing.net/th/id/OIP.ifsmc4giCksbVDBI9aPv0AHaLH?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     "category": "IMDb Top-250 Movies",
     "country": "",
     "language": "",
-    "url-server1": "http://172.16.50.14/DHAKA-FLIX-14/IMDb%20Top-250%20Movies/198.%20Wild%20Tales%20%282014%29%201080p/Wild%20Tales%20%282014%29%20Spanish%201080p%20BluRay%20x265%20HEVC%2010bit%20AAC%205.1%20MSubs-Tigole.mkv",
-    "url-server2": "",
-    "url-server3": ""
+    "name": "Wild Tales",
+    "server1": "http://172.16.50.14/DHAKA-FLIX-14/IMDb%20Top-250%20Movies/198.%20Wild%20Tales%20%282014%29%201080p/Wild%20Tales%20%282014%29%20Spanish%201080p%20BluRay%20x265%20HEVC%2010bit%20AAC%205.1%20MSubs-Tigole.mkv",
+    "Movie link": "http://172.16.50.14/DHAKA-FLIX-14/IMDb%20Top-250%20Movies/198.%20Wild%20Tales%20%282014%29%201080p/Wild%20Tales%20%282014%29%20Spanish%201080p%20BluRay%20x265%20HEVC%2010bit%20AAC%205.1%20MSubs-Tigole.mkv"
   },
   {
     "title": "089 Oppenheimer",
