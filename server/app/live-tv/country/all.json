@@ -156,9 +156,7 @@
         "name": "ATN News",
         "tvglogo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-news-e0442addb4.png",
         "group": "News",
-        "url-server1": "https://tvsen6.aynaott.com/da6WMXAk/index.m3u8",
-        "url-server2": ",",
-        "url-server3": ","
+        "url-server1": "https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8"
       },
       {
         "name": "ATN Bangla",
