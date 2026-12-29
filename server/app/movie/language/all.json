@@ -132224,10 +132224,10 @@
     "image": "https://image.tmdb.org/t/p/w500/aLVkiINlIeCkcZIzb7XHzPYgO6L.jpg",
     "category": "",
     "country": "",
-    "language": "",
-    "url-server1": "http://ftp.ctgfun.com/English/Moana.2.720p.TELESYNC.x264%20%5BDDN%5D/Moana.2.720p.TELESYNC.x264%20%5BDDN%5D.mp4.mp4",
-    "url-server2": "",
-    "url-server3": ""
+    "language": "English",
+    "name": "Moana 2",
+    "server1": "http://ftp.ctgfun.com/English/Moana.2.720p.TELESYNC.x264%20%5BDDN%5D/Moana.2.720p.TELESYNC.x264%20%5BDDN%5D.mp4.mp4",
+    "Movie link": "http://ftp.ctgfun.com/English/Moana.2.720p.TELESYNC.x264%20%5BDDN%5D/Moana.2.720p.TELESYNC.x264%20%5BDDN%5D.mp4.mp4"
   },
   {
     "title": "Mortal Kombat II",
