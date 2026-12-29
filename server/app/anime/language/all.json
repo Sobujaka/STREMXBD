@@ -1,5 +1,62 @@
 [
   {
+    "name": "Zenshu",
+    "image": "https://i2.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1788762174-6348-146841.jpg",
+    "category": "animation",
+    "country": "Japan",
+    "language": "Hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/ZENSHU-S01/HindiFlixZNU.S01E01.mp4",
+        "server2": ""
+      },
+      "S1EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/ZENSHU-S01/HindiFlixZNU.S01E02.mp4",
+        "server2": ""
+      },
+      "S1EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/ZENSHU-S01/HindiFlixZNU.S01E03.mp4",
+        "server2": ""
+      },
+      "S1EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/ZENSHU-S01/HindiFlixZNU.S01E04.mp4",
+        "server2": ""
+      },
+      "S1EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/ZENSHU-S01/HindiFlixZNU.S01E05.mp4",
+        "server2": ""
+      },
+      "S1EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/ZENSHU-S01/HindiFlixZNU.S01E06.mp4",
+        "server2": ""
+      },
+      "S1EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/ZENSHU-S01/HindiFlixZNU.S01E07.mp4",
+        "server2": ""
+      },
+      "S1EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/ZENSHU-S01/HindiFlixZNU.S01E08.mp4",
+        "server2": ""
+      },
+      "S1EP9": {
+        "server1": "https://storage.hindiflix.cc/all_videos/ZENSHU-S01/HindiFlixZNU.S01E09.mp4",
+        "server2": ""
+      },
+      "S1EP10": {
+        "server1": "https://storage.hindiflix.cc/all_videos/ZENSHU-S01/HindiFlixZNU.S01E010.mp4",
+        "server2": ""
+      },
+      "S1EP11": {
+        "server1": "https://storage.hindiflix.cc/all_videos/ZENSHU-S01/HindiFlixZNU.S01E11.mp4",
+        "server2": ""
+      },
+      "S1EP12": {
+        "server1": "https://storage.hindiflix.cc/all_videos/ZENSHU-S01/HindiFlixZNU.S01E12.mp4",
+        "server2": ""
+      }
+    }
+  },
+  {
     "name": "The Worlds Finest Assassin",
     "image": "https://i2.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1790657186-5333-117620.jpg",
     "category": "animation",
