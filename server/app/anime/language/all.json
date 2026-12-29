@@ -263605,9 +263605,9 @@
   {
     "name": "My Happy Marriage",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/569/1423325.jpg",
-    "category": "",
-    "country": "",
-    "language": "",
+    "category": "animation",
+    "country": "Japan",
+    "language": "English",
     "episodes": {
       "S1EP1": {
         "server1": "http://cdn2.discoveryftp.net/Animation%20Tv%20Series/My%20Happy%20Marriage%20(2023)/Season%201/My%20Happy%20Marriage%20S1%20E01.mkv",
