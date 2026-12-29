@@ -1,5 +1,62 @@
 [
   {
+    "name": "Clevatess",
+    "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1789841477-6252-150593.jpg",
+    "category": "animation",
+    "country": "Japan",
+    "language": "Hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Clevatess-S01/Clevatess.S01E01.720p.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": ""
+      },
+      "S1EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Clevatess-S01/Clevatess.S01E02.720p.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": ""
+      },
+      "S1EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Clevatess-S01/Clevatess.S01E03.720p.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": ""
+      },
+      "S1EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Clevatess-S01/Clevatess.S01E04.720p.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": ""
+      },
+      "S1EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Clevatess-S01/Clevatess.S01E05.720p.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": ""
+      },
+      "S1EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Clevatess-S01/Clevatess.S01E06.720p.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": ""
+      },
+      "S1EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Clevatess-S01/Clevatess.S01E07.720p.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": ""
+      },
+      "S1EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Clevatess-S01/Clevatess.S01E08.720p.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": ""
+      },
+      "S1EP9": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Clevatess-S01/Clevatess.S01E09.720p.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": ""
+      },
+      "S1EP10": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Clevatess-S01/Clevatess.S01E10.720p.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": ""
+      },
+      "S1EP11": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Clevatess-S01/Clevatess.S01E11.720p.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": ""
+      },
+      "S1EP12": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Clevatess-S01/Clevatess.S01E12.720p.HIN-ENG-JAP.x265.ESub-HindiFlix.mp4",
+        "server2": ""
+      }
+    }
+  },
+  {
     "name": "The Ancient Magus’ Bride",
     "image": "https://i1.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1788760255-1812-88476.jpg",
     "category": "animation",
