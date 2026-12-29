@@ -84454,10 +84454,10 @@
     "image": "https://image.tmdb.org/t/p/w500/3s3WvpKPXXeKAPketDDqiQTi20S.jpg",
     "category": "Comedy, Family, Fantasy, Animation",
     "country": "United States",
-    "language": "",
-    "url-server1": "http://172.16.50.14/DHAKA-FLIX-14/Animation%20Movies/%282007%29/Alvin%20and%20the%20Chipmunks%20%282007%29%20720p/Alvin.And.The.Chipmunks.2007.720p.BluRay.x264.%5BYTS.AG%5D.mp4",
-    "url-server2": "",
-    "url-server3": ""
+    "language": "English",
+    "name": "Alvin and the Chipmunks",
+    "server1": "http://172.16.50.14/DHAKA-FLIX-14/Animation%20Movies/%282007%29/Alvin%20and%20the%20Chipmunks%20%282007%29%20720p/Alvin.And.The.Chipmunks.2007.720p.BluRay.x264.%5BYTS.AG%5D.mp4",
+    "Movie link": "http://172.16.50.14/DHAKA-FLIX-14/Animation%20Movies/%282007%29/Alvin%20and%20the%20Chipmunks%20%282007%29%20720p/Alvin.And.The.Chipmunks.2007.720p.BluRay.x264.%5BYTS.AG%5D.mp4"
   },
   {
     "title": "Around the World in 80 Days",
