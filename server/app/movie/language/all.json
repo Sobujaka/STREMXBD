@@ -203556,10 +203556,10 @@
     "image": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282017%29/Dear%20Dictator%20%282017%29%20720p/a0_AL_.jpg",
     "category": "Comedy",
     "country": "United States",
-    "language": "",
-    "url-server1": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282017%29/Dear%20Dictator%20%282017%29%20720p/Dear.Dictator.2017.720p.BRRip.MkvCage.Com.mkv",
-    "url-server2": "",
-    "url-server3": ""
+    "language": "English",
+    "name": "Dear Dictator",
+    "server1": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282017%29/Dear%20Dictator%20%282017%29%20720p/Dear.Dictator.2017.720p.BRRip.MkvCage.Com.mkv",
+    "Movie link": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282017%29/Dear%20Dictator%20%282017%29%20720p/Dear.Dictator.2017.720p.BRRip.MkvCage.Com.mkv"
   },
   {
     "title": "Death Note",
@@ -211313,13 +211313,13 @@
   },
   {
     "title": "Dear Dictator",
-    "image": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282018%29/Dear%20Dictator%20%282018%29%20720p%20WEBRip/a_AL_.jpg",
+    "image": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282017%29/Dear%20Dictator%20%282017%29%20720p/a0_AL_.jpg",
     "category": "Comedy",
     "country": "United States",
-    "language": "",
-    "url-server1": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282018%29/Dear%20Dictator%20%282018%29%20720p%20WEBRip/Dear%20Dictator%202018%20720p%20WEB-DL%20700MB%20MkvCage.mkv",
-    "url-server2": "",
-    "url-server3": ""
+    "language": "English",
+    "name": "Dear Dictator",
+    "server1": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282017%29/Dear%20Dictator%20%282017%29%20720p/Dear.Dictator.2017.720p.BRRip.MkvCage.Com.mkv",
+    "Movie link": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282017%29/Dear%20Dictator%20%282017%29%20720p/Dear.Dictator.2017.720p.BRRip.MkvCage.Com.mkv"
   },
   {
     "title": "Death Kiss",
