@@ -1,5 +1,218 @@
 [
   {
+    "name": "Black Clover",
+    "image": "https://i2.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1788616906-8713-88336.jpg",
+    "category": "animation",
+    "country": "Japan",
+    "language": "Hindi",
+    "episodes": {
+      "S1EP1": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E01.mp4",
+        "server2": ""
+      },
+      "S1EP2": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E02.mp4",
+        "server2": ""
+      },
+      "S1EP3": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E03.mp4",
+        "server2": ""
+      },
+      "S1EP4": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E04.mp4",
+        "server2": ""
+      },
+      "S1EP5": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E05.mp4",
+        "server2": ""
+      },
+      "S1EP6": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E06.mp4",
+        "server2": ""
+      },
+      "S1EP7": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E07.mp4",
+        "server2": ""
+      },
+      "S1EP8": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E08.mp4",
+        "server2": ""
+      },
+      "S1EP9": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E09.mp4",
+        "server2": ""
+      },
+      "S1EP10": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E10.mp4",
+        "server2": ""
+      },
+      "S1EP11": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E11.mp4",
+        "server2": ""
+      },
+      "S1EP12": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E12.mp4",
+        "server2": ""
+      },
+      "S1EP13": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E13.mp4",
+        "server2": ""
+      },
+      "S1EP14": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E14.mp4",
+        "server2": ""
+      },
+      "S1EP15": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E15.mp4",
+        "server2": ""
+      },
+      "S1EP16": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E16.mp4",
+        "server2": ""
+      },
+      "S1EP17": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E17.mp4",
+        "server2": ""
+      },
+      "S1EP18": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E18.mp4",
+        "server2": ""
+      },
+      "S1EP19": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E19.mp4",
+        "server2": ""
+      },
+      "S1EP20": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E20.mp4",
+        "server2": ""
+      },
+      "S1EP21": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E21.mp4",
+        "server2": ""
+      },
+      "S1EP22": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E22.mp4",
+        "server2": ""
+      },
+      "S1EP23": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E23.mp4",
+        "server2": ""
+      },
+      "S1EP24": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E24.mp4",
+        "server2": ""
+      },
+      "S1EP25": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E25.mp4",
+        "server2": ""
+      },
+      "S1EP26": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E26.mp4",
+        "server2": ""
+      },
+      "S1EP27": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E27.mp4",
+        "server2": ""
+      },
+      "S1EP28": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E28.mp4",
+        "server2": ""
+      },
+      "S1EP29": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E29.mp4",
+        "server2": ""
+      },
+      "S1EP30": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E30.mp4",
+        "server2": ""
+      },
+      "S1EP31": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E31.mp4",
+        "server2": ""
+      },
+      "S1EP32": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E32.mp4",
+        "server2": ""
+      },
+      "S1EP33": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E33.mp4",
+        "server2": ""
+      },
+      "S1EP34": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E34.mp4",
+        "server2": ""
+      },
+      "S1EP35": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E35.mp4",
+        "server2": ""
+      },
+      "S1EP36": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E36.mp4",
+        "server2": ""
+      },
+      "S1EP37": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E37.mp4",
+        "server2": ""
+      },
+      "S1EP38": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E38.mp4",
+        "server2": ""
+      },
+      "S1EP39": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E39.mp4",
+        "server2": ""
+      },
+      "S1EP40": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E40.mp4",
+        "server2": ""
+      },
+      "S1EP41": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E41.mp4",
+        "server2": ""
+      },
+      "S1EP42": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E42.mp4",
+        "server2": ""
+      },
+      "S1EP43": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E43.mp4",
+        "server2": ""
+      },
+      "S1EP44": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E44.mp4",
+        "server2": ""
+      },
+      "S1EP45": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E45.mp4",
+        "server2": ""
+      },
+      "S1EP46": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E46.mp4",
+        "server2": ""
+      },
+      "S1EP47": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E47.mp4",
+        "server2": ""
+      },
+      "S1EP48": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E48.mp4",
+        "server2": ""
+      },
+      "S1EP49": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E49.mp4",
+        "server2": ""
+      },
+      "S1EP50": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E50.mp4",
+        "server2": ""
+      },
+      "S1EP51": {
+        "server1": "https://storage.hindiflix.cc/all_videos/Black-Clover-S01/HindiFlixBLC.S01E51.mp4",
+        "server2": ""
+      }
+    }
+  },
+  {
     "name": "Clevatess",
     "image": "https://i3.wp.com/hindiflix.cc/wp-content/uploads/2026/09/1789841477-6252-150593.jpg",
     "category": "animation",
