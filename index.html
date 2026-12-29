@@ -2653,7 +2653,7 @@
                         loadedData = parsedCache;
                         populateDropdowns();
                         applyFilters();
-                        checkAndRestorePlayerFromHash();
+                        restorePlayerWhenReady();
                         hasCache = true;
                     }
                 }
@@ -2709,7 +2709,7 @@
                 if (document.getElementById('player-view').style.display !== 'block') {
                     populateDropdowns();
                     applyFilters();
-                    if (!hasCache) checkAndRestorePlayerFromHash();
+                    if (!hasCache) restorePlayerWhenReady();
                 }
             }
         }
@@ -3285,6 +3285,43 @@
             }, 90);
         }, { passive: true });
 
+        // ===== Resume (refresh korle ager jaiga) =====
+        const RESUME_KEY = 'playerResumeV1';
+        let posKey = '', resumeAt = 0, lastPosSave = 0;
+        function readResume() {
+            try { const d = JSON.parse(localStorage.getItem(RESUME_KEY)) || {}; return { sel: d.sel || {}, pos: d.pos || {} }; }
+            catch (_) { return { sel: {}, pos: {} }; }
+        }
+        function writeResume(d) {
+            const keys = Object.keys(d.pos);
+            if (keys.length > 200) keys.sort((a, b) => d.pos[a].at - d.pos[b].at).slice(0, keys.length - 200).forEach(k => delete d.pos[k]);
+            try { localStorage.setItem(RESUME_KEY, JSON.stringify(d)); } catch (_) {}
+        }
+        function getSel() { return currentPlayingItem ? (readResume().sel[getItemKey(currentPlayingItem)] || {}) : {}; }
+        function saveSel(patch) {
+            if (!currentPlayingItem) return;
+            const d = readResume(), k = getItemKey(currentPlayingItem);
+            d.sel[k] = Object.assign({}, d.sel[k], patch);
+            writeResume(d);
+        }
+        function savePosition() {
+            if (!artInstance || !posKey) return;
+            const t = artInstance.currentTime, dur = artInstance.duration;
+            if (!isFinite(dur) || dur <= 0 || t < 5) return; // live stream save hoy na
+            const d = readResume();
+            if (t > dur * 0.95) delete d.pos[posKey];
+            else d.pos[posKey] = { t: t, at: Date.now() };
+            writeResume(d);
+        }
+        window.addEventListener('pagehide', savePosition);
+        document.addEventListener('visibilitychange', () => { if (document.hidden) savePosition(); });
+
+        // Artplayer/hls.js (defer) load howar por player restore
+        function restorePlayerWhenReady() {
+            if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', checkAndRestorePlayerFromHash, { once: true });
+            else checkAndRestorePlayerFromHash();
+        }
+
         function checkAndRestorePlayerFromHash() {
             if (window.location.hash.startsWith('#player')) {
                 try {
@@ -3428,8 +3465,9 @@
                 playWithServers(servers, titleText, 0);
             }
 
-            langSelect.onchange = (e) => playSelectedLanguage(e.target.value);
-            if (langKeys.length > 0) playSelectedLanguage(langKeys[0]);
+            langSelect.onchange = (e) => { saveSel({ lang: e.target.value }); playSelectedLanguage(e.target.value); };
+            const savedLang = langKeys.includes(getSel().lang) ? getSel().lang : langKeys[0];
+            if (langKeys.length > 0) { langSelect.value = savedLang; playSelectedLanguage(savedLang); }
         }
 
         function setupMusicPlayer(item, sidebar) {
@@ -3612,23 +3650,28 @@
                         btn.innerText = epData.epName;
                         btn.onclick = () => {
                             currentEpisodeIndex = index;
+                            saveSel({ lang: selectedLang, season: selectedSeason, ep: epData.epName });
                             document.querySelectorAll('.ep-btn').forEach((b, idx) => b.classList.toggle('active', idx === index));
                             const title = formatCleanTitleMax30Chars(activeItem.title || activeItem.name);
                             playWithServers(epData.servers, title, 0);
                         };
                         epGrid.appendChild(btn);
-                        if (index === 0) btn.click();
                     });
+                    const sel = getSel();
+                    const savedIdx = sel.season === selectedSeason ? currentPlaylistEpisodes.findIndex(x => x.epName === sel.ep) : -1;
+                    const startBtn = epGrid.children[Math.max(savedIdx, 0)];
+                    if (startBtn) startBtn.click();
                 }
 
                 seasonSelect.onchange = (e) => renderEpisodes(e.target.value);
-                const defaultSeason = sortedSeasonKeys.includes('S1') ? 'S1' : (sortedSeasonKeys[0] || 'S1');
+                const defaultSeason = sortedSeasonKeys.includes(getSel().season) ? getSel().season : sortedSeasonKeys.includes('S1') ? 'S1' : (sortedSeasonKeys[0] || 'S1');
                 seasonSelect.value = defaultSeason;
                 renderEpisodes(defaultSeason);
             }
 
             langSelect.onchange = (e) => loadSeriesContent(e.target.value);
-            if (langKeys.length > 0) loadSeriesContent(langKeys[0]);
+            const startLang = langKeys.includes(getSel().lang) ? getSel().lang : langKeys[0];
+            if (langKeys.length > 0) { langSelect.value = startLang; loadSeriesContent(startLang); }
         }
 
         function getDynamicLiveTVCountries(clickedItem) {
@@ -3697,7 +3740,7 @@
 
             window.liveTvCountryBuckets = dynamicCountries;
             const countrySelectEl = document.getElementById('liveTvCountrySelect');
-            const initialKey = defaultCountryName.toLowerCase();
+            const initialKey = getSel().country || defaultCountryName.toLowerCase();
             if (dynamicCountries.some(c => c.name.toLowerCase() === initialKey)) {
                 countrySelectEl.value = initialKey;
             }
@@ -3780,7 +3823,8 @@
         function renderChannels(group) {
             const container = document.getElementById('channelList');
             container.innerHTML = '';
-            let isFirst = true;
+            let startDiv = null;
+            const savedChannel = getSel().channel;
 
             Object.values(window.currentChannels).forEach(ch => {
                 if (group === 'all' || ch.group === group) {
@@ -3789,16 +3833,18 @@
                     div.onclick = () => {
                         document.querySelectorAll('.channel-item').forEach(c => c.classList.remove('active'));
                         div.classList.add('active');
+                        saveSel({ country: document.getElementById('liveTvCountrySelect').value, channel: ch.name });
                         playWithServers(ch.servers, formatCleanTitleMax30Chars(ch.name), 0);
                     };
                     div.innerHTML = `<img src="${ch.tvglogo}" alt="${ch.name}" loading="lazy"><span>${ch.name}</span>`;
                     container.appendChild(div);
-                    if (isFirst) { div.click(); isFirst = false; }
+                    if (!startDiv || ch.name === savedChannel) startDiv = div;
                 }
             });
+            if (startDiv) startDiv.click();
         }
 
-        function playWithServers(servers, title, activeIndex = 0) {
+        function playWithServers(servers, title, activeIndex = 0, userPicked = false) {
             const titleContainer = document.getElementById('videoTitle');
             const cleanShortTitle = formatCleanTitleMax30Chars(title);
 
@@ -3811,6 +3857,11 @@
                 destroyPlayers();
                 return;
             }
+
+            const mediaId = servers[0].url;
+            const sel = getSel();
+            if (userPicked) saveSel({ server: activeIndex, media: mediaId });
+            else if (sel.media === mediaId && servers[sel.server]) activeIndex = sel.server;
 
             let buttonsHTML = '';
             if (servers.length > 0) {
@@ -3830,10 +3881,14 @@
             updatePlayerFavIcon();
 
             window.switchServer = (index) => {
-                playWithServers(servers, cleanShortTitle, index);
+                savePosition();
+                playWithServers(servers, cleanShortTitle, index, true);
             };
 
             const currentServer = servers[activeIndex];
+            savePosition(); // ager episode/server er jaiga
+            destroyPlayers();
+            posKey = currentPlayingItem && currentPlayingItem.type !== 'tv-channel' ? mediaId : '';
             loadVideo(currentServer.url, cleanShortTitle);
         }
 
@@ -3844,6 +3899,7 @@
         }
 
         function destroyPlayers() {
+            savePosition();
             if (hlsInstance) {
                 hlsInstance.destroy();
                 hlsInstance = null;
@@ -3893,6 +3949,7 @@
                 return;
             }
 
+            resumeAt = posKey ? (readResume().pos[posKey]?.t || 0) : 0;
             const isHls = lowerUrl.includes('.m3u8');
             const isProxyStream = lowerUrl.includes('workers.dev') || lowerUrl.includes('/stream') || isHls;
             const isDirectVideo = /\.(mp4|mkv|webm|m4v)(\?|#|$)/i.test(lowerUrl);
@@ -3910,9 +3967,9 @@
                     autoplay: true,
                     playsInline: true,
                     pip: true,
-                    screenshot: !isMobile,
+                    screenshot: false,
                     fullscreen: true,
-                    fullscreenWeb: true,
+                    fullscreenWeb: false,
                     theme: '#3b82f6',
                     customType: {
                         m3u8: function (video, videoUrl) {
@@ -3924,6 +3981,7 @@
                             if (window.Hls && Hls.isSupported()) {
                                 hlsInstance = new Hls({
                                     enableWorker: true,
+                                    startPosition: resumeAt || -1,
                                     lowLatencyMode: false,
                                     backBufferLength: 30,
                                     maxBufferLength: 20,
@@ -3955,6 +4013,17 @@
                         }
                     }
                 });
+
+                let resumed = false;
+                artInstance.on('video:loadedmetadata', () => {
+                    if (resumed) return;
+                    resumed = true;
+                    if (resumeAt > 0 && resumeAt < artInstance.duration) artInstance.currentTime = resumeAt;
+                });
+                artInstance.on('video:timeupdate', () => {
+                    if (resumed && Date.now() - lastPosSave > 3000) { lastPosSave = Date.now(); savePosition(); }
+                });
+                artInstance.on('video:pause', savePosition);
 
                 artInstance.on('ready', () => {
                     if (isMobile) {
