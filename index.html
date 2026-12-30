@@ -1119,6 +1119,11 @@
             .episodes-grid { grid-template-columns: repeat(4, 1fr); }
             .brand-title { font-size: 20px; }
         }
+
+        /* Video side er faka jayga bondho: video puro box cover korbe */
+        .artplayer-app .art-video-player:not(.art-fullscreen):not(.art-fullscreen-web) .art-video {
+            object-fit: cover !important;
+        }
     </style>
 </head>
 <body>
