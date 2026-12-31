@@ -2774,6 +2774,89 @@
             }).join(' ');
         }
 
+        /* ================= COUNTRY WISE SORTING ================= */
+        // Desh code: [bhasha (age theke pore), nijer desh + pasher desh]
+        const GEO_PREFS = {
+            BD: [['bangla', 'bengali', 'hindi'], ['bangladesh', 'india', 'pakistan', 'nepal', 'myanmar']],
+            IN: [['hindi', 'bengali', 'bangla', 'tamil', 'telugu', 'malayalam', 'kannada'], ['india', 'bangladesh', 'pakistan', 'nepal', 'sri lanka']],
+            PK: [['urdu', 'punjabi', 'hindi'], ['pakistan', 'india', 'afghanistan', 'iran']],
+            NP: [['nepali', 'hindi'], ['nepal', 'india', 'china']],
+            US: [['english', 'spanish'], ['usa', 'canada', 'mexico']],
+            CA: [['english', 'french'], ['canada', 'usa']],
+            GB: [['english'], ['uk', 'ireland', 'france']],
+            SA: [['arabic', 'english', 'hindi'], ['saudi arabia', 'uae', 'qatar', 'kuwait', 'oman', 'egypt']],
+            AE: [['arabic', 'english', 'hindi', 'urdu'], ['uae', 'saudi arabia', 'oman', 'qatar']],
+            MY: [['malay', 'english', 'chinese', 'tamil'], ['malaysia', 'singapore', 'indonesia', 'thailand']],
+            JP: [['japanese'], ['japan', 'south korea', 'china']],
+            KR: [['korean'], ['south korea', 'japan', 'china']],
+            CN: [['chinese', 'mandarin'], ['china', 'hong kong', 'taiwan']]
+        };
+        // Sob desh: [official bhasha, nijer desh + border-er desh]. Data: world-countries (ODbL)
+        const WORLD_GEO = {"AW":[["dutch","papiamento"],["aruba"]],"AF":[["dari","pashto","turkmen"],["afghanistan","iran","pakistan","turkmenistan","uzbekistan","tajikistan","china"]],"AO":[["portuguese"],["angola","republic of the congo","dr congo","zambia","namibia"]],"AI":[["english"],["anguilla"]],"AX":[["swedish"],["åland islands"]],"AL":[["albanian"],["albania","montenegro","greece","north macedonia","kosovo"]],"AD":[["catalan"],["andorra","france","spain"]],"AE":[["arabic"],["uae","oman","saudi arabia"]],"AR":[["guaraní","spanish"],["argentina","bolivia","brazil","chile","paraguay","uruguay"]],"AM":[["armenian"],["armenia","azerbaijan","georgia","iran","türkiye"]],"AS":[["english","samoan"],["american samoa"]],"AQ":[[],["antarctica"]],"TF":[["french"],["french southern and antarctic lands"]],"AG":[["english"],["antigua and barbuda"]],"AU":[["english"],["australia"]],"AT":[["austro-bavarian german"],["austria","czechia","germany","hungary","italy","liechtenstein","slovakia","slovenia","switzerland"]],"AZ":[["azerbaijani","russian"],["azerbaijan","armenia","georgia","iran","russia","türkiye"]],"BI":[["french","kirundi"],["burundi","dr congo","rwanda","tanzania"]],"BE":[["german","french","dutch"],["belgium","france","germany","luxembourg","netherlands"]],"BJ":[["french"],["benin","burkina faso","niger","nigeria","togo"]],"BF":[["french"],["burkina faso","benin","ivory coast","ghana","mali","niger","togo"]],"BD":[["bengali"],["bangladesh","myanmar","india"]],"BG":[["bulgarian"],["bulgaria","greece","north macedonia","romania","serbia","türkiye"]],"BH":[["arabic"],["bahrain"]],"BS":[["english"],["bahamas"]],"BA":[["bosnian","croatian","serbian"],["bosnia and herzegovina","croatia","montenegro","serbia"]],"BL":[["french"],["saint barthélemy"]],"SH":[["english"],["saint helena, ascension and tristan da cunha"]],"BY":[["belarusian","russian"],["belarus","latvia","lithuania","poland","russia","ukraine"]],"BZ":[["belizean creole","english","spanish"],["belize","guatemala","mexico"]],"BM":[["english"],["bermuda"]],"BO":[["aymara","guaraní","quechua","spanish"],["bolivia","argentina","brazil","chile","paraguay","peru"]],"BQ":[["english","dutch","papiamento"],["caribbean netherlands"]],"BR":[["portuguese"],["brazil","argentina","bolivia","colombia","french guiana","guyana","paraguay","peru","suriname","uruguay","venezuela"]],"BB":[["english"],["barbados"]],"BN":[["malay"],["brunei","malaysia"]],"BT":[["dzongkha"],["bhutan","china","india"]],"BV":[["norwegian"],["bouvet island"]],"BW":[["english","tswana"],["botswana","namibia","south africa","zambia","zimbabwe"]],"CF":[["french","sango"],["central african republic","cameroon","chad","dr congo","republic of the congo","south sudan","sudan"]],"CA":[["english","french"],["canada","usa"]],"CC":[["english"],["cocos (keeling) islands"]],"CH":[["french","swiss german","italian","romansh"],["switzerland","austria","france","italy","liechtenstein","germany"]],"CL":[["spanish"],["chile","argentina","bolivia","peru"]],"CN":[["chinese"],["china","afghanistan","bhutan","myanmar","hong kong","india","kazakhstan","nepal","north korea","kyrgyzstan","laos","macau","mongolia","pakistan","russia","tajikistan","vietnam"]],"CI":[["french"],["ivory coast","burkina faso","ghana","guinea","liberia","mali"]],"CM":[["english","french"],["cameroon","central african republic","chad","republic of the congo","equatorial guinea","gabon","nigeria"]],"CD":[["french","kikongo","lingala","tshiluba","swahili"],["dr congo","angola","burundi","central african republic","republic of the congo","rwanda","south sudan","tanzania","uganda","zambia"]],"CG":[["french","kikongo","lingala"],["republic of the congo","angola","cameroon","central african republic","dr congo","gabon"]],"CK":[["english","cook islands māori"],["cook islands"]],"CO":[["spanish"],["colombia","brazil","ecuador","panama","peru","venezuela"]],"KM":[["arabic","french","comorian"],["comoros"]],"CV":[["portuguese"],["cape verde"]],"CR":[["spanish"],["costa rica","nicaragua","panama"]],"CU":[["spanish"],["cuba"]],"CW":[["english","dutch","papiamento"],["curaçao"]],"CX":[["english"],["christmas island"]],"KY":[["english"],["cayman islands"]],"CY":[["greek","turkish"],["cyprus"]],"CZ":[["czech","slovak"],["czechia","austria","germany","poland","slovakia"]],"DE":[["german"],["germany","austria","belgium","czechia","denmark","france","luxembourg","netherlands","poland","switzerland"]],"DJ":[["arabic","french"],["djibouti","eritrea","ethiopia","somalia"]],"DM":[["english"],["dominica"]],"DK":[["danish"],["denmark","germany"]],"DO":[["spanish"],["dominican republic","haiti"]],"DZ":[["arabic"],["algeria","tunisia","libya","niger","western sahara","mauritania","mali","morocco"]],"EC":[["spanish"],["ecuador","colombia","peru"]],"EG":[["arabic"],["egypt","israel","libya","palestine","sudan"]],"ER":[["arabic","english","tigrinya"],["eritrea","djibouti","ethiopia","sudan"]],"EH":[["berber","hassaniya","spanish"],["western sahara","algeria","mauritania","morocco"]],"ES":[["spanish"],["spain","andorra","france","gibraltar","portugal","morocco"]],"EE":[["estonian"],["estonia","latvia","russia"]],"ET":[["amharic"],["ethiopia","djibouti","eritrea","kenya","somalia","south sudan","sudan"]],"FI":[["finnish","swedish"],["finland","norway","sweden","russia"]],"FJ":[["english","fijian","fiji hindi"],["fiji"]],"FK":[["english"],["falkland islands"]],"FR":[["french"],["france","andorra","belgium","germany","italy","luxembourg","monaco","spain","switzerland"]],"FO":[["danish","faroese"],["faroe islands"]],"FM":[["english"],["micronesia"]],"GA":[["french"],["gabon","cameroon","republic of the congo","equatorial guinea"]],"GB":[["english"],["uk","ireland"]],"GE":[["georgian"],["georgia","armenia","azerbaijan","russia","türkiye"]],"GG":[["english","french","guernésiais"],["guernsey"]],"GH":[["english"],["ghana","burkina faso","ivory coast","togo"]],"GI":[["english"],["gibraltar","spain"]],"GN":[["french"],["guinea","ivory coast","guinea-bissau","liberia","mali","senegal","sierra leone"]],"GP":[["french"],["guadeloupe"]],"GM":[["english"],["gambia","senegal"]],"GW":[["portuguese","upper guinea creole"],["guinea-bissau","guinea","senegal"]],"GQ":[["french","portuguese","spanish"],["equatorial guinea","cameroon","gabon"]],"GR":[["greek"],["greece","albania","bulgaria","türkiye","north macedonia"]],"GD":[["english"],["grenada"]],"GL":[["greenlandic"],["greenland"]],"GT":[["spanish"],["guatemala","belize","el salvador","honduras","mexico"]],"GF":[["french"],["french guiana","brazil","suriname"]],"GU":[["chamorro","english","spanish"],["guam"]],"GY":[["english"],["guyana","brazil","suriname","venezuela"]],"HK":[["english","chinese"],["hong kong","china"]],"HM":[["english"],["heard island and mcdonald islands"]],"HN":[["spanish"],["honduras","guatemala","el salvador","nicaragua"]],"HR":[["croatian"],["croatia","bosnia and herzegovina","hungary","montenegro","serbia","slovenia"]],"HT":[["french","haitian creole"],["haiti","dominican republic"]],"HU":[["hungarian"],["hungary","austria","croatia","romania","serbia","slovakia","slovenia","ukraine"]],"ID":[["indonesian"],["indonesia","timor-leste","malaysia","papua new guinea"]],"IM":[["english","manx"],["isle of man"]],"IN":[["english","hindi","tamil"],["india","bangladesh","bhutan","myanmar","china","nepal","pakistan"]],"IO":[["english"],["british indian ocean territory"]],"IE":[["english","irish"],["ireland","uk"]],"IR":[["persian (farsi)"],["iran","afghanistan","armenia","azerbaijan","iraq","pakistan","türkiye","turkmenistan"]],"IQ":[["arabic","aramaic","sorani"],["iraq","iran","jordan","kuwait","saudi arabia","syria","türkiye"]],"IS":[["icelandic"],["iceland"]],"IL":[["arabic","hebrew"],["israel","egypt","jordan","lebanon","palestine","syria"]],"IT":[["italian"],["italy","austria","france","san marino","slovenia","switzerland","vatican city"]],"JM":[["english","jamaican patois"],["jamaica"]],"JE":[["english","french","jèrriais"],["jersey"]],"JO":[["arabic"],["jordan","iraq","israel","palestine","saudi arabia","syria"]],"JP":[["japanese"],["japan"]],"KZ":[["kazakh","russian"],["kazakhstan","china","kyrgyzstan","russia","turkmenistan","uzbekistan"]],"KE":[["english","swahili"],["kenya","ethiopia","somalia","south sudan","tanzania","uganda"]],"KG":[["kyrgyz","russian"],["kyrgyzstan","china","kazakhstan","tajikistan","uzbekistan"]],"KH":[["khmer"],["cambodia","laos","thailand","vietnam"]],"KI":[["english","gilbertese"],["kiribati"]],"KN":[["english"],["saint kitts and nevis"]],"KR":[["korean"],["south korea","north korea"]],"XK":[["albanian","serbian"],["kosovo","albania","north macedonia","montenegro","serbia"]],"KW":[["arabic"],["kuwait","iraq","saudi arabia"]],"LA":[["lao"],["laos","myanmar","cambodia","china","thailand","vietnam"]],"LB":[["arabic","french"],["lebanon","israel","syria"]],"LR":[["english"],["liberia","guinea","ivory coast","sierra leone"]],"LY":[["arabic"],["libya","algeria","chad","egypt","niger","sudan","tunisia"]],"LC":[["english"],["saint lucia"]],"LI":[["german"],["liechtenstein","austria","switzerland"]],"LK":[["sinhala","tamil"],["sri lanka","india"]],"LS":[["english","sotho"],["lesotho","south africa"]],"LT":[["lithuanian"],["lithuania","belarus","latvia","poland","russia"]],"LU":[["german","french","luxembourgish"],["luxembourg","belgium","france","germany"]],"LV":[["latvian"],["latvia","belarus","estonia","lithuania","russia"]],"MO":[["portuguese","chinese"],["macau","china"]],"MF":[["french"],["saint martin","sint maarten"]],"MA":[["arabic","berber"],["morocco","algeria","western sahara","spain"]],"MC":[["french"],["monaco","france"]],"MD":[["moldavian"],["moldova","romania","ukraine"]],"MG":[["french","malagasy"],["madagascar"]],"MV":[["maldivian"],["maldives"]],"MX":[["spanish"],["mexico","belize","guatemala","usa"]],"MH":[["english","marshallese"],["marshall islands"]],"MK":[["macedonian"],["north macedonia","albania","bulgaria","greece","kosovo","serbia"]],"ML":[["french"],["mali","algeria","burkina faso","guinea","ivory coast","mauritania","niger","senegal"]],"MT":[["english","maltese"],["malta"]],"MM":[["burmese"],["myanmar","bangladesh","china","india","laos","thailand"]],"ME":[["montenegrin"],["montenegro","albania","bosnia and herzegovina","croatia","kosovo","serbia"]],"MN":[["mongolian"],["mongolia","china","russia"]],"MP":[["carolinian","chamorro","english"],["northern mariana islands"]],"MZ":[["portuguese"],["mozambique","malawi","south africa","eswatini","tanzania","zambia","zimbabwe"]],"MR":[["arabic"],["mauritania","algeria","mali","senegal","western sahara"]],"MS":[["english"],["montserrat"]],"MQ":[["french"],["martinique"]],"MU":[["english","french","mauritian creole"],["mauritius"]],"MW":[["english","chewa"],["malawi","mozambique","tanzania","zambia"]],"MY":[["english","malay"],["malaysia","brunei","indonesia","thailand"]],"YT":[["french"],["mayotte"]],"NA":[["afrikaans","german","english","herero","khoekhoe","kwangali","lozi","ndonga","tswana"],["namibia","angola","botswana","south africa","zambia"]],"NC":[["french"],["new caledonia"]],"NE":[["french"],["niger","algeria","benin","burkina faso","chad","libya","mali","nigeria"]],"NF":[["english","norfuk"],["norfolk island"]],"NG":[["english"],["nigeria","benin","cameroon","chad","niger"]],"NI":[["spanish"],["nicaragua","costa rica","honduras"]],"NU":[["english","niuean"],["niue"]],"NL":[["dutch"],["netherlands","belgium","germany"]],"NO":[["norwegian nynorsk","norwegian bokmål","sami"],["norway","finland","sweden","russia"]],"NP":[["nepali"],["nepal","china","india"]],"NR":[["english","nauru"],["nauru"]],"NZ":[["english","māori","new zealand sign language"],["new zealand"]],"OM":[["arabic"],["oman","saudi arabia","uae","yemen"]],"PK":[["english","urdu"],["pakistan","afghanistan","china","india","iran"]],"PA":[["spanish"],["panama","colombia","costa rica"]],"PN":[["english"],["pitcairn islands"]],"PE":[["aymara","quechua","spanish"],["peru","bolivia","brazil","chile","colombia","ecuador"]],"PH":[["english","filipino"],["philippines"]],"PW":[["english","palauan"],["palau"]],"PG":[["english","hiri motu","tok pisin"],["papua new guinea","indonesia"]],"PL":[["polish"],["poland","belarus","czechia","germany","lithuania","russia","slovakia","ukraine"]],"PR":[["english","spanish"],["puerto rico"]],"KP":[["korean"],["north korea","china","south korea","russia"]],"PT":[["portuguese"],["portugal","spain"]],"PY":[["guaraní","spanish"],["paraguay","argentina","bolivia","brazil"]],"PS":[["arabic"],["palestine","israel","egypt","jordan"]],"PF":[["french"],["french polynesia"]],"QA":[["arabic"],["qatar","saudi arabia"]],"RE":[["french"],["réunion"]],"RO":[["romanian"],["romania","bulgaria","hungary","moldova","serbia","ukraine"]],"RU":[["russian"],["russia","azerbaijan","belarus","china","estonia","finland","georgia","kazakhstan","north korea","latvia","lithuania","mongolia","norway","poland","ukraine"]],"RW":[["english","french","kinyarwanda"],["rwanda","burundi","dr congo","tanzania","uganda"]],"SA":[["arabic"],["saudi arabia","iraq","jordan","kuwait","oman","qatar","uae","yemen"]],"SD":[["arabic","english"],["sudan","central african republic","chad","egypt","eritrea","ethiopia","libya","south sudan"]],"SN":[["french"],["senegal","gambia","guinea","guinea-bissau","mali","mauritania"]],"SG":[["english","malay","tamil","chinese"],["singapore"]],"GS":[["english"],["south georgia"]],"SJ":[["norwegian"],["svalbard and jan mayen"]],"SB":[["english"],["solomon islands"]],"SL":[["english"],["sierra leone","guinea","liberia"]],"SV":[["spanish"],["el salvador","guatemala","honduras"]],"SM":[["italian"],["san marino","italy"]],"SO":[["arabic","somali"],["somalia","djibouti","ethiopia","kenya"]],"PM":[["french"],["saint pierre and miquelon"]],"RS":[["serbian"],["serbia","bosnia and herzegovina","bulgaria","croatia","hungary","kosovo","north macedonia","montenegro","romania"]],"SS":[["english"],["south sudan","central african republic","dr congo","ethiopia","kenya","sudan","uganda"]],"ST":[["portuguese"],["são tomé and príncipe"]],"SR":[["dutch"],["suriname","brazil","french guiana","guyana"]],"SK":[["slovak"],["slovakia","austria","czechia","hungary","poland","ukraine"]],"SI":[["slovene"],["slovenia","austria","croatia","italy","hungary"]],"SE":[["swedish"],["sweden","finland","norway"]],"SZ":[["english","swazi"],["eswatini","mozambique","south africa"]],"SX":[["english","french","dutch"],["sint maarten","saint martin"]],"SC":[["seychellois creole","english","french"],["seychelles"]],"SY":[["arabic"],["syria","iraq","israel","jordan","lebanon","türkiye"]],"TC":[["english"],["turks and caicos islands"]],"TD":[["arabic","french"],["chad","cameroon","central african republic","libya","niger","nigeria","sudan"]],"TG":[["french"],["togo","benin","burkina faso","ghana"]],"TH":[["thai"],["thailand","myanmar","cambodia","laos","malaysia"]],"TJ":[["russian","tajik"],["tajikistan","afghanistan","china","kyrgyzstan","uzbekistan"]],"TK":[["english","samoan","tokelauan"],["tokelau"]],"TM":[["russian","turkmen"],["turkmenistan","afghanistan","iran","kazakhstan","uzbekistan"]],"TL":[["portuguese","tetum"],["timor-leste","indonesia"]],"TO":[["english","tongan"],["tonga"]],"TT":[["english"],["trinidad and tobago"]],"TN":[["arabic"],["tunisia","algeria","libya"]],"TR":[["turkish"],["türkiye","armenia","azerbaijan","bulgaria","georgia","greece","iran","iraq","syria"]],"TV":[["english","tuvaluan"],["tuvalu"]],"TW":[["chinese"],["taiwan"]],"TZ":[["english","swahili"],["tanzania","burundi","dr congo","kenya","malawi","mozambique","rwanda","uganda","zambia"]],"UG":[["english","swahili"],["uganda","dr congo","kenya","rwanda","south sudan","tanzania"]],"UA":[["ukrainian"],["ukraine","belarus","hungary","moldova","poland","romania","russia","slovakia"]],"UM":[["english"],["united states minor outlying islands"]],"UY":[["spanish"],["uruguay","argentina","brazil"]],"US":[["english"],["usa","canada","mexico"]],"UZ":[["russian","uzbek"],["uzbekistan","afghanistan","kazakhstan","kyrgyzstan","tajikistan","turkmenistan"]],"VA":[["italian","latin"],["vatican city","italy"]],"VC":[["english"],["saint vincent and the grenadines"]],"VE":[["spanish"],["venezuela","brazil","colombia","guyana"]],"VG":[["english"],["british virgin islands"]],"VI":[["english"],["united states virgin islands"]],"VN":[["vietnamese"],["vietnam","cambodia","china","laos"]],"VU":[["bislama","english","french"],["vanuatu"]],"WF":[["french"],["wallis and futuna"]],"WS":[["english","samoan"],["samoa"]],"YE":[["arabic"],["yemen","oman","saudi arabia"]],"ZA":[["afrikaans","english","southern ndebele","northern sotho","southern sotho","swazi","tswana","tsonga","venda","xhosa","zulu"],["south africa","botswana","lesotho","mozambique","namibia","eswatini","zimbabwe"]],"ZM":[["english"],["zambia","angola","botswana","dr congo","malawi","mozambique","namibia","tanzania","zimbabwe"]],"ZW":[["chibarwe","english","kalanga","khoisan","ndau","northern ndebele","chewa","shona","sotho","tonga","tswana","tsonga","venda","xhosa","zimbabwean sign language"],["zimbabwe","botswana","mozambique","south africa","zambia"]]};
+        const COUNTRY_ALIAS = { 'turkey': 'türkiye', 'czech republic': 'czechia', 'us': 'usa', 'united states': 'usa', 'america': 'usa', 'united kingdom': 'uk', 'england': 'uk', 'bd': 'bangladesh', 'korea': 'south korea', 'united arab emirates': 'uae' };
+
+        function guessCountryCode() {
+            try {
+                const saved = localStorage.getItem('geoCountry');
+                if (saved) return saved;
+            } catch (_) {}
+            const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+            if (tz === 'Asia/Dhaka') return 'BD';
+            if (tz === 'Asia/Kolkata' || tz === 'Asia/Calcutta') return 'IN';
+            return (navigator.language || '').split('-')[1]?.toUpperCase() || 'US';
+        }
+
+        let geoCode = guessCountryCode();
+
+        // nijer bhasha age, tarpor pasher desher bhasha
+        let geoCache = null;
+        function getGeoPrefs() {
+            if (geoCache && geoCache.code === geoCode) return geoCache.prefs;
+            const [own, near] = getOwnPrefs();
+            const nearLangs = near.flatMap(n => Object.values(WORLD_GEO).find(v => v[1][0] === n)?.[0] || []);
+            geoCache = { code: geoCode, prefs: [[...new Set([...own, ...nearLangs])], near] };
+            return geoCache.prefs;
+        }
+
+        function getOwnPrefs() {
+            if (GEO_PREFS[geoCode]) return GEO_PREFS[geoCode];
+            // table e na thakle: main bhasha, onno official bhasha, tarpor English
+            const [official, near] = WORLD_GEO[geoCode] || [[], []];
+            let main = [];
+            try {
+                const code = new Intl.Locale('und-' + geoCode).maximize().language;
+                main = [new Intl.DisplayNames(['en'], { type: 'language' }).of(code).toLowerCase()];
+            } catch (_) {}
+            const langs = [...main, ...official, 'english'];
+            if (langs.includes('persian')) langs.splice(langs.indexOf('persian') + 1, 0, 'farsi');
+            return [[...new Set(langs)], near];
+        }
+
+        // choto number = age dekhabe. Age bhasha, tarpor desh
+        function geoRank(langs, countries) {
+            const [prefLangs, prefCountries] = getGeoPrefs();
+            const l = prefLangs.findIndex(p => (langs || []).some(x => x.toLowerCase().includes(p)));
+            if (l >= 0) return l;
+            const c = prefCountries.findIndex(p => (countries || []).some(x => (COUNTRY_ALIAS[x.toLowerCase()] || x.toLowerCase()) === p));
+            return c >= 0 ? 100 + c : 1000;
+        }
+
+        fetch('https://api.country.is/')
+            .then(r => r.json())
+            .then(d => {
+                if (!d.country) return;
+                try { localStorage.setItem('geoCountry', d.country); } catch (_) {}
+                if (d.country === geoCode) return;
+                geoCode = d.country;
+                clearTabCaches();
+                allFlatItems = [];
+                if (Object.keys(loadedData).length && document.getElementById('player-view').style.display !== 'block') {
+                    populateDropdowns();
+                    applyFilters(true);
+                }
+            })
+            .catch(() => {});
+
         /* ================= PRE-INDEXED TAB CACHE FOR ZERO-LAG SWITCHING ================= */
         const tabGroupedCache = new Map();
         const tabDropdownCache = new Map();
@@ -2860,6 +2943,10 @@
                 };
                 result = shuffleArray(grouped).sort((a, b) => rankOf(b) - rankOf(a));
             }
+
+            // desh onujayi age ana (baki order ager motoi thake)
+            const rank = new Map(result.map(i => [i, geoRank(i._allLangsLower, i._countriesLower)]));
+            result = [...result].sort((a, b) => rank.get(a) - rank.get(b));
 
             tabGroupedCache.set(tabName, result);
             return result;
@@ -3473,6 +3560,7 @@
                 });
             });
             if (langKeys.length === 0) langKeys = ['Unknown'];
+            langKeys.sort((a, b) => geoRank([a]) - geoRank([b]));
 
             let langOptions = langKeys.map(lang => {
                 const fixedOption = normalizeLanguageName(lang);
@@ -3567,6 +3655,7 @@
                 });
             });
             if (langKeys.length === 0) langKeys.push('Unknown');
+            langKeys.sort((a, b) => geoRank([a]) - geoRank([b]));
 
             const langOptions = langKeys.map(lang => {
                 const fixedLang = normalizeLanguageName(lang);
@@ -3755,7 +3844,7 @@
                 registerCountry(clickedItem.country, clickedItem);
             }
 
-            return Array.from(countryMap.values()).sort((a, b) => a.name.localeCompare(b.name));
+            return Array.from(countryMap.values()).sort((a, b) => geoRank([], [a.name]) - geoRank([], [b.name]) || a.name.localeCompare(b.name));
         }
 
         function setupLiveTVPlayer(item, sidebar) {
