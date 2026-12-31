@@ -262166,10 +262166,10 @@
     "image": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282022%29/Easter%20Sunday%20%282022%29%20720p/a_AL_.jpg",
     "category": "Comedy",
     "country": "United States",
-    "language": "",
-    "url-server1": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282022%29/Easter%20Sunday%20%282022%29%20720p/Easter.Sunday.2022.720p.BluRay.800MB.x264-GalaxyRG.mkv",
-    "url-server2": "",
-    "url-server3": ""
+    "language": "English",
+    "name": "Easter Sunday",
+    "server1": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282022%29/Easter%20Sunday%20%282022%29%20720p/Easter.Sunday.2022.720p.BluRay.800MB.x264-GalaxyRG.mkv",
+    "Movie link": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/%282022%29/Easter%20Sunday%20%282022%29%20720p/Easter.Sunday.2022.720p.BluRay.800MB.x264-GalaxyRG.mkv"
   },
   {
     "title": "Emancipation",
