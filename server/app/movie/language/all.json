@@ -57844,10 +57844,10 @@
     "image": "https://image.tmdb.org/t/p/w500/dnN1ncxEOO1TY0gYL2FWxJqlhlL.jpg",
     "category": "Thriller, Action, Crime",
     "country": "Canada",
-    "language": "",
-    "url-server1": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282020%29%201080p/The%20Silencing%20%282020%29%201080p/The%20Silencing%20%282020%29%201080p%20BluRay%20x265%20HEVC%2010bit%20AAC%205.1%20ESub-PSA.mkv",
-    "url-server2": "",
-    "url-server3": ""
+    "language": "English",
+    "name": "The Silencing",
+    "server1": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282020%29%201080p/The%20Silencing%20%282020%29%201080p/The%20Silencing%20%282020%29%201080p%20BluRay%20x265%20HEVC%2010bit%20AAC%205.1%20ESub-PSA.mkv",
+    "Movie link": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282020%29%201080p/The%20Silencing%20%282020%29%201080p/The%20Silencing%20%282020%29%201080p%20BluRay%20x265%20HEVC%2010bit%20AAC%205.1%20ESub-PSA.mkv"
   },
   {
     "title": "The Babysitter - Killer Queen",
@@ -246693,13 +246693,13 @@
   },
   {
     "title": "The Silencing",
-    "image": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282020%29%201080p/The%20Silencing%20%282020%29%201080p/a_AL_.jpg",
+    "image": "https://image.tmdb.org/t/p/w500/dnN1ncxEOO1TY0gYL2FWxJqlhlL.jpg",
     "category": "Thriller, Action, Crime",
     "country": "Canada",
-    "language": "",
-    "url-server1": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282020%29%201080p/The%20Silencing%20%282020%29%201080p/The%20Silencing%20%282020%29%201080p%20BluRay%20x265%20HEVC%2010bit%20AAC%205.1%20ESub-PSA.mkv",
-    "url-server2": "",
-    "url-server3": ""
+    "language": "English",
+    "name": "The Silencing",
+    "server1": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282020%29%201080p/The%20Silencing%20%282020%29%201080p/The%20Silencing%20%282020%29%201080p%20BluRay%20x265%20HEVC%2010bit%20AAC%205.1%20ESub-PSA.mkv",
+    "Movie link": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/%282020%29%201080p/The%20Silencing%20%282020%29%201080p/The%20Silencing%20%282020%29%201080p%20BluRay%20x265%20HEVC%2010bit%20AAC%205.1%20ESub-PSA.mkv"
   },
   {
     "title": "The Sinners",
