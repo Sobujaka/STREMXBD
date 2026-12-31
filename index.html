@@ -826,6 +826,9 @@
             white-space: nowrap;
         }
 
+        .next-ep-btn { align-self: flex-end; margin: 8px; padding: 10px 22px; background: #3b82f6; color: #fff; border: 0; border-radius: 6px; font-weight: 700; cursor: pointer; }
+        .next-ep-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+        .next-ep-btn[hidden] { display: none; }
         .server-buttons {
             display: inline-flex;
             gap: 8px;
@@ -1305,6 +1308,7 @@
                     <iframe id="iframePlayer" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="display:none;"></iframe>
                     <div id="artPlayerContainer" class="artplayer-app" style="display:none;"></div>
                 </div>
+                <button type="button" id="nextEpBtn" class="next-ep-btn" onclick="playNext()" hidden>Next ⏭</button>
             </div>
 
             <div class="player-sidebar-wrapper">
@@ -2494,7 +2498,6 @@
         }
 
         function clearAllHistory() {
-            if (!confirm('Sob Watch History delete korben?')) return;
             localStorage.removeItem(HISTORY_STORAGE_KEY);
             showHistory();
         }
@@ -3881,6 +3884,7 @@
         }
 
         function playWithServers(servers, title, activeIndex = 0, userPicked = false) {
+            updateNextBtn();
             const titleContainer = document.getElementById('videoTitle');
             const cleanShortTitle = formatCleanTitleMax30Chars(title);
 
@@ -3923,10 +3927,43 @@
 
             const currentServer = servers[activeIndex];
             savePosition(); // ager episode/server er jaiga
-            destroyPlayers();
-            posKey = currentPlayingItem && currentPlayingItem.type !== 'tv-channel' ? mediaId : '';
-            loadVideo(currentServer.url, cleanShortTitle);
+            const newKey = currentPlayingItem && currentPlayingItem.type !== 'tv-channel' ? mediaId : '';
+            loadVideo(currentServer.url, cleanShortTitle, newKey);
         }
+
+        // ===== Next episode / song =====
+        function getNextAction() {
+            const btns = Array.from(document.querySelectorAll('#episodesGrid .ep-btn, #episodesGrid .music-ep-btn'));
+            const i = btns.findIndex(b => b.classList.contains('active'));
+            if (i < 0) return null;
+            if (btns[i + 1]) return () => btns[i + 1].click();
+            const season = document.getElementById('seasonSelect'); // season sesh hole porer season
+            if (season && season.selectedIndex < season.options.length - 1) {
+                return () => { season.selectedIndex++; season.dispatchEvent(new Event('change')); };
+            }
+            return null;
+        }
+
+        function playNext() {
+            const go = getNextAction();
+            if (go) go();
+        }
+
+        function updateNextBtn() {
+            // list puro toiri howar por check
+            setTimeout(() => { document.getElementById('nextEpBtn').hidden = !!artInstance || !getNextAction(); }, 0);
+        }
+
+        // YouTube video sesh hole auto next
+        let ytEnded = false;
+        window.addEventListener('message', (e) => {
+            const frame = document.getElementById('iframePlayer');
+            if (e.source !== frame.contentWindow || !/youtube\.com$/.test(e.origin)) return;
+            let d;
+            try { d = JSON.parse(e.data); } catch (err) { return; }
+            const state = d.event === 'onStateChange' ? d.info : d.info && d.info.playerState;
+            if (state === 0 && !ytEnded) { ytEnded = true; playNext(); }
+        });
 
         function togglePlayerFavorite() {
             if (!currentPlayingItem) return;
@@ -3950,12 +3987,15 @@
             const regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|\&v=)([^#\&\?]*).*/;
             const match = url.match(regExp);
             if (match && match[2].length === 11) {
-                return `https://www.youtube.com/embed/${match[2]}?autoplay=1&mute=1&playsinline=1`;
+                return `https://www.youtube.com/embed/${match[2]}?autoplay=1&mute=1&playsinline=1&enablejsapi=1`;
             }
             return url;
         }
 
-        function loadVideo(url, title) {
+        // ager player-i thakbe, shudhu video bodlabe (tai full screen theke ber hoy na)
+        let artResumed = false;
+
+        function loadVideo(url, title, newKey = '') {
             const iframe = document.getElementById('iframePlayer');
             const artContainer = document.getElementById('artPlayerContainer');
 
@@ -3969,11 +4009,27 @@
                 updatePlayerFavIcon();
             }
 
-            destroyPlayers();
-            if (!url) return;
-
-            const cleanUrl = url.trim();
+            const cleanUrl = (url || '').trim();
             const lowerUrl = cleanUrl.toLowerCase();
+            const reuse = !!artInstance && !/youtube\.com|youtu\.be/.test(lowerUrl)
+                && /workers\.dev|\/stream|\.m3u8|\.(mp4|mkv|webm|m4v)(\?|#|$)/.test(lowerUrl);
+
+            savePosition();
+            posKey = '';
+            if (reuse) {
+                if (hlsInstance) { hlsInstance.destroy(); hlsInstance = null; }
+                const video = artInstance.video;
+                video.dataset.reused = '1'; // user er mute/sound setting thakbe
+                video.pause();
+                video.removeAttribute('src');
+                video.load();
+            } else {
+                destroyPlayers();
+            }
+            if (!cleanUrl) return;
+            posKey = newKey;
+            artResumed = false;
+
             const isMobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
 
             if (lowerUrl.includes('youtube.com') || lowerUrl.includes('youtu.be')) {
@@ -3981,6 +4037,8 @@
                 iframe.setAttribute('playsinline', '');
                 iframe.setAttribute('webkit-playsinline', '');
                 iframe.style.display = 'block';
+                ytEnded = false;
+                iframe.onload = () => iframe.contentWindow.postMessage(JSON.stringify({ event: 'listening' }), '*');
                 iframe.src = getYouTubeEmbedUrl(cleanUrl);
                 return;
             }
@@ -3995,6 +4053,13 @@
                 iframe.src = '';
                 artContainer.style.display = 'block';
 
+                if (reuse) {
+                    artInstance.type = isHls ? 'm3u8' : '';
+                    artInstance.url = cleanUrl;
+                    artInstance.once('video:canplay', () => artInstance.play().catch(() => {}));
+                    return;
+                }
+
                 artInstance = new Artplayer({
                     container: '#artPlayerContainer',
                     url: cleanUrl,
@@ -4007,12 +4072,15 @@
                     fullscreen: true,
                     fullscreenWeb: false,
                     theme: '#3b82f6',
+                    controls: document.querySelector('#episodesGrid .ep-btn, #episodesGrid .music-ep-btn')
+                        ? [{ name: 'next', position: 'left', index: 15, html: '⏭', tooltip: 'Next', click: playNext }]
+                        : [],
                     customType: {
                         m3u8: function (video, videoUrl) {
                             video.playsInline = true;
                             video.setAttribute('playsinline', '');
                             video.setAttribute('webkit-playsinline', '');
-                            video.muted = isMobile;
+                            if (!video.dataset.reused) video.muted = isMobile;
 
                             if (window.Hls && Hls.isSupported()) {
                                 hlsInstance = new Hls({
@@ -4050,16 +4118,16 @@
                     }
                 });
 
-                let resumed = false;
                 artInstance.on('video:loadedmetadata', () => {
-                    if (resumed) return;
-                    resumed = true;
+                    if (artResumed) return;
+                    artResumed = true;
                     if (resumeAt > 0 && resumeAt < artInstance.duration) artInstance.currentTime = resumeAt;
                 });
                 artInstance.on('video:timeupdate', () => {
-                    if (resumed && Date.now() - lastPosSave > 3000) { lastPosSave = Date.now(); savePosition(); }
+                    if (artResumed && Date.now() - lastPosSave > 3000) { lastPosSave = Date.now(); savePosition(); }
                 });
                 artInstance.on('video:pause', savePosition);
+                artInstance.on('video:ended', () => { savePosition(); setTimeout(playNext, 0); });
 
                 artInstance.on('ready', () => {
                     if (isMobile) {
