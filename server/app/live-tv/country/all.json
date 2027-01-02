@@ -488,6 +488,12 @@
         "tvglogo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_0f3afa480f77dd7d97d49b449a05f3fa_playmist_channel_9_400x400.jpg",
         "group": "Bangladesh",
         "url-server1": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8"
+      },
+      {
+        "name": "YRF Music",
+        "tvglogo": "https://jiotvimages.cdn.jio.com/dare_images/images/YRF_Music.png",
+        "group": "Bangladesh",
+        "url-server1": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8"
       }
     ]
   },
