@@ -735,6 +735,12 @@
         "url-server1": "https://d2esfk1pb9cdob.cloudfront.net/master.m3u8",
         "url-server2": "https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8",
         "url-server3": ""
+      },
+      {
+        "name": "Aaj Tak HD",
+        "tvglogo": "https://play-lh.googleusercontent.com/t8I2oBJs_VLgtz3SCJgf1_qotB7PetRQSVlT8KaHyNq9I_LPILOcQNDq44AARftBgbyV",
+        "group": "india-hindi",
+        "url-server1": "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8"
       }
     ]
   },
