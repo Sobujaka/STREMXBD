@@ -632,6 +632,12 @@
         "url-server1": "https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8",
         "url-server2": "",
         "url-server3": ""
+      },
+      {
+        "name": "Kolkata TV",
+        "tvglogo": "https://dtil.tmsimg.com/assets/s143271_ld_h15_aa.png?lock=720x540",
+        "group": "India (kolkata)",
+        "url-server1": "https://cdn.ottlive.co.in/kolkatatv/index.m3u8"
       }
     ]
   },
