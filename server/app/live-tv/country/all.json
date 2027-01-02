@@ -512,6 +512,12 @@
         "tvglogo": "https://i.imgur.com/2snahLk.png",
         "group": "Bangladesh",
         "url-server1": "https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8"
+      },
+      {
+        "name": "Madani TV",
+        "tvglogo": "https://i.imgur.com/GQhXlx8.jpg",
+        "group": "Bangladesh",
+        "url-server1": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8"
       }
     ]
   },
