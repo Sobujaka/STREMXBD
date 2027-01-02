@@ -747,6 +747,12 @@
         "tvglogo": "https://play-lh.googleusercontent.com/t8I2oBJs_VLgtz3SCJgf1_qotB7PetRQSVlT8KaHyNq9I_LPILOcQNDq44AARftBgbyV",
         "group": "india-hindi",
         "url-server1": "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8"
+      },
+      {
+        "name": "Balle Balle",
+        "tvglogo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/4aadb01f4b52ab459a786f312d9f098d.png",
+        "group": "india-hindi",
+        "url-server1": "https://mcncdndigital.com/balleballetv/tracks-v1a1/mono.m3u8"
       }
     ]
   },
